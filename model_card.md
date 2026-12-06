@@ -123,13 +123,13 @@ I also tested ten "trick" profiles designed to break the system, such as a liste
 - **The genre label is very powerful.** As with *Gym Hero*, a song with the right genre but the wrong mood often beats a song with the right mood but a "related" genre.
 - **Small catalogs create odd lists.** The rock fan had only one rock song to choose from, so most of their list was "loud songs from other genres."
 - **Conflicting requests lose to genre and mood.** A listener who wanted *sad* folk at *high* energy got a slow song (energy 0.30), because matching the genre and mood (3 points) outweighed the energy request.
-- **Mood matters more than it looks.** When I temporarily removed the mood check (Experiment 5 in the README), the pop fan started getting heavy metal and the chill listener got a sad folk song. Mood is what keeps the "feel" right.
+- **Mood matters more than it looks.** When I temporarily removed the mood check ([Experiment 5](docs/original_project.md#experiment-5-sensitivity-test-weight-shift--removing-mood)), the pop fan started getting heavy metal and the chill listener got a sad folk song. Mood is what keeps the "feel" right.
 - **Trick inputs exposed real bugs.** An empty genre gave *every* song genre points, and a one-letter genre ("o") counted as "related" to seven genres. I fixed these and added tests.
 
 ### Tests and comparisons I ran
 
 - **Unit tests:** 12 automated tests in `tests/test_recommender.py` check sorting, explanations, label clean-up (e.g. "Lo-Fi" = "lofi"), and that broken profiles give clear errors. All pass.
-- **Weight experiments:** I compared four weighting strategies and several energy weights (README Experiments 1–3 and 5) and checked how much each changed the top 5.
+- **Weight experiments:** I compared four weighting strategies and several energy weights ([Experiments 1–3 and 5](docs/original_project.md#experiments-you-tried)) and checked how much each changed the top 5.
 - **Exposure check:** I ran 816 profiles (every genre and mood at three energy levels) and counted how often each song was recommended. This revealed the mid-energy bias described in *Limitations and Bias*.
 
 ---

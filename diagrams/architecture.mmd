@@ -31,7 +31,7 @@ flowchart TD
 
     subgraph humans["Human and automated checking"]
         review["👤 Listener / developer<br/>reads explanations, warnings<br/>and saved traces"]
-        pytest["pytest<br/>tests/test_recommender.py"]
+        pytest["pytest: 31 tests<br/>test_recommender.py + test_agent.py<br/>fake LLM with scripted bad answers"]
     end
 
     %% Main flow
@@ -67,3 +67,4 @@ flowchart TD
     agent -. "every step logged" .-> trace
     trace --> review
     pytest -. "tests scoring and validation" .-> recommend
+    pytest -. "tests guardrails, repairs and fallbacks" .-> agent
