@@ -76,6 +76,12 @@ def test_find_mentions_uses_aliases(request_text, source, expected):
     assert KB.find_mentions(request_text, source)[0][0].title == expected
 
 
+def test_search_ignores_single_letters_like_possessive_s():
+    ids = [p.id for p, _ in KB.search("polka music for my grandma's birthday party")]
+    assert ids[0] == "activities:party"
+    assert not {"genres:blues", "genres:bluegrass", "genres:indie pop"} & set(ids)  # matched only by "s"
+
+
 def test_search_ranks_the_relevant_note_first():
     assert KB.search("music for my yoga and meditation practice", k=1)[0][0].id == "activities:meditation"
 

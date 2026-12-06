@@ -122,7 +122,8 @@ class KnowledgeBase:
     def search(self, query: str, k: int = 5, source: Optional[str] = None,
                k1: float = 1.5, b: float = 0.75) -> List[Tuple[Passage, float]]:
         """Ranks passages by BM25 relevance to the query; returns the top k with scores > 0."""
-        terms = [t for t in tokenize(query) if t not in STOPWORDS]
+        # Single letters ("s" from "grandma's") would match every note with a possessive
+        terms = [t for t in tokenize(query) if t not in STOPWORDS and len(t) > 1]
         n = len(self.passages)
         scored = []
         for p in self.passages:

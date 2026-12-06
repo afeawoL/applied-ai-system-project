@@ -43,7 +43,42 @@ The original 20 made-up songs are kept in [data/songs_original.csv](data/songs_o
 
 ## 3. Evaluation
 
-<!-- EVAL -->
+The full method, commands and unedited outputs are in the README's [Testing and evaluation](README.md#testing-and-evaluation) section, and every run is saved in [docs/evaluation/](docs/evaluation/) as markdown and JSON.
+
+**Method.** 14 fixed requests, each with criteria a script can check on the final top 5 (for example, "gym" must average energy ≥ 0.8, and "polka" must say the catalog has no polka). The AI setups ran every case twice, to measure consistency as well as accuracy. Separately, 43 unit tests cover the scoring, the catalog and every guardrail and fallback path, using a fake LLM that returns scripted bad answers.
+
+| Setup | Cases passed | Criteria passed | Same top 3 when rerun | Time per request |
+| --- | --- | --- | --- | --- |
+| Offline keyword planner (no AI) | 11/14 | 17/20 | 13/13 | < 0.1 s |
+| **qwen2.5:7b, full system** | **14/14** | **20/20** | 5/13 | 6.6 s |
+| qwen2.5:7b without retrieval | 11/14 | 17/20 | 5/13 | 4.6 s |
+| qwen2.5:7b without few-shot examples | 13/14 | 19/20 | 7/13 | 5.3 s |
+
+### Retrieval (RAG): before and after
+
+Without the knowledge notes, the same model failed three cases, all because it fell back on its own assumptions:
+
+- **"music to fall asleep to"**: the model chose vocals, and "Sweet Caroline" came first. The `sleep` note says instrumental and acoustic.
+- **"calm music for studying, no vocals"**: the model chose *relaxed* lofi. The catalog's only relaxed lofi song has vocals, so it came first. The `studying` note says *focused*, and all 23 focused lofi songs are instrumental.
+- **"...driving with the windows down on the first warm day of summer"**: the model chose *romantic*. The `road trip` and `beach` notes both say *uplifting*.
+
+Retrieval matters most where the right answer depends on **this catalog**, which the model has never seen.
+
+### Specialization (few-shot): baseline vs. specialized
+
+The planner prompt includes four worked examples (a thesis request, "leg day", a missing genre, and a mellow acoustic request). Removing them is the baseline:
+
+| | Baseline (no examples) | Specialized (4 examples) |
+| --- | --- | --- |
+| Cases passed | 13/14 | 14/14 |
+| "pump-up songs for the gym" | mood *uplifting*, top 5 below 0.8 energy, **Fail** | mood *intense*, **Pass** |
+| Same top 3 when rerun | 7/13 | 5/13 |
+
+The "leg day → intense" example teaches the difference between *uplifting* and *intense* for workouts. The examples did **not** make the model more consistent: the difference between 5 and 7 out of 13 is within the run-to-run noise.
+
+### Gemini
+
+Gemini (`gemini-flash-latest`) worked in live runs, but the free tier took 2–3 minutes per request, and its evaluation could not be completed: the free quota ran out partway through (HTTP 429), and most cases fell back to offline. Those results would have measured the fallback, so they are not reported. In live runs, Gemini's self-critique approved every list it saw, including one with failed rule checks.
 
 ---
 
@@ -88,7 +123,22 @@ The stakes are low, since this is a music recommender, but the same patterns mat
 
 ## 6. What surprised me while testing reliability
 
-<!-- SURPRISES -->
+<!-- Draft written from what happened in this project. Rewrite it in your own words before submitting. -->
+
+**The keyword baseline was hard to beat.** I expected the AI to win easily. The offline planner, which is just aliases from the knowledge base, passed 11 of 14 cases and gave the same answer every time. The model's real advantage was narrow: artists ("something like Bob Marley"), feelings without keywords, and phrasing like "no vocals".
+
+**Passing every test didn't mean the model was reliable.** The local model passed all 14 cases, yet on a rerun it returned the same top 3 for only 5 of 13 cases. It kept changing small things: "gym" was genre *any* in one run and *edm* in the next, and it often added preferences nobody stated, such as `likes_acoustic`. Measuring consistency was the most valuable thing I added to the evaluation, because accuracy alone hid this.
+
+**The self-critique's fix didn't match its complaint.** For the polka request, the model rejected its own list because "the recommended songs are punk, which is not a polka genre". Two of the three songs were punk, so the observation was fair, but the catalog has no polka to switch to. Its revision only *added* two preferences the listener never stated (not acoustic, with vocals), and the new list still opened with a punk song. My acceptance rule allowed this, because it only blocks removing a stated preference. With Gemini the opposite happened: in four live runs the critique approved every list, including one with failed rule checks. Either way, the model's judgment of its own work can't be the only check.
+
+**The worst bugs only showed up when I ran the real system.** Two examples:
+
+- `--provider gemini` silently sent the local model's name (`qwen2.5:7b`) to Gemini. Every request failed with HTTP 404 and quietly fell back to offline, so the "Gemini" results were really offline results. The fallback I built for reliability hid the bug; only the evaluation's count of 13 fallbacks gave it away.
+- The possessive "s" in "grandma's" became a search term that matched every note containing a possessive, so retrieval returned four unrelated genre notes.
+
+Neither was visible from reading the code. Both now have tests.
+
+**Confidence scores can lie.** Early on, a request the system didn't understand at all still showed 98% confidence, because nothing in the profile was "wrong", there just wasn't anything in it. I now detect unspecified profiles and lower the confidence. The local model still reports 100% on the polka request, so this isn't fully solved.
 
 ---
 
@@ -133,3 +183,6 @@ Each one was caught by running real inputs, not by reading the code.
 2. **Fact-check the summary:** extend the explanation guardrail to compare genres and moods mentioned in the summary against the actual songs.
 3. **A clean-content filter** using the `explicit` flag, and a "discovery" slot that saves room in each list for a less popular song.
 4. **Better mood labels:** learn moods from human-labelled examples instead of fixed cutoffs, or let listeners correct them.
+5. **Close the revision loophole:** reject a revision that adds a preference the listener never stated, not only one that removes a stated one.
+6. **Improve consistency:** run the planner at temperature 0, or plan twice and keep only the preferences both runs agree on.
+7. **Honest confidence for missing genres:** lower the confidence whenever the planner reports a catalog gap, whatever the backend.

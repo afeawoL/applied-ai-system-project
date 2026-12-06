@@ -1,0 +1,94 @@
+{
+  "request": "I need something to get me through a late night coding session, nothing with lyrics",
+  "mode": "ollama (qwen2.5:7b)",
+  "total_seconds": 31.29,
+  "final_profile": {
+    "genre": "lofi",
+    "mood": "focused",
+    "energy": 0.45,
+    "wants_instrumental": true
+  },
+  "final_top": [
+    "Ditty",
+    "Distractions",
+    "Eskgrow"
+  ],
+  "confidence": 0.99,
+  "remaining_issues": [],
+  "notes": [],
+  "steps": [
+    {
+      "step": "guard_input",
+      "seconds": 0.0,
+      "cleaned": "I need something to get me through a late night coding session, nothing with lyrics",
+      "notes": []
+    },
+    {
+      "step": "retrieve",
+      "seconds": 0.0,
+      "passages": [
+        "activities:coding",
+        "activities:night drive",
+        "genres:hip hop",
+        "genres:folk",
+        "moods:moody"
+      ]
+    },
+    {
+      "step": "plan",
+      "seconds": 7.15,
+      "attempt": 1,
+      "model": "ollama (qwen2.5:7b)",
+      "raw": {
+        "rationale": "Late-night coding sessions require instrumental music with a steady beat to keep the programmer focused. The request specifies no lyrics, which aligns with the instrumental preference.",
+        "genre": "lofi",
+        "mood": "focused",
+        "energy": 0.45,
+        "likes_acoustic": null,
+        "wants_instrumental": true,
+        "catalog_gap": null
+      },
+      "ok": true
+    },
+    {
+      "step": "recommend",
+      "seconds": 0.02,
+      "profile": {
+        "genre": "lofi",
+        "mood": "focused",
+        "energy": 0.45,
+        "wants_instrumental": true
+      },
+      "top": [
+        "Ditty",
+        "Distractions",
+        "Eskgrow"
+      ],
+      "scores": [
+        6.16,
+        6.07,
+        6.06
+      ]
+    },
+    {
+      "step": "check",
+      "seconds": 0.0,
+      "issues": []
+    },
+    {
+      "step": "critique",
+      "seconds": 12.64,
+      "round": 1,
+      "satisfied": true,
+      "problems": [],
+      "revised_profile": null
+    },
+    {
+      "step": "explain",
+      "seconds": 11.49,
+      "ok": true,
+      "problems": [],
+      "summary": "These lofi tracks are perfect for your late-night coding session. 'Ditty' by Dusty Decks and 'Distractions' by Timothy Infinite offer focused, instrumental beats that keep the energy low and steady, ideal for concentration. 'Eskgrow' by Moon Ladder also fits the bill, providing a calm, instrumental background. All three songs are great for maintaining focus without any distracting lyrics."
+    }
+  ]
+}

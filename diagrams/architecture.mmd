@@ -35,7 +35,7 @@ flowchart TD
 
     subgraph humans["Human and automated checking"]
         review["👤 Listener / developer<br/>reads explanations, warnings<br/>and saved traces"]
-        pytest["pytest: 41 tests<br/>scoring, catalog, guardrails, fallbacks<br/>fake LLM with scripted bad answers"]
+        pytest["pytest: 43 tests<br/>scoring, catalog, guardrails, fallbacks<br/>fake LLM with scripted bad answers"]
         evaluator["src/evaluate.py<br/>14 fixed requests with pass/fail criteria<br/>offline vs Gemini vs local model"]
         results[("docs/evaluation/<br/>results tables + JSON")]
     end

@@ -1,6 +1,6 @@
 # Evaluation results: offline keyword planner
 
-Run on 2026-12-06T13:22:22 with `python -m src.evaluate`. Each case's criteria are checked on the final top 5.
+Run on 2026-12-06T13:27:45 with `python -m src.evaluate`. Each case's criteria are checked on the final top 5.
 
 | Summary | Value |
 | --- | --- |
@@ -9,7 +9,6 @@ Run on 2026-12-06T13:22:22 with `python -m src.evaluate`. Each case's criteria a
 | Average confidence | 0.89 |
 | Fell back to offline | 0 |
 | Average seconds per request | 0.0 |
-| Same top 3 on every repeat | 13/13 |
 
 | Case | Request | Criteria | Result | Top 3 | Confidence |
 | --- | --- | --- | --- | --- | --- |

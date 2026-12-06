@@ -219,6 +219,8 @@ def main() -> None:
     parser.add_argument("--repeat", type=int, default=1, help="runs per case, to measure consistency")
     parser.add_argument("--provider", choices=["gemini", "ollama", "llamacpp"], help="override LLM_PROVIDER")
     parser.add_argument("--model", help="override the model name")
+    parser.add_argument("--no-retrieval", action="store_true", help="ablation: plan without knowledge notes")
+    parser.add_argument("--no-few-shot", action="store_true", help="ablation: plan without the example requests")
     parser.add_argument("--no-save", action="store_true", help="don't write docs/evaluation/")
     args = parser.parse_args()
 
@@ -237,11 +239,14 @@ def main() -> None:
             print(f"\nSkipping AI mode: {problem}")
             return
         # Explanations aren't scored, so skip that call to save time and quota
-        agent = MusicAgent(songs_list, llm=client, explain=False)
-        report = evaluate(agent, f"AI planner: {client.name}", args.workers, args.repeat)
+        agent = MusicAgent(songs_list, llm=client, explain=False,
+                           use_retrieval=not args.no_retrieval, few_shot=not args.no_few_shot)
+        variant = "".join(["-no-retrieval" if args.no_retrieval else "", "-no-few-shot" if args.no_few_shot else ""])
+        label = f"AI planner: {client.name}" + (f" ({variant.strip('-').replace('-', ' ')})" if variant else "")
+        report = evaluate(agent, label, args.workers, args.repeat)
         print_report(report)
         if not args.no_save:
-            save(report, client.provider)
+            save(report, client.provider + variant)
 
 
 if __name__ == "__main__":
