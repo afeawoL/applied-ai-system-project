@@ -10,6 +10,9 @@ ENERGY_WEIGHT = 2.5  # raised from 1.5 so a large energy mismatch can outweigh g
 ACOUSTIC_WEIGHT = 0.5
 INSTRUMENTAL_WEIGHT = 0.75
 
+# A genre or mood of "any" means "no preference": that rule is skipped
+ANY = "any"
+
 # Moods in the same group earn partial credit (e.g. "chill" for a "focused" user)
 MOOD_GROUPS = {
     "calm": {"chill", "relaxed", "focused", "dreamy", "romantic"},
@@ -38,7 +41,24 @@ def _labels_match(a: List[str], b: List[str]) -> str:
         return "partial"
     return ""
 
-def _validate_prefs(user_prefs: Dict) -> float:
+def _is_any(label: str) -> bool:
+    """True when a genre or mood label means "no preference"."""
+    return "".join(_words(label)) == ANY
+
+def max_score(user_prefs: Dict) -> float:
+    """Best possible score for this profile (rules that don't apply don't count)."""
+    total = ENERGY_WEIGHT
+    if not _is_any(user_prefs["genre"]):
+        total += GENRE_WEIGHT
+    if not _is_any(user_prefs["mood"]):
+        total += MOOD_WEIGHT
+    if user_prefs.get("likes_acoustic") is not None:
+        total += ACOUSTIC_WEIGHT
+    if user_prefs.get("wants_instrumental") is not None:
+        total += INSTRUMENTAL_WEIGHT
+    return total
+
+def validate_prefs(user_prefs: Dict) -> float:
     """Checks the profile and returns its target energy as a float, or raises ValueError."""
     missing = [key for key in ("genre", "mood", "energy") if key not in user_prefs]
     if missing:
@@ -133,7 +153,7 @@ def score_song(user_prefs: Dict, song: Dict) -> Tuple[float, List[str]]:
     Scores a single song against user preferences.
     Required by recommend_songs() and src/main.py
     """
-    target_energy = _validate_prefs(user_prefs)
+    target_energy = validate_prefs(user_prefs)
     score = 0.0
     reasons = []
 
@@ -143,16 +163,20 @@ def score_song(user_prefs: Dict, song: Dict) -> Tuple[float, List[str]]:
         score += points
         reasons.append(f"{reason} (+{points:.2f})")
 
-    # Genre: exact match beats a partial one ("pop" inside "indie pop")
+    # Genre: exact match beats a partial one ("pop" inside "indie pop"); skipped for "any"
     genre_match = _labels_match(_words(song["genre"]), _words(user_prefs["genre"]))
-    if genre_match == "exact":
+    if _is_any(user_prefs["genre"]):
+        pass
+    elif genre_match == "exact":
         award(GENRE_WEIGHT, f"genre match: {song['genre']}")
     elif genre_match == "partial":
         award(GENRE_WEIGHT / 2, f"related genre: {song['genre']} ~ {user_prefs['genre'].strip()}")
 
-    # Mood: exact match, or partial credit for a mood in the same group
+    # Mood: exact match, or partial credit for a mood in the same group; skipped for "any"
     mood, fav_mood = "".join(_words(song["mood"])), "".join(_words(user_prefs["mood"]))
-    if mood == fav_mood:
+    if _is_any(user_prefs["mood"]):
+        pass
+    elif mood == fav_mood:
         award(MOOD_WEIGHT, f"mood match: {song['mood']}")
     elif _mood_group(mood) is not None and _mood_group(mood) == _mood_group(fav_mood):
         award(MOOD_WEIGHT / 2, f"similar mood: {song['mood']} ~ {user_prefs['mood'].strip()}")
