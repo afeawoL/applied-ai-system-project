@@ -1,0 +1,69 @@
+flowchart TD
+    %% System architecture: AI music assistant (python -m src.main --ask "...")
+    %% Solid arrows = main data flow. Dotted arrows = fallbacks, configuration, logging and testing.
+    user(["👤 Listener<br/>plain-English request<br/>e.g. 'calm music for studying, no vocals'"])
+
+    subgraph config["Setup - src/setup_llm.py"]
+        setup["--setup wizard / --check<br/>pick Gemini, Ollama, llama.cpp or offline<br/>starts Ollama, offers model download"]
+        env[(".env (git-ignored)<br/>provider, model, API key")]
+    end
+
+    subgraph agent["MusicAgent.run() - src/agent.py"]
+        guardIn["1. Guard input<br/>guardrails.check_request<br/>rejects empty text, trims long text"]
+        retrieve["2. Retrieve notes<br/>knowledge.py BM25 search"]
+        plan["3. Plan a taste profile<br/>LLM with JSON schema + few-shot examples<br/>genre, mood, energy, acoustic, instrumental"]
+        offline["Offline planner<br/>alias matches in the knowledge base"]
+        validate{"4. Validate profile<br/>guardrails.check_profile<br/>labels in catalog, energy 0-1"}
+        recommend["5. Recommend<br/>recommender.recommend_songs<br/>deterministic scoring, top k"]
+        checks["6. Rule checks<br/>guardrails.check_results<br/>weak match, vocals, energy gap, acoustic"]
+        critique{"7. Self-critique<br/>LLM reviews the list"}
+        revise["Revise profile<br/>kept only if rule checks don't get worse<br/>and stated preferences are unchanged"]
+        explain["8. Explain picks<br/>LLM grounded in score reasons + notes"]
+        checkExp{"Explanation guardrail<br/>guardrails.check_explanations<br/>one per song, no unknown citations"}
+        fallbackExp["Rule-based explanations"]
+    end
+
+    kb[("data/knowledge/<br/>genres.md · moods.md · activities.md")]
+    songs[("data/songs.csv<br/>20 songs")]
+    llm["LLM backend - src/llm.py<br/>Gemini API or local Ollama / llama.cpp<br/>retries, errors raised as LLMError"]
+    output(["Terminal output - src/main.py<br/>interpreted profile, top k with explanations,<br/>confidence, catalog notes, check warnings"])
+    trace[("logs/trace-*.json + logs/agent.log<br/>every step, prompt result and decision")]
+
+    subgraph humans["Human and automated checking"]
+        review["👤 Listener / developer<br/>reads explanations, warnings<br/>and saved traces"]
+        pytest["pytest<br/>tests/test_recommender.py"]
+    end
+
+    %% Main flow
+    user --> guardIn --> retrieve --> plan --> validate
+    kb --> retrieve
+    validate -- "valid" --> recommend
+    validate -- "invalid: error sent back to the LLM (max 2 repairs)" --> plan
+    songs --> recommend
+    recommend --> checks --> critique
+    critique -- "satisfied" --> explain
+    critique -- "not satisfied + revised profile" --> revise
+    revise -- "re-rank (max 1 round)" --> recommend
+    explain --> checkExp
+    checkExp -- "passes" --> output
+    checkExp -- "fails" --> fallbackExp --> output
+    output --> review
+
+    %% LLM calls
+    plan <-.-> llm
+    critique <-.-> llm
+    explain <-.-> llm
+
+    %% Fallbacks when no LLM is configured or it fails
+    plan -. "LLM unavailable or repairs used up" .-> offline
+    kb -.-> offline
+    offline --> validate
+    checks -. "offline mode: no critique" .-> explain
+    explain -. "offline mode" .-> fallbackExp
+
+    %% Configuration, logging and testing
+    setup --> env
+    env -. "configures" .-> llm
+    agent -. "every step logged" .-> trace
+    trace --> review
+    pytest -. "tests scoring and validation" .-> recommend
