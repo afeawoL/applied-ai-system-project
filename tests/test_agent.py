@@ -11,6 +11,7 @@ from src import agent as agent_module
 from src import guardrails, setup_llm
 from src.agent import MusicAgent, offline_plan
 from src.knowledge import KnowledgeBase
+from src import llm
 from src.llm import LLMError, to_gemini_schema
 from src.recommender import load_songs, recommend_songs, score_song
 
@@ -179,3 +180,14 @@ def test_gemini_schema_conversion():
                                   "required": ["x"], "additionalProperties": False})
     assert converted == {"type": "OBJECT", "required": ["x"], "propertyOrdering": ["x"],
                          "properties": {"x": {"type": "BOOLEAN", "nullable": True}}}
+
+
+def test_provider_override_ignores_the_other_providers_model(monkeypatch):
+    monkeypatch.setattr(llm, "load_env", lambda *a, **k: None)
+    for key, value in {"LLM_PROVIDER": "ollama", "LLM_MODEL": "qwen2.5:7b", "GEMINI_API_KEY": "test-key"}.items():
+        monkeypatch.setenv(key, value)
+    monkeypatch.delenv("GEMINI_MODEL", raising=False)
+    monkeypatch.delenv("LLM_BASE_URL", raising=False)
+    assert llm.client_from_env().model == "qwen2.5:7b"
+    gemini = llm.client_from_env("gemini")
+    assert gemini.provider == "gemini" and gemini.model == llm.PROVIDERS["gemini"][1]

@@ -53,8 +53,9 @@ WITH_VOCALS = re.compile(r"\b(vocals?|lyrics?|singing|sing[- ]?along|vocalist)\b
 ACOUSTIC = re.compile(r"\b(acoustic|unplugged)\b", re.I)
 PRODUCED = re.compile(r"\b(electronic|synths?|produced|electric|digital)\b", re.I)
 MISSING_GENRES = [  # common genres the catalog doesn't have, so the planner can say so
-    "polka", "k-pop", "kpop", "opera", "gospel", "punk", "blues", "salsa", "disco",
-    "funk", "grunge", "emo", "latin", "afrobeats", "bossa nova", "flamenco", "drill", "musicals",
+    "polka", "opera", "gospel", "salsa", "grunge", "afrobeats", "bossa nova", "flamenco",
+    "drill", "musicals", "show tunes", "sea shanty", "sea shanties", "barbershop", "j-pop",
+    "jpop", "anime", "dubstep", "drum and bass", "ska", "tango", "samba",
 ]
 GROUP_ENERGY = {"calm": 0.30, "upbeat": 0.75, "intense": 0.88, "melancholy": 0.35}
 
@@ -148,8 +149,8 @@ Request: "music for writing my thesis, nothing with words"
 Request: "pump-up songs for leg day"
 {"rationale": "Leg day is a workout: intense and very energetic, any genre.", "genre": "any", "mood": "intense", "energy": 0.9, "likes_acoustic": false, "wants_instrumental": null, "catalog_gap": null}
 
-Request: "k-pop dance hits"
-{"rationale": "Dance hits are happy and energetic; the catalog has no K-pop, pop is closest.", "genre": "pop", "mood": "happy", "energy": 0.85, "likes_acoustic": false, "wants_instrumental": null, "catalog_gap": "The catalog has no K-pop, so I used pop."}
+Request: "j-pop dance hits"
+{"rationale": "Dance hits are happy and energetic; the catalog has no J-pop, and K-pop is the closest style.", "genre": "k-pop", "mood": "happy", "energy": 0.85, "likes_acoustic": false, "wants_instrumental": null, "catalog_gap": "The catalog has no J-pop, so I used K-pop."}
 
 Request: "a mellow acoustic evening by the fire"
 {"rationale": "Mellow means chill and low energy; acoustic was requested.", "genre": "any", "mood": "chill", "energy": 0.3, "likes_acoustic": true, "wants_instrumental": null, "catalog_gap": null}"""

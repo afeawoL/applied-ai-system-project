@@ -24,14 +24,20 @@ flowchart TD
     end
 
     kb[("data/knowledge/<br/>genres.md · moods.md · activities.md")]
-    songs[("data/songs.csv<br/>20 songs")]
+    subgraph dataPrep["Data preparation - scripts/build_catalog.py"]
+        spotify[("Spotify Tracks Dataset<br/>114,000 tracks with audio features")]
+        build["build_catalog.py<br/>top 50 per genre x 24 genres, deduplicated,<br/>moods derived from valence + energy"]
+    end
+    songs[("data/songs.csv<br/>1,200 real songs")]
     llm["LLM backend - src/llm.py<br/>Gemini API or local Ollama / llama.cpp<br/>retries, errors raised as LLMError"]
     output(["Terminal output - src/main.py<br/>interpreted profile, top k with explanations,<br/>confidence, catalog notes, check warnings"])
     trace[("logs/trace-*.json + logs/agent.log<br/>every step, prompt result and decision")]
 
     subgraph humans["Human and automated checking"]
         review["👤 Listener / developer<br/>reads explanations, warnings<br/>and saved traces"]
-        pytest["pytest: 31 tests<br/>test_recommender.py + test_agent.py<br/>fake LLM with scripted bad answers"]
+        pytest["pytest: 41 tests<br/>scoring, catalog, guardrails, fallbacks<br/>fake LLM with scripted bad answers"]
+        evaluator["src/evaluate.py<br/>14 fixed requests with pass/fail criteria<br/>offline vs Gemini vs local model"]
+        results[("docs/evaluation/<br/>results tables + JSON")]
     end
 
     %% Main flow
@@ -68,3 +74,9 @@ flowchart TD
     trace --> review
     pytest -. "tests scoring and validation" .-> recommend
     pytest -. "tests guardrails, repairs and fallbacks" .-> agent
+    evaluator -. "runs requests through" .-> agent
+    evaluator --> results --> review
+
+    %% Data preparation
+    spotify --> build --> songs
+    build -. "rewrites catalog facts" .-> kb

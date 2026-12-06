@@ -243,9 +243,13 @@ def client_from_env(provider: Optional[str] = None, model: Optional[str] = None)
         raise ValueError(f"unknown LLM provider {provider!r}; choose from {', '.join(PROVIDERS)}")
 
     default_url, default_model = PROVIDERS[provider]
-    base_url = os.environ.get("LLM_BASE_URL", "").strip() or default_url
+    # LLM_MODEL and LLM_BASE_URL belong to the configured provider: when --provider
+    # picks a different one, ignore them (otherwise "qwen2.5:7b" would be sent to Gemini)
+    same_provider = provider == os.environ.get("LLM_PROVIDER", "").strip().lower()
+    env_model = os.environ.get("LLM_MODEL", "").strip() if same_provider else ""
+    base_url = (os.environ.get("LLM_BASE_URL", "").strip() if same_provider else "") or default_url
     if provider == "gemini":
-        model = model or os.environ.get("LLM_MODEL") or os.environ.get("GEMINI_MODEL") or default_model
+        model = model or os.environ.get("GEMINI_MODEL", "").strip() or env_model or default_model
         return GeminiClient(api_key, model.strip(), base_url)
-    model = model or os.environ.get("LLM_MODEL") or default_model
+    model = model or env_model or default_model
     return OpenAICompatClient(provider, model.strip(), base_url)

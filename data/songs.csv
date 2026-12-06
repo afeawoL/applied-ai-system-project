@@ -1,21 +1,1201 @@
-id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness,instrumentalness,popularity
-1,Sunrise City,Neon Echo,pop,happy,0.82,118,0.84,0.79,0.18,0.02,82
-2,Midnight Coding,LoRoom,lofi,chill,0.42,78,0.56,0.62,0.71,0.88,54
-3,Storm Runner,Voltline,rock,intense,0.91,152,0.48,0.66,0.10,0.10,61
-4,Library Rain,Paper Lanterns,lofi,chill,0.35,72,0.60,0.58,0.86,0.92,47
-5,Gym Hero,Max Pulse,pop,intense,0.93,132,0.77,0.88,0.05,0.03,88
-6,Spacewalk Thoughts,Orbit Bloom,ambient,chill,0.28,60,0.65,0.41,0.92,0.95,33
-7,Coffee Shop Stories,Slow Stereo,jazz,relaxed,0.37,90,0.71,0.54,0.89,0.80,41
-8,Night Drive Loop,Neon Echo,synthwave,moody,0.75,110,0.49,0.73,0.22,0.65,57
-9,Focus Flow,LoRoom,lofi,focused,0.40,80,0.59,0.60,0.78,0.90,50
-10,Rooftop Lights,Indigo Parade,indie pop,happy,0.76,124,0.81,0.82,0.35,0.05,69
-11,Requiem for Autumn,Elm Quartet,classical,melancholy,0.22,66,0.18,0.20,0.95,0.97,28
-12,Crown Heights,Kilo Verse,hip hop,confident,0.78,94,0.62,0.85,0.08,0.01,91
-13,Dust Road Home,Willow Creek,country,nostalgic,0.55,104,0.58,0.61,0.72,0.04,63
-14,Iron Furnace,Blacksteel,metal,angry,0.97,168,0.22,0.45,0.03,0.15,38
-15,Island Time,Coral Sound,reggae,uplifting,0.58,84,0.86,0.80,0.40,0.08,58
-16,Velvet Hours,Amber Lane,r&b,romantic,0.48,72,0.66,0.70,0.30,0.02,74
-17,Banjo Breakdown,Hollow Pines,bluegrass,energetic,0.88,140,0.80,0.68,0.90,0.70,25
-18,Last Train Out,Grey Harbor,folk,sad,0.30,76,0.20,0.35,0.82,0.03,44
-19,Neon Euphoria,Pulse Theory,edm,euphoric,0.95,128,0.88,0.92,0.02,0.45,85
-20,Glass Afternoon,Lumen Drift,downtempo,dreamy,0.32,85,0.45,0.55,0.10,0.75,36
+id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness,instrumentalness,popularity,explicit,album,spotify_id
+1,Distractions,Timothy Infinite,lofi,focused,0.41,86.8,0.284,0.476,0.844,0.895,55,False,As The Curtain Falls,3jNkhv4Hn6MnogaKf6qJMk
+2,Shoreditch,Clint Is Quinn,lofi,focused,0.105,80.0,0.396,0.636,0.923,0.933,55,False,Shoreditch,0CQq9NEFcGNi3FMxpMKwj4
+3,Skin Tone,Timothy Infinite,lofi,melancholy,0.484,83.7,0.197,0.662,0.685,0.883,54,False,Sudden Impulses,0tL9E43q9uXQftXBeZMM8D
+4,Ritual,Talented Mr Tipsy,lofi,moody,0.717,90.1,0.401,0.657,0.751,0.878,53,False,Ritual,6qbe2xJVwt7wwpeocsrVvc
+5,Neon Tapestries,Dusty Decks,lofi,focused,0.155,162.3,0.44,0.657,0.472,0.92,53,False,Neon Tapestries,1oQt6kTiuPsQEFaHWFH6Pl
+6,Strummer Boy,Dusty Decks,lofi,focused,0.36,84.9,0.417,0.681,0.926,0.95,52,False,RPM,6iEEf0a4KOHbOsbJ4TslLY
+7,After Surf Sandwich,Breakfast For Brunch,lofi,focused,0.357,150.0,0.324,0.63,0.783,0.861,52,False,Post It Beats Pt.1,0PMlGvzeLrQ27h8oGyfGMV
+8,Chapman,Olivier Abeille,lofi,focused,0.295,69.0,0.279,0.586,0.86,0.777,52,False,Chapman,16N0uGSoGeW41PrPCEnh8T
+9,Youth,Ensidya,lofi,focused,0.133,78.0,0.262,0.675,0.513,0.927,51,False,Youth,0w1Bmnum1Fk0Unjy5Ok2ov
+10,Views from Yamashita Park,Nathan Kawanishi,lofi,focused,0.253,110.0,0.382,0.706,0.941,0.921,51,False,Nostalgia,55F8bO2fpwlUyFa4AFPJQa
+11,r u kiddin me?,Wibke Komi,lofi,melancholy,0.458,174.1,0.215,0.592,0.284,0.883,51,False,r u kiddin me?,06K21lIuMVgM5U8DpJTdOK
+12,wandsworth park,flowtide,lofi,melancholy,0.378,80.1,0.241,0.712,0.93,0.917,51,False,wandsworth park,4fWFGd70ErhNWIr3B1caod
+13,Elastic,4to28,lofi,focused,0.41,112.5,0.587,0.736,0.036,0.854,50,False,Elastic,2L2aSrua8ZBRMogFhF6I1Q
+14,Latex,Sail & Weep,lofi,relaxed,0.362,87.0,0.564,0.689,0.825,0.454,50,False,Latex,2IfYpqvhlKUQ7BcURXGWHo
+15,Eskgrow,Moon Ladder,lofi,focused,0.39,168.1,0.609,0.69,0.835,0.944,50,False,Epsom Road,4SMMdkI3aMh08Ntf9DxuCh
+16,Morning Stretch,Timothy Infinite,lofi,confident,0.501,166.3,0.542,0.705,0.453,0.039,50,False,As The Sun Rises,4BfOkMlyoev0VEN5ClXMby
+17,neomatter,O k O,lofi,melancholy,0.371,83.0,0.1,0.67,0.57,0.891,49,False,neomatter,5ZOwkvgMAeI0G2USq0cIFQ
+18,Low 5,Beatnugget,lofi,focused,0.301,160.0,0.744,0.733,0.919,0.784,49,False,Low 5,5pEWbaagNCVwabOEPrEy1m
+19,Seven,Von Von Bon,lofi,focused,0.32,90.0,0.407,0.691,0.829,0.687,49,False,Seven,3UdSY1SgSF60lpYdMbmeXm
+20,Night Blue Skies,Midnight Smoothie,lofi,uplifting,0.602,85.0,0.527,0.543,0.008,0.867,49,False,Night Blue Skies,69oebUHeibzbgcD1MUsSsl
+21,moog me up,Wibke Komi,lofi,focused,0.315,80.1,0.281,0.602,0.662,0.927,49,False,moog me up,0A8jHHS6r4XsCKq1NKLIZQ
+22,Beat Soup,Beat Oven,lofi,focused,0.295,80.0,0.949,0.727,0.402,0.887,49,False,Beat Soup,2FnpKIYWlU8oPpwlT9049r
+23,12 Weeks,huglord,lofi,melancholy,0.411,85.0,0.249,0.584,0.84,0.853,49,False,12 Weeks,2LQvFDHnUiT3D612LHntIN
+24,Common Sunflower,Magn Us,lofi,uplifting,0.484,87.0,0.552,0.799,0.722,0.916,49,False,Common Sunflower,2LWBOPGmgxCI9awFaBN5JL
+25,Whispered Winds,"Ensidya, Fractite",lofi,melancholy,0.205,140.0,0.088,0.622,0.909,0.884,49,False,Whispered Winds,2bkaAE4VM6lLeygzWsakdz
+26,A Long Way,Ensidya,lofi,melancholy,0.151,160.1,0.131,0.761,0.716,0.898,49,False,A Long Way,0URH3UrDV3zoeCxGCW6UEL
+27,Ditty,Dusty Decks,lofi,focused,0.446,154.0,0.562,0.689,0.244,0.89,49,False,Neon Tapestries,71WxHp7zJA2MEmc2sqDTpI
+28,Chanterelle,Silva Sax,lofi,focused,0.205,85.2,0.586,0.781,0.398,0.89,49,False,Cartoons & Cereal,3JSg9IUjqze3mySqLn4HmT
+29,Windowsills,Oscar Hollis,lofi,melancholy,0.161,88.0,0.169,0.737,0.909,0.941,48,False,Windowsills & Green Falls,6flksSGb0Z9WZYXzaRIQaM
+30,Wonderland,So_nny,lofi,focused,0.369,80.0,0.726,0.726,0.841,0.84,48,False,Wonderland,6qeMnGssbQmFZQ4NA9NPT2
+31,Peach Sky,Moodula,lofi,melancholy,0.287,84.9,0.205,0.497,0.641,0.899,48,False,Echo Cliff,553ntYSPcu70QIRXtBjAHD
+32,3 Days in Kadiköy,Matt Large,lofi,moody,0.555,172.2,0.478,0.584,0.28,0.849,48,False,3 Days in Kadiköy,5XsrMxCmiQsx7zaRn4t3W2
+33,"Why, Yes My Good Sir",Beat Oven,lofi,melancholy,0.441,174.0,0.183,0.668,0.523,0.918,48,False,GROOVE!,1D5NGDRg9CFCIm6WXgjtd8
+34,Water under the Bridge,Matt Large,lofi,happy,0.653,81.0,0.784,0.748,0.053,0.948,48,False,Rare Breed,2hkWgVbqRizZklKGPInc5x
+35,Can We Just Vibe?,Talented Mr Tipsy,lofi,happy,0.827,170.0,0.821,0.553,0.01,0.844,48,False,Can We Just Vibe?,0wmr45zDNsSMy9cRgddm4E
+36,Rosé For Breakfast,PIÑA PINK,lofi,melancholy,0.213,79.0,0.14,0.726,0.973,0.909,48,False,Rosé For Breakfast,7cO2sDDjsSG6altNBcy8h6
+37,Show Me How Good It Can Get,"Sarah, the Illstrumentalist",lofi,happy,0.492,90.0,0.842,0.714,0.187,0.83,48,False,Show me how good it can get,6oXmftIjSNes0BS1s4xHHI
+38,old coffee,wavcrush,lofi,melancholy,0.308,77.5,0.153,0.738,0.371,0.878,48,False,would grain,77xtU9g1P9ls01NA3Jj4F2
+39,Stickwithit,Recaps,lofi,focused,0.407,82.5,0.381,0.697,0.424,0.853,48,False,Stickwithit,4oHP5Y5kJXrnNPh6M7iMsn
+40,On The Cloud,DGHTR,lofi,melancholy,0.319,110.0,0.152,0.767,0.632,0.941,48,False,On the Cloud,1U6LYBh6HZXaaQu3QJlDLm
+41,Limoncello,Green Bicycle,lofi,melancholy,0.482,95.0,0.124,0.605,0.288,0.853,48,False,Limoncello,3hiMfIXRuD4OAjD6F5VLQb
+42,One Two Tree,Joi Casette,lofi,focused,0.263,80.0,0.379,0.797,0.576,0.786,47,False,One Two Tree,1tNwm7phOIMzGC1VO9Dggr
+43,humify,hope mona,lofi,focused,0.198,77.2,0.341,0.496,0.947,0.885,47,False,humify,4wkQzdybc3qK4nNaxHLzvO
+44,Brooklyn,Lazy Leopard,lofi,focused,0.368,146.0,0.616,0.755,0.117,0.839,47,False,Brooklyn,6dtGKLkb3KjWffRKNDfrYu
+45,Tokyo Trainspotting,Nathan Kawanishi,lofi,happy,0.526,78.0,0.944,0.595,0.778,0.875,47,False,Nostalgia,1bFNVPttUZyzRxfsJAFkJx
+46,are and be,wavcrush,lofi,focused,0.189,79.1,0.435,0.633,0.817,0.906,47,False,pair of dice,16KKyq1VNR1QFYqX9lBX1a
+47,Falling Leaves,major7th,lofi,focused,0.349,75.0,0.561,0.806,0.597,0.766,47,False,Falling Leaves,1LpLdL8nYXqSwaGOcx1CDo
+48,Out Of Order,Tzeri,lofi,melancholy,0.214,80.0,0.193,0.631,0.958,0.912,47,False,Out Of Order,5UgCKTRv3o4HrS5gOLUN4b
+49,Temporality,Savage Bops,lofi,melancholy,0.46,85.0,0.262,0.563,0.915,0.869,47,False,Temporality,5UNOJl1CnxZ36iTh3IEHo2
+50,Between The Lines,Wasted Glitter,lofi,uplifting,0.63,90.0,0.603,0.738,0.235,0.894,47,False,Between The Lines,0xu4nHvp3S4wVFc685Z9EY
+51,Experience,"Ludovico Einaudi, Daniel Hope, I Virtuosi Italiani",classical,melancholy,0.449,92.5,0.036,0.447,0.934,0.961,79,False,In A Time Lapse,1BncfTJAWxrsxyT9culBrj
+52,Nuvole Bianche,Ludovico Einaudi,classical,melancholy,0.058,132.6,0.045,0.191,0.961,0.89,73,False,Una Mattina,3weNRklVDqb4Rr5MhKBR3D
+53,River Flows In You,Yiruma,classical,melancholy,0.22,145.2,0.116,0.315,0.987,0.943,71,False,Yiruma 2nd Album 'First Love' (The Original & the Very First Recording),2agBDIr9MYDUducQPC1sFU
+54,Nowesind,Jacob David,classical,focused,0.09,114.5,0.318,0.304,0.903,0.907,70,False,Nowesind,2p5THyuNwpJ9c7ex3TN383
+55,Una Mattina,Ludovico Einaudi,classical,melancholy,0.03,131.4,0.07,0.231,0.991,0.878,70,False,Una Mattina,0Dkibk70FDp6t7eOZNemNQ
+56,Gymnopédie No. 1,"Erik Satie, Philippe Entremont",classical,focused,0.013,72.8,0.356,0.468,0.994,0.937,70,False,Erik Satie & Friends,5NGtFXVpXSvwunEIGeviY3
+57,"The Carnival of the Animals, R. 125: XIII. The Swan (Arr. for Cello and Piano)","Camille Saint-Saëns, Yo-Yo Ma, Kathryn Stott",classical,melancholy,0.016,128.1,0.057,0.169,0.986,0.86,70,False,Songs from the Arc of Life,0jOnZhF75V68VsBObWx2XO
+58,"Sonata No. 14 ""Moonlight"" in C-Sharp Minor"", Op. 27 No. 2: I. Adagio sostenuto","Ludwig van Beethoven, Paul Lewis",classical,melancholy,0.005,170.6,0.151,0.184,0.995,0.887,69,False,"Beethoven: Piano Sonatas, Vol.3",3DNRdudZ2SstnDCVKFdXxG
+59,"Cello Suite No. 1 in G Major, BWV 1007: I. Prélude","Johann Sebastian Bach, Yo-Yo Ma",classical,focused,0.157,73.3,0.304,0.275,0.89,0.842,69,False,"Bach: Cello Suites Nos. 1, 5 & 6",17i5jLpzndlQhbS4SrTd0B
+60,Fracture,Stephan Moccio,classical,melancholy,0.019,85.3,0.126,0.324,0.99,0.934,69,False,Fracture,2m2GJpBjQNNphaCgBeoj7R
+61,Vaseegara,Bombay Jayashri,classical,relaxed,0.293,143.8,0.637,0.695,0.596,0.016,68,False,Minnalae,3YRj4jmwois2ctPnhwSwFo
+62,Merry-Go-Round of Life - from 'Howl's Moving Castle',Joe Hisaishi,classical,melancholy,0.287,71.6,0.185,0.239,0.876,0.644,68,False,FREEDOM PIANO STORIES 4,39uLYYZytVUwcjgeYLI409
+63,"Clair de Lune, L. 32","Claude Debussy, Martin Jones",classical,melancholy,0.005,65.8,0.04,0.335,0.994,0.912,68,False,Debussy: Clair De Lune and Other Piano Favourites,5u5aVJKjSMJr4zesMPz7bL
+64,Through The Fire And Flames,DragonForce,classical,intense,0.953,199.9,0.14,0.153,0.002,0.006,67,False,Inhuman Rampage,2eB7JqIY4hTTSz31h6bjwR
+65,"Nocturne No. 2 in E-Flat Major, Op. 9 No. 2","Frédéric Chopin, Daniel Barenboim",classical,melancholy,0.009,79.3,0.093,0.442,0.984,0.936,67,False,Chopin: Nocturnes,1VNvsvEsUpuUCbHpVop1vo
+66,Hourglass,Jiří Horák,classical,focused,0.008,77.7,0.334,0.431,0.995,0.932,66,False,Hourglass,2UscVwaSo0fbaX5QxVgqH8
+67,"Chopin: Nocturne No. 20 in C-Sharp Minor, Op. Posth.","Frédéric Chopin, Mikhail Pletnev",classical,melancholy,0.005,163.7,0.186,0.225,0.992,0.881,66,False,"Chopin: Piano Sonata No. 2, Nocturnes, Barcarolle & Scherzo",2MSgFefjK0T7Iwjvr3OKqV
+68,Gnossienne No. 1,"Erik Satie, Alena Cherny",classical,melancholy,0.006,71.8,0.037,0.376,0.996,0.944,66,False,Gnossienne No. 1,5fdp9rXfEixCGLM1Og4EN1
+69,One Summer Day,Joe Hisaishi,classical,melancholy,0.196,78.8,0.062,0.41,0.953,0.892,65,False,Spirited Away Soundtrack,3gFQOMoUwlR6aUZj81gCzu
+70,Rue des trois frères,Fabrizio Paterlini,classical,melancholy,0.169,138.9,0.107,0.348,0.959,0.889,65,False,Fragments Found,3lSOZb5rruEnFbe9xWELF6
+71,"Tchaikovsky: Swan Lake, Op. 20, Act II: No. 10, Scene. Moderato","Pyotr Ilyich Tchaikovsky, André Previn, London Symphony Orchestra",classical,melancholy,0.164,58.3,0.071,0.136,0.911,0.916,65,False,Tchaikovsky: Swan Lake,2xizRhme7pYeITbH1NLLGt
+72,"Vivaldi Variation (Arr. for Piano from Concerto for Strings in G Minor, RV 156)","Antonio Vivaldi, Florian Christl",classical,melancholy,0.258,78.8,0.097,0.429,0.957,0.893,65,False,"Vivaldi Variation (Arr. for Piano from Concerto for Strings in G Minor, RV 156)",3Dgmyz32dxvtxvUTPS0CUI
+73,Box of Memories,Josh Kramer,classical,melancholy,0.046,130.0,0.172,0.3,0.986,0.897,65,False,Box of Memories,0I9HIOTtaXrX968btEa3DA
+74,The Theory of Everything,Jóhann Jóhannsson,classical,melancholy,0.118,104.0,0.175,0.421,0.842,0.938,64,False,The Theory of Everything (Original Motion Picture Soundtrack),5fJD7wh9yoSTpl9d5rgl7l
+75,"Bagatelle No. 25 in A Minor, WoO 59 ""Für Elise""","Ludwig van Beethoven, Igor Levit",classical,melancholy,0.031,125.6,0.118,0.289,0.987,0.911,64,False,"Für Elise, Bagatelle No. 25 in A Minor, WoO 59",3zLTPuucd3e6TxZnu2dlVS
+76,"Piano Concerto No. 21 in C Major, K. 467: II. Andante","Wolfgang Amadeus Mozart, London Mozart Players, Howard Shelley",classical,melancholy,0.031,179.2,0.063,0.137,0.982,0.972,64,False,"Mozart: Piano Concertos, Vol. 6",429GaRIWKJ3EU1GAQPbLcr
+77,"Für Elise, WoO 59","Ludwig van Beethoven, Nelly Kokinos",classical,melancholy,0.108,126.9,0.18,0.303,0.994,0.877,63,False,Beethoven Greatest Hits,6MQAB3vorg90FA3tQpbYXK
+78,"The Four Seasons - Winter in F Minor, RV. 297: I. Allegro non molto","Antonio Vivaldi, Adrian Chandler, La Serenissima",classical,focused,0.247,162.1,0.394,0.4,0.818,0.64,63,False,"The Four Seasons & Concertos for Bassoon and Violin ""in tromba marina""",0ROMalDdNg3L2HoZP4qFyJ
+79,Zara Zara,Bombay Jayashri,classical,relaxed,0.268,143.8,0.62,0.643,0.593,0.0,62,False,Rehnaa Hai Terre Dil Mein,4Q7Q9bmbY5Lo7YamHngO4O
+80,Chalkboard,Jóhann Jóhannsson,classical,melancholy,0.109,92.7,0.08,0.432,0.889,0.772,62,False,The Theory of Everything (Original Motion Picture Soundtrack),7bJ6xGa3RG2dQgNiK10uAv
+81,Pull Me Under,Dream Theater,classical,intense,0.941,102.2,0.278,0.532,0.001,0.053,62,False,Images and Words,5CPXR6lDTvngxtmMZxnWmC
+82,"Requiem, K. 626: Lacrimosa","Wolfgang Amadeus Mozart, Michael Finnissy, Academy of Ancient Music, Stephen Cleobury, Choir of King's College, Cambridge",classical,melancholy,0.09,132.0,0.041,0.162,0.944,0.917,62,False,Mozart: Requiem Realisations,3oHSL6pt9LpNrQZuQGu9wL
+83,Kiss The Rain,Yiruma,classical,melancholy,0.052,132.7,0.182,0.56,0.99,0.905,61,False,Yiruma 3rd Album 'From The Yellow Room' (The Original & the Very First Recording),7vd1j4IDTU0koES9M8dvBQ
+84,"Symphony No. 25 in G Minor, K. 183: I. Allegro con brio","Wolfgang Amadeus Mozart, Academy of St. Martin in the Fields, Sir Neville Marriner",classical,focused,0.237,79.9,0.357,0.428,0.987,0.896,61,False,Amadeus,64ta7ZvTJeThz7Ns4LmAHS
+85,Kajra Re,"Shankar, Ehsaan, Loy, Alisha Chinai, Shankar Mahadevan, Gulzar",classical,happy,0.898,92.0,0.68,0.484,0.365,0.0,59,False,Bunty Aur Babli,72HdutlIHBZJ7WT1xVAAZT
+86,Zara Zara - LoFi Chill,"Bombay Jayashri, Swattrex",classical,sad,0.308,118.2,0.241,0.583,0.581,0.011,59,False,Hindi LoFi Vibe,3tp3ij9dtY3CacQgd1OvRf
+87,Afterthought,Elliott Jacqués,classical,melancholy,0.103,64.9,0.041,0.367,0.98,0.951,59,False,Finding Beauty,5BMOKxB68b72YxWVnbq6Zf
+88,Cornfield Chase - Piano-Cello Version,Michael Forster,classical,melancholy,0.216,99.6,0.109,0.325,0.977,0.861,57,False,Piano Chill,0dn7lN2ky5BnUJNoELXh3i
+89,River Flows in You - Orchestra Version,Yiruma,classical,melancholy,0.201,74.4,0.04,0.086,0.915,0.943,57,False,The Rewritten Memories,02xd7yuAEiLOF7rt4zlPep
+90,Another Day,Dream Theater,classical,moody,0.614,140.6,0.343,0.454,0.002,0.0,55,False,Images and Words,69kZsoRrSf7GBTSdJ4BjqA
+91,Ouroboros,Dominique Charpentier,classical,melancholy,0.105,167.4,0.186,0.323,0.936,0.929,54,False,Ouroboros,2xtRlDiWDZw7B6JsdIdaER
+92,The Best For You,Nana Ou-Yang,classical,sad,0.338,184.1,0.1,0.461,0.632,0.0,54,False,NANA I,4WMCn6s4BZZPfQT3DJbB47
+93,Scene Eight: The Spirit Carries On,Dream Theater,classical,melancholy,0.544,127.3,0.283,0.321,0.293,0.0,54,False,"Metropolis, Pt. 2: Scenes from a Memory",7ycz6sgZWp4wvF53BZVTjE
+94,Clearly,"Roger Eno, Scoring Berlin",classical,melancholy,0.052,62.7,0.037,0.336,0.952,0.955,53,False,The Turning Year,55tehuewleUyLqkKuovHkQ
+95,Enchanting Flute,Rakesh Chaurasia,classical,melancholy,0.328,100.0,0.175,0.445,0.846,0.866,50,False,Krishna Aur Kans,0zqWV67DuqFzLXiLJsAk9Z
+96,"Préludes / Book 1, L. 117: 8. La fille aux cheveux de lin","Claude Debussy, Jean-Rodolphe Kars",classical,melancholy,0.005,72.3,0.216,0.285,0.995,0.844,50,False,Classical Music for the Background: Debussy,200gL9XQL8v2qF7aMPEJqf
+97,Always Loved,"Kristoffer Wallin, Simon Wester",classical,melancholy,0.108,111.9,0.245,0.446,0.968,0.981,50,False,Always Loved,6rWsyS59S7nMaxkaCfHRZ0
+98,Sri Venkateshwara Suprabhatham,M. S. Subbulakshmi,classical,relaxed,0.408,85.5,0.798,0.605,0.955,0.0,48,False,Sri Venkatesa Suprabhatham,1C2MHvFmeoFpExBtWOiQ4Z
+99,Vizhigalile,"V. Selvaganesh, Karthik, Chinmayi",classical,confident,0.518,159.9,0.527,0.612,0.639,0.0,47,False,Kulla Nari Kootam (Original Motion Picture Soundtrack),0rFdbImiFCvAY8jD2aE391
+100,Vinayagane Vinai Theerpavane Revival,Sirkazhi Govindarajan,classical,uplifting,0.666,99.9,0.653,0.42,0.818,0.123,47,False,Vinayagar - Murugan Songs Tamil Devotionl -Revival,0NHlPYnisv4NcPCa4a6qcG
+101,Apocalypse,Cigarettes After Sex,ambient,melancholy,0.467,94.5,0.182,0.37,0.021,0.572,84,False,Cigarettes After Sex,0yc6Gst2xkRu0eMLeRMGCX
+102,K.,Cigarettes After Sex,ambient,dreamy,0.4,93.7,0.327,0.454,0.139,0.846,78,False,Cigarettes After Sex,1FWsomP9StpCcXNWmJk8Cl
+103,Sunsetz,Cigarettes After Sex,ambient,melancholy,0.479,75.4,0.131,0.405,0.053,0.795,78,False,Cigarettes After Sex,0SpkyS1Q4MD8GaVcP5YjT4
+104,Anchor,Novo Amor,ambient,melancholy,0.407,117.1,0.126,0.457,0.805,0.884,75,False,Bathing Beach,7qH9Z4dJEN0l9bidizW7fq
+105,Glue,Bicep,ambient,energetic,0.798,130.0,0.42,0.853,0.016,0.948,74,False,Bicep,2aJDlirz6v2a4HREki98cP
+106,State Lines,Novo Amor,ambient,sad,0.31,137.5,0.151,0.509,0.959,0.229,73,False,Birthplace,7CoMBpPTwQi2wPT0U0Nr9b
+107,You Are Enough,Sleeping At Last,ambient,moody,0.5,118.0,0.465,0.593,0.707,0.0,73,False,Atlas: I,1Wdj4wRDYS7aT4CoPS0mAH
+108,"Comptine d'un autre été, l'après-midi",Yann Tiersen,ambient,melancholy,0.192,100.8,0.054,0.483,0.991,0.908,73,False,Le Fabuleux destin d'Amélie Poulain (Bande originale du film),14rZjW3RioG7WesZhYESso
+109,Turning Page,Sleeping At Last,ambient,sad,0.371,115.2,0.189,0.307,0.923,0.025,72,False,Turning Page,2kfGoV9a5dbSKCNmUWH2ZF
+110,Touch,Sleeping At Last,ambient,sad,0.104,82.0,0.18,0.415,0.955,0.0,71,False,Atlas: II,4g2WiijzSKzH8PApKDbadN
+111,Test & Recognise - Flume Re-work,"Seekae, Flume",ambient,melancholy,0.579,109.8,0.294,0.544,0.193,0.0,70,False,Test & Recognise (Remixes),24BYTj1tb5ovZcnIbtdTYD
+112,Ontario,"Novo Amor, Ed Tullett, Lowswimmer",ambient,sad,0.223,89.9,0.173,0.409,0.947,0.012,69,False,Heiress,1XZPtZVqcOzzxbYIR7MjQw
+113,Poison Tree,Grouper,ambient,melancholy,0.139,111.3,0.213,0.224,0.961,0.913,69,False,Inca Ore / Grouper,6Q5uDNuuFYa8ToL3CCoHPC
+114,Weightless,Marconi Union,ambient,melancholy,0.22,71.4,0.079,0.139,0.856,0.831,68,False,The Ambient Zone Just Music Cafe Vol 4,6kkwzB6hXLIONkEk9JciA6
+115,Weightless Part 1,Marconi Union,ambient,melancholy,0.206,80.3,0.081,0.078,0.864,0.838,67,False,Weightless (Ambient Transmission Vol. 2),2UZZtkoLOg7IHxeTAdPFvd
+116,Goodness of God - Live,"Bethel Music, Jenn Johnson",ambient,moody,0.67,126.1,0.395,0.466,0.155,0.0,66,False,Victory (Live),1gj9poFl2mLKkguqWo5Y1i
+117,Water,"Bicep, Clara La San",ambient,intense,0.822,130.0,0.363,0.528,0.009,0.192,66,False,Water,09cgbbadzZSKFd1hGN23p5
+118,On the Nature of Daylight,"Max Richter, Louisa Fuller, Natalia Bonner, John Metcalfe, Philip Sheppard, Chris Worsey",ambient,melancholy,0.341,65.4,0.033,0.065,0.154,0.854,65,False,The Blue Notebooks (15 Years),56oReVXIfUO9xkX7pHmEU0
+119,Spring 1 - 2012,"Max Richter, Daniel Hope, Konzerthaus Kammerorchester Berlin, Andre de Ridder",ambient,melancholy,0.341,105.5,0.163,0.701,0.499,0.903,65,False,"Recomposed By Max Richter: Vivaldi, The Four Seasons",5xbuJuQsTVheVZvX2AJVIv
+120,Wind Song,Ludovico Einaudi,ambient,melancholy,0.006,72.7,0.062,0.339,0.986,0.923,65,False,Underwater,48i1p3R9l9f7zjcHPJysZZ
+121,Temple White,Ludovico Einaudi,ambient,melancholy,0.01,72.2,0.212,0.303,0.991,0.953,65,False,Underwater,7elLKWtTEMCbOmYZ37ci9r
+122,saman,Ólafur Arnalds,ambient,dreamy,0.024,108.7,0.426,0.583,0.994,0.847,65,False,re:member,5RqKo9P4DLA0bVyY70cWkr
+123,Where Is My Mind,Maxence Cyrin,ambient,melancholy,0.114,141.8,0.057,0.333,0.906,0.96,64,False,Novö Piano,4jNQkWhuzqrbqQuqanFFJ6
+124,#3,Aphex Twin,ambient,melancholy,0.071,143.3,0.061,0.167,0.911,0.855,64,False,Selected Ambient Works Volume II,2Bc4llhjJBW77I552RgA3L
+125,Ala,Joep Beving,ambient,dreamy,0.116,79.5,0.299,0.324,0.986,0.926,64,False,Trilogy,1ZC21hJb2GASRkaoZvUcCS
+126,La Valse d'Amélie - Version piano,Yann Tiersen,ambient,melancholy,0.179,177.7,0.179,0.194,0.988,0.866,64,False,Le Fabuleux destin d'Amélie Poulain (Bande originale du film),6bpmBNPfQ2KFAW0ik6F9Vq
+127,A Bad Dream That Will Pass Away,Luke Howard,ambient,melancholy,0.055,111.9,0.247,0.386,0.992,0.942,64,False,A Bad Dream That Will Pass Away,6XTKYGyydndSUV3OHHDwZU
+128,Avril 14th,Aphex Twin,ambient,dreamy,0.026,157.8,0.37,0.558,0.996,0.871,64,False,Drukqs,2MZSXhq4XDJWu6coGoXX1V
+129,King of My Heart - Live,"Bethel Music, Steffany Gretzinger",ambient,moody,0.529,136.1,0.395,0.438,0.011,0.0,63,False,Starlight (Live),0qf2iUDfPDtrLeJFmOvVn6
+130,Raise a Hallelujah - Live,"Bethel Music, Jonathan David Helser, Melissa Helser",ambient,intense,0.866,82.0,0.291,0.452,0.004,0.0,63,False,Victory (Live),0YxrPdW9NpNFtqh7Fw0rva
+131,Apricots,Bicep,ambient,moody,0.599,128.0,0.489,0.819,0.347,0.824,63,False,Isles,0WfOuXw05LJq4ik1lVvTzi
+132,Playground Love,"Air, Gordon Tracks",ambient,melancholy,0.423,143.1,0.117,0.33,0.265,0.731,63,False,The Virgin Suicides (Original Motion Picture Score),052z2UsE2wPrHsBJ9tly0g
+133,All I Need (feat. Beth Hirsch),"Air, Beth Hirsch",ambient,sad,0.425,93.9,0.165,0.327,0.878,0.001,63,False,Moon Safari,6T10XPeC9X5xEaD6tMcK6M
+134,Primavera,"Ludovico Einaudi, Robert Ziegler, Royal Philharmonic Orchestra",ambient,melancholy,0.206,141.6,0.136,0.231,0.965,0.856,62,False,Divenire (Deluxe Edition),4BMHp3DkI8VLsuB9Kr0pzu
+135,A Game of Croquet,Jóhann Jóhannsson,ambient,sad,0.043,118.5,0.11,0.22,0.975,0.402,62,False,The Theory of Everything (Original Motion Picture Soundtrack),21lsdnxagzViwbRqNY0tCK
+136,A Model of the Universe,Jóhann Jóhannsson,ambient,melancholy,0.044,90.2,0.067,0.336,0.982,0.96,62,False,The Theory of Everything (Original Motion Picture Soundtrack),5ay0cvjtVAbMLOe8gTadFh
+137,"Dawn - From ""Pride & Prejudice"" Soundtrack","Dario Marianelli, Jean-Yves Thibaudet",ambient,melancholy,0.052,78.9,0.097,0.332,0.991,0.891,62,False,Pride and Prejudice - OST,2k2MprlqkmDMKKOOWGREzW
+138,Dream 1 (before the wind blows it all away) - Pt. 8,Max Richter,ambient,melancholy,0.002,69.3,0.054,0.166,0.988,0.946,62,False,Sleep,1A8qD0Ygjzsby5OmXh1PTa
+139,QKThr,Aphex Twin,ambient,melancholy,0.022,78.7,0.057,0.463,0.993,0.768,62,False,Drukqs,7vuYfz0siJY66fLEiDKnEh
+140,The Last of Us,Gustavo Santaolalla,ambient,moody,0.468,154.6,0.352,0.574,0.867,0.928,61,False,The Last of Us,285ieonEuLkll3zknYK2TY
+141,Dismantle,Peter Sandberg,ambient,dreamy,0.136,100.2,0.396,0.399,0.985,0.895,61,False,Dismantle,7gbSDq9luQx6yVl7HyJGIW
+142,Remembrance,Balmorhea,ambient,melancholy,0.131,121.3,0.143,0.452,0.47,0.898,61,False,"All Is Wild, All Is Silent",7xiw42KTmCcqfZNCZqUcnF
+143,Faithful,Erik Nieder,ambient,melancholy,0.724,140.0,0.284,0.451,0.031,0.0,61,False,Faithful,0sw4u9EcSC2E6rtCCdglHZ
+144,Prélude,Olivia Belli,ambient,melancholy,0.021,151.5,0.064,0.107,0.963,0.877,61,False,Somnio Novo,6HIRhDZd8E7MMkfZDLpV48
+145,Mid Air,GÅEL,ambient,dreamy,0.034,111.9,0.25,0.524,0.995,0.921,61,False,Mid Air,5O3UGMP9XJLbshKKZHsrGN
+146,Wu Wei,De Moi,ambient,melancholy,0.029,68.8,0.037,0.218,0.951,0.565,61,False,Wu Wei,6EOpjNGn34eXLJASVcUksY
+147,pt. 1 Owl Light,Stephan Moccio,ambient,melancholy,0.099,113.6,0.213,0.442,0.983,0.852,61,False,pt. 1 Owl Light,5YvY66JItF2jFFKeB27pmO
+148,Sleeping Lotus,Joep Beving,ambient,melancholy,0.027,68.5,0.188,0.312,0.994,0.885,61,False,Solipsism,6c7uYlmHJtZPnenPjqG7Ir
+149,La femme d'argent,Air,ambient,uplifting,0.737,79.8,0.558,0.517,0.434,0.684,61,False,Moon Safari,3ZzhV6JIDKWvWR7wiKWD0C
+150,Me & My Dog,"Julien Baker, Phoebe Bridgers, Lucy Dacus",ambient,melancholy,0.509,94.0,0.2,0.487,0.58,0.009,61,False,boygenius,74uoN2UfgdUAzwVeFaRUE2
+151,Yggdrasil,Brothers of Metal,metal,moody,0.743,87.0,0.481,0.469,0.002,0.0,62,False,Prophecy of Ragnarök,3V417nSM4Ilh0Tt5CqustV
+152,One Night in Tokyo,Beast In Black,metal,happy,0.977,128.0,0.727,0.469,0.0,0.691,62,False,Dark Connection,2TZtQt10Ajm3wB4MoqluZj
+153,Balls to the Wall,Accept,metal,moody,0.739,118.3,0.328,0.544,0.004,0.0,61,False,Balls To The Wall,2dbOYFfS7r7NAzquRvji9A
+154,Blind and Frozen,Beast In Black,metal,energetic,0.95,146.0,0.497,0.491,0.0,0.0,61,False,Berserker,7iOSeHfKU2EhSKcX7TbjKG
+155,Sweet True Lies,Beast In Black,metal,happy,0.912,136.0,0.661,0.466,0.0,0.003,60,False,From Hell with Love,2cyJkqB2OYHwWWvKGtrJ0r
+156,Koolaid,Accept,metal,angry,0.904,129.0,0.342,0.548,0.0,0.084,59,False,The Rise of Chaos,249XHhBxBOblTCYStaC27L
+157,Life's a Bitch,Accept,metal,happy,0.822,128.0,0.686,0.612,0.001,0.0,59,True,Life's a Bitch,1KyA5lXW7cAgMLwxRdVAu3
+158,Ride of the Valkyries,Brothers of Metal,metal,angry,0.955,145.0,0.386,0.492,0.0,0.0,59,False,Emblas Saga,1npDycvcBm6bTnaajiTv3X
+159,Prophecy of Ragnarök,Brothers of Metal,metal,angry,0.878,135.1,0.137,0.548,0.0,0.04,57,False,Prophecy of Ragnarök,4kpWVGdFjBSoCkIcHVlTqn
+160,Hard Rock Hallelujah,Lordi,metal,energetic,0.947,123.0,0.56,0.557,0.0,0.05,55,False,The Arockalypse,7sZTvm0Sx8umbyQViTE2Qc
+161,Master of Illusion,Battle Beast,metal,energetic,0.889,105.0,0.427,0.56,0.0,0.0,55,False,Circus Of Doom,5uezGrwjyarcPOH8uYGdXk
+162,Eye of the Storm,Battle Beast,metal,energetic,0.935,163.1,0.436,0.433,0.0,0.0,54,False,Circus Of Doom,5GKkwG5vl13DHxcUxFBSTm
+163,The Chosen Ones,Dream Evil,metal,melancholy,0.734,116.0,0.231,0.563,0.012,0.0,54,False,Dragonslayer,7FQvFYg88JndjHvd5tBxwI
+164,Tempest Of Blades,Battle Beast,metal,angry,0.989,137.0,0.145,0.466,0.0,0.571,53,False,Circus Of Doom,62TCEZic6RfrMkC2jkJQ2S
+165,The Book of Heavy Metal (March of the Metallians),Dream Evil,metal,angry,0.944,154.2,0.374,0.386,0.0,0.015,52,False,The Book of Heavy Metal,07Vk1JPd5MgBJxdrMpnLNh
+166,Tears of a Dragonheart,Bloodbound,metal,angry,0.965,180.0,0.377,0.418,0.059,0.0,52,False,War of Dragons,588TQ8545hoDTJij5yDqa7
+167,Mujer Amante,Rata Blanca,metal,uplifting,0.649,115.4,0.567,0.497,0.015,0.0,50,False,"Col 2x1: Magos, Espadas Y Rosas / Guerrero Del Arco Iris",0zLv81RNFByXTZ3wu91y1R
+168,I Give as Good as I Get,U.D.O.,metal,moody,0.722,110.0,0.302,0.533,0.011,0.002,49,False,Rev-Raptor,5UY1H04zmALat9j3VF98wO
+169,Rise of the Dragon Empire,Bloodbound,metal,energetic,0.891,75.0,0.478,0.417,0.004,0.0,48,False,Rise of the Dragon Empire,3JqeGhxwgyVDdO9T8kUeda
+170,Я Свободен,Кипелов,metal,melancholy,0.694,144.3,0.064,0.324,0.003,0.0,47,False,Путь Наверх,2jcOFXVrcvaU8iNBRBOVW4
+171,ENDLESS RAIN,X JAPAN,metal,melancholy,0.66,77.7,0.224,0.498,0.018,0.001,45,False,Blue Blood,2i4DNxEjTT5gjk7wgfSpFq
+172,Верь только себе,Театр Теней,metal,happy,0.946,166.0,0.68,0.335,0.0,0.0,44,False,Кино,46CtlFiPLiLALe1eCa1KJU
+173,Tú Eres Su Seguridad,Hermetica,metal,moody,0.676,127.3,0.486,0.434,0.002,0.0,43,False,Intérpretes,4DWvOeinTzhj4DeGYn9tqz
+174,El Que Ama Lo Que Hace,Carajo,metal,energetic,0.99,160.0,0.558,0.464,0.003,0.0,43,False,Inmundo,3LwU6R57IykpJiB5a4wD2j
+175,Осколок Льда,Aria,metal,melancholy,0.64,142.6,0.118,0.491,0.139,0.0,43,False,Химера,4GDoTz8ymVxzu1QHk7uLEp
+176,Cry Soldier Cry,U.D.O.,metal,intense,0.755,114.0,0.384,0.5,0.08,0.0,43,False,Mission No. X,3Kh0RuR2T1UeiFK2qpNRmj
+177,Yo Caníbal,OConnor,metal,energetic,0.823,182.1,0.424,0.442,0.0,0.0,42,False,Un Poco de Respeto,2AtCLtWvBG47sampT4i3G7
+178,Memoria de Siglos,Hermetica,metal,melancholy,0.722,85.0,0.284,0.365,0.0,0.021,42,False,Acido Argentino,174gCegpUjug5Z2yQ8ectM
+179,Chico Granada,Carajo,metal,angry,0.957,159.9,0.394,0.458,0.004,0.0,42,False,Inmundo,40mSjbhKvOJuPpg6vahENQ
+180,Bespechnyy angel,Aria,metal,melancholy,0.621,130.0,0.259,0.529,0.18,0.0,42,False,"Legendy russkogo roka: Arija, Ch. 2",11s2w6ITKTKH4JGwoUKhCo
+181,Mala Noche,Riff,metal,energetic,0.857,96.2,0.538,0.522,0.0,0.0,41,False,Que Sea Rock,75PRxVF10tp2Szd2mdHyFq
+182,El Pibe Tigre,Almafuerte,metal,energetic,0.852,116.9,0.576,0.58,0.0,0.0,41,False,Mundo Guanaco,70VfAhsPWCKIXO9yc1rKQN
+183,Justo Que Te Vas,Ricardo Iorio,metal,energetic,0.778,94.0,0.52,0.471,0.223,0.0,41,False,Atesorando los cielos,3Oylj0SZiK5tpFn5BXYEpZ
+184,Ritmo y Blues Con Armonicas,Ricardo Iorio,metal,happy,0.772,118.2,0.74,0.593,0.021,0.0,41,False,Ayer Deseo Hoy Realidad,6E78mLTxvTcIYSZf583kgx
+185,Soy de la Esquina,Hermetica,metal,happy,0.831,110.9,0.697,0.372,0.0,0.0,41,False,Victimas del Vaciamiento,6QgFbmtynzdNpHWsmSKmPy
+186,Lily Malone,Riff,metal,intense,0.848,127.6,0.374,0.512,0.0,0.0,40,False,Que Sea Rock,5qjZgLx35G3YbZkI8cKlkn
+187,In the Darkness,U.D.O.,metal,melancholy,0.659,107.3,0.206,0.542,0.01,0.134,40,False,Animal House (Anniversary Edition),00GRoWhqbLHfqOpfsx4pli
+188,El Error,Carajo,metal,energetic,0.977,149.9,0.407,0.478,0.006,0.0,39,False,Atrapasueños,3vGZBBwlr55gGCW7zK3wxp
+189,Sentir Indiano,Almafuerte,metal,moody,0.69,89.0,0.451,0.503,0.0,0.0,39,False,Mundo Guanaco,0KNUb4xONAX9MaY6DdpUvn
+190,Toro y Pampa,Almafuerte,metal,angry,0.852,127.2,0.374,0.477,0.003,0.0,39,False,Toro y Pampa (Remasterizado 2021),5zM3ge7sOQE4vyjEjBzVL9
+191,Deshacer el Mundo,Malon,metal,energetic,0.948,144.0,0.474,0.523,0.0,0.0,39,False,Nuevo Orden Mundial,03QuZlIrO7RGx12G7T8enl
+192,Sólo Para Amarte,Rata Blanca,metal,uplifting,0.632,92.0,0.539,0.522,0.027,0.916,38,False,Rata Blanca,5NCyqYGMVv9XJbymXH71d9
+193,El Forastero - Remasterizado 2016,Riff,metal,happy,0.803,151.0,0.857,0.485,0.012,0.015,38,False,Zona de Nadie (Remasterizado 2016),2ZnAe2Af6C6s8B25gtWbCU
+194,Blus Local,"Pappo, Viejas Locas",metal,happy,0.637,134.4,0.891,0.575,0.101,0.017,38,False,"Pappo y Amigos, Vol. 1",1NasftXa4E2YxOpQPfgXzb
+195,Poterjannyy ray,Aria,metal,melancholy,0.635,150.0,0.259,0.152,0.057,0.0,38,False,"Legendy russkogo roka: Arija, Ch. 2",1TlUb1RIJbGzcBv6VXTqz4
+196,Even Angels Cry,Doro,metal,sad,0.414,132.1,0.193,0.563,0.028,0.0,38,False,True At Heart,00CKqQSBhAr2gePvyIzk0P
+197,紅(イントロ ストリングス),X JAPAN,metal,angry,0.979,156.3,0.059,0.25,0.003,0.0,37,False,BLUE BLOOD REMASTERED EDITION,23XWX09uupLjkbinjMyJ0H
+198,Chico Callejero,Rata Blanca,metal,moody,0.546,117.7,0.32,0.535,0.022,0.879,37,False,Rata Blanca,6HHruc9avBu4RLhcRmUZew
+199,Kadonneet kolme sanaa,Stam1na,metal,intense,0.817,130.2,0.354,0.452,0.0,0.915,37,False,Stam1na,3mrCVBnj3LOOKZLlRoj2MT
+200,Sucio y Desprolijo,"Pappo, Divididos",metal,energetic,0.976,143.2,0.49,0.423,0.003,0.002,37,False,"Pappo y Amigos, Vol. 2",1u2jxvIzH3wghSYG4Kc7Sv
+201,Daylight,Watchhouse,bluegrass,sad,0.371,128.8,0.163,0.582,0.912,0.008,69,False,Such Jubilee,11TmWrHkxwtVcCtEdAXjJA
+202,Wagon Wheel,Old Crow Medicine Show,bluegrass,relaxed,0.403,145.5,0.634,0.621,0.581,0.0,67,False,O.C.M.S.,2XgGdD5d2MW4RNx8KnIjVh
+203,Old Ties and Companions,Watchhouse,bluegrass,chill,0.368,116.2,0.522,0.657,0.884,0.003,66,False,Such Jubilee,53DVsTZvB16BDP30XmfSef
+204,People Change,Mipso,bluegrass,chill,0.276,79.2,0.409,0.373,0.883,0.012,64,False,Edges Run,5VYOUBkObeGOnCt30YDTJ3
+205,When You Say Nothing At All,Alison Krauss & Union Station,bluegrass,chill,0.243,171.8,0.388,0.514,0.752,0.001,64,False,Now That I've Found You: A Collection,6HveTIMynTMzTc5L0TcS20
+206,I And Love And You,The Avett Brothers,bluegrass,sad,0.264,139.6,0.169,0.424,0.831,0.0,62,False,I And Love And You,7CEV9VwA8XO9wwxTXgYKvY
+207,I Still Haven't Found What I'm Looking For,Sarah Jarosz,bluegrass,chill,0.141,105.4,0.505,0.587,0.919,0.0,61,False,I Still Haven't Found What I'm Looking For / my future,2oeEe3EdRBaUPRHmIbgQLU
+208,Old Number Seven,The Devil Makes Three,bluegrass,chill,0.427,142.5,0.894,0.571,0.202,0.0,60,False,The Devil Makes Three,7FqrsV0vBwNiQNQI6jfzni
+209,Wildfire,Watchhouse,bluegrass,sad,0.352,121.5,0.173,0.648,0.692,0.262,60,False,Blindfaller,6VfY0sgS4j4JpFQH8kk4XA
+210,Cliffs Of Dover - Instrumental,Eric Johnson,bluegrass,intense,0.775,94.9,0.313,0.449,0.162,0.149,59,False,Ah Via Musicom,5qm0KiVKMXW1kq6VrnIhz5
+211,Sixteen Tons,Tennessee Ernie Ford,bluegrass,chill,0.25,144.1,0.412,0.667,0.757,0.0,59,False,Sixteen Tons,4KM77RUl2IKdXGhtOBbKIS
+212,Loretta,"Aoife O'Donovan, Taylor Ashton",bluegrass,relaxed,0.419,97.3,0.571,0.536,0.971,0.0,59,False,Loretta,724mTUDtMwxfB2G023Kerf
+213,The Boxer feat. Mumford & Sons and Paul Simon,"Jerry Douglas, Paul Simon, Mumford & Sons",bluegrass,sad,0.372,98.6,0.257,0.502,0.677,0.0,58,False,Traveler,73C8vVm2BRLLBQ8FH6N6Qm
+214,Take Me Back,Sarah Jarosz,bluegrass,sad,0.192,102.5,0.222,0.416,0.911,0.0,58,False,Undercurrent,3CiZBMNMkRm8CzPD4ZLM6C
+215,I Wish I Was,The Avett Brothers,bluegrass,sad,0.299,109.3,0.265,0.491,0.806,0.0,58,False,True Sadness,1nMlHxWuPc5P9Y5nGvenlj
+216,No Hard Feelings,The Avett Brothers,bluegrass,sad,0.319,142.1,0.195,0.485,0.686,0.0,57,False,True Sadness,711WfDztCZpnmJg7Uvwod3
+217,Without A Word,Sara Watkins,bluegrass,chill,0.171,136.3,0.389,0.579,0.901,0.0,55,False,Young In All The Wrong Ways,6NTIKfyWCP3Nm2zWB16o88
+218,B61,Aoife O'Donovan,bluegrass,sad,0.198,137.9,0.162,0.48,0.815,0.003,55,False,B61,24jpjPR3hZ1VAQOWr9sd0t
+219,Your Love Amazes Me,John Berry,bluegrass,sad,0.382,75.5,0.218,0.589,0.402,0.0,54,False,John Berry,7rVp7JknHf1lmd7ay6n0RR
+220,Ain't No Grave,Crooked Still,bluegrass,happy,0.552,180.0,0.847,0.533,0.399,0.481,54,False,Shaken By A Low Sound,0ymhUnNSuTEdKCRYEVpWOS
+221,Morning,Sarah Jarosz,bluegrass,sad,0.341,129.0,0.334,0.573,0.854,0.044,54,False,Blue Heron Suite,7wStk0361hcPEtJc4KbOPf
+222,"Down To The River To Pray - From “O Brother, Where Art Thou” Soundtrack",Alison Krauss,bluegrass,relaxed,0.215,132.0,0.601,0.542,0.948,0.0,54,False,A Hundred Miles Or More: A Collection,3WJ8xIHrNTtP5YsXOqqyml
+223,Missing You,"Alison Krauss, John Waite",bluegrass,nostalgic,0.736,103.2,0.418,0.598,0.002,0.002,53,False,A Hundred Miles Or More: A Collection,7MdoheA6np37rjQOG42SYF
+224,Union Dixie,Tennessee Ernie Ford,bluegrass,happy,0.671,105.7,0.978,0.794,0.644,0.0,53,False,Songs Of The Civil War,0FJbyybRjxOyalg9M9q6IJ
+225,Whiskey Lullaby,"Alison Krauss, Brad Paisley",bluegrass,sad,0.371,74.5,0.161,0.532,0.817,0.0,52,False,A Hundred Miles Or More: A Collection,0f7OHfUNNs5DGTijGFPalp
+226,Caroline,Mipso,bluegrass,chill,0.357,97.1,0.39,0.622,0.936,0.315,52,False,Mipso,0laEXE6mKdErCC67yhsHaO
+227,Night Singing,Sara Watkins,bluegrass,sad,0.056,131.1,0.073,0.426,0.955,0.006,50,False,Under the Pepper Tree,6f249Hnx4ZO5Ioug2uS4r9
+228,Call My Name,"I'm With Her, Sara Watkins, Sarah Jarosz, Aoife O'Donovan",bluegrass,chill,0.434,156.0,0.433,0.598,0.804,0.026,50,False,Call My Name,2MgfxFG6RBfW4ivhwFtYoi
+229,Little Sadie,Crooked Still,bluegrass,happy,0.493,112.8,0.831,0.618,0.621,0.571,49,False,Shaken By A Low Sound,2SiQKjD5mANk0qkNTx2BmO
+230,Rain,Rob Scallon,bluegrass,happy,0.468,123.2,0.753,0.678,0.966,0.891,47,False,Rob Scallon,53KH5aEFGi0PMlwAvpCT5t
+231,Manhattan,Eric Johnson,bluegrass,sad,0.355,99.3,0.281,0.602,0.619,0.036,45,False,Venus Isle,21i2hxJAkQCWlSWejTkN0T
+232,Road To Nowhere - Live,Greensky Bluegrass,bluegrass,nostalgic,0.51,117.6,0.455,0.646,0.514,0.0,44,False,Live at Bell's,50v8t9bmnwyu9iuMNJIIaG
+233,Old Man,The Wailin' Jennys,bluegrass,sad,0.138,80.5,0.287,0.699,0.864,0.0,44,False,40 Days,2yNGARwYc253fKGIy0CoyO
+234,Angelina,Tommy Emmanuel,bluegrass,chill,0.145,127.3,0.265,0.591,0.928,0.523,44,False,Endless Road,3d8oIEIdoU2ZWVmiGvdGCE
+235,S.R.V.,Eric Johnson,bluegrass,uplifting,0.64,130.5,0.626,0.598,0.434,0.505,43,False,Venus Isle,3R5ULvRdYFfaBfkIMkiZnq
+236,Ecstasy (Instrumental Edit),Crooked Still,bluegrass,chill,0.402,132.1,0.326,0.624,0.571,0.873,43,False,Shaken By A Low Sound (Deluxe),4Eh0EzmssbxXKjPBKXd0EB
+237,Beautiful Dreamer,Sara Watkins,bluegrass,sad,0.064,87.2,0.209,0.438,0.935,0.0,42,False,Under the Pepper Tree,04hLjjWhpgE5ir5793nmOY
+238,Anchor,Rob Scallon,bluegrass,melancholy,0.358,75.8,0.202,0.272,0.027,0.905,42,False,Anchor EP (Tour Edition),5NgflIIUfY2sfuntLtcbLN
+239,Rylynn,Andy McKee,bluegrass,chill,0.416,172.7,0.418,0.359,0.925,0.896,41,False,Art of Motion,6gQEzbiJgaTxi4NiVdKjdW
+240,I'll Meet You In The Morning,Appalachian Express,bluegrass,chill,0.059,168.0,0.47,0.514,0.863,0.0,41,False,I'll Meet You In The Morning,4sJt0j1HRSi0TqB1IzSIs4
+241,Crying My Heart Out Over You (excerpt),Ricky Skaggs,bluegrass,chill,0.407,127.5,0.702,0.595,0.49,0.0,40,False,Super Hits,0HoGoSIoytPsC3tXhh7mdt
+242,Pieces of You,Ben Sollee,bluegrass,chill,0.189,103.3,0.487,0.578,0.862,0.001,40,False,Ben Sollee and Kentucky Native,1IMZ3C9lNdVQAiNQMUYSAs
+243,I Wouldn't Change You If I Could,Ricky Skaggs,bluegrass,chill,0.345,138.1,0.802,0.605,0.052,0.0,40,False,Super Hits,4ctrW6hZZ5sXqWfYMhAE7g
+244,Hangin’ Around,The Steeldrivers,bluegrass,uplifting,0.558,94.0,0.668,0.487,0.539,0.0,39,False,The Muscle Shoals Recordings,5jiV53HABsmPO0y0138jwf
+245,Gracefully Facedown,The Devil Makes Three,bluegrass,happy,0.515,157.2,0.895,0.651,0.475,0.0,39,False,Do Wrong Right,4W42uTkqyIdNrhxHcmomnx
+246,40 Miles from Denver,Yonder Mountain String Band,bluegrass,uplifting,0.548,108.0,0.622,0.631,0.81,0.019,39,False,Elevation,66rH0YhjRwi2JUhjRKWqoT
+247,Snowin' On Raton,Town Mountain,bluegrass,chill,0.208,148.0,0.449,0.565,0.823,0.0,39,False,Heroes & Heretics,2NrxTwhqku87YfIPa2EcPF
+248,You Put The Hurt On Me,The Steeldrivers,bluegrass,chill,0.297,98.5,0.436,0.602,0.879,0.0,39,False,Reckless,760KGGc6GTn2w180XKNrgq
+249,Colorado,The Infamous Stringdusters,bluegrass,nostalgic,0.588,93.7,0.495,0.607,0.406,0.0,38,False,Let It Go,47VEW1aJJAkwaZc2g6Bait
+250,Mountain,Kitchen Dwellers,bluegrass,uplifting,0.63,150.1,0.662,0.583,0.459,0.115,38,False,Ghost in the Bottle,10clXWnF1WxfpWhuiHGZfx
+251,After LIKE,IVE,k-pop,euphoric,0.922,125.0,0.799,0.68,0.103,0.0,88,False,After LIKE,2gYj9lubBorOPIVWsTXugG
+252,Shut Down,BLACKPINK,k-pop,uplifting,0.657,110.1,0.651,0.813,0.003,0.0,87,False,BORN PINK,6tCd8bPvYnceDG7W9M1RMk
+253,Talk that Talk,TWICE,k-pop,euphoric,0.907,120.0,0.783,0.772,0.136,0.0,86,False,BETWEEN 1&2,0RDqNCRBGrSegk16Avfzuq
+254,First Class,Jack Harlow,k-pop,moody,0.563,107.0,0.324,0.905,0.025,0.0,86,True,First Class,1rDQ4oMwGJI7B4tovsBOxc
+255,Dynamite,BTS,k-pop,euphoric,0.765,114.0,0.737,0.746,0.011,0.0,85,False,BE,5QDLhrAOJJdNAmCTJ8xMyW
+256,Pink Venom,BLACKPINK,k-pop,uplifting,0.719,90.0,0.69,0.794,0.012,0.0,85,False,Pink Venom,7EyhPjrJzjx0fk2i7vUJCS
+257,Yet To Come,BTS,k-pop,happy,0.885,172.0,0.683,0.559,0.043,0.0,85,False,Proof,10SRMwb9EuVS1K9rYsBfHQ
+258,LOVE DIVE,IVE,k-pop,uplifting,0.709,117.9,0.538,0.703,0.004,0.0,85,False,LOVE DIVE,0Q5VnK2DYzRyfqQRJuUtvi
+259,Run BTS,BTS,k-pop,euphoric,0.818,77.0,0.696,0.724,0.02,0.0,84,False,Proof,69xohKu8C1fsflYAiSNbwM
+260,Rush Hour (Feat. j-hope of BTS),"Crush, j-hope",k-pop,happy,0.714,95.0,0.74,0.738,0.157,0.0,83,False,Rush Hour,5aucVLKiumD89mxVCB4zvS
+261,FEARLESS,LE SSERAFIM,k-pop,moody,0.62,104.0,0.432,0.863,0.051,0.003,83,False,FEARLESS,296nXCOv97WJNRWzIBQnoj
+262,Typa Girl,BLACKPINK,k-pop,uplifting,0.585,132.0,0.519,0.918,0.063,0.0,82,True,BORN PINK,3BHR1mJOqn2UZyq98YKPgd
+263,CASE 143,Stray Kids,k-pop,euphoric,0.89,100.0,0.69,0.812,0.096,0.0,82,False,MAXIDENT,3O8G8eVrhfXTGttyQ1xVuq
+264,DICE,NMIXX,k-pop,confident,0.798,131.1,0.628,0.556,0.085,0.0,82,False,ENTWURF,1QpwvWMQGdOgA8MXXfgs4H
+265,"Megham Karukatha (From ""Thiruchitrambalam"")","Dhanush, Anirudh Ravichander",k-pop,happy,0.614,150.0,0.743,0.429,0.513,0.0,80,False,"Megham Karukatha (From ""Thiruchitrambalam"")",6TQS7URegxmcb8tTNpoXzi
+266,HOT,SEVENTEEN,k-pop,energetic,0.777,111.9,0.64,0.765,0.054,0.0,80,False,SEVENTEEN 4th Album 'Face the Sun',6I2tqFhk8tq69iursYxuxd
+267,MANIAC,Stray Kids,k-pop,happy,0.8,119.9,0.709,0.581,0.154,0.0,80,False,ODDINARY,63irPUP3xB74fHdw1Aw9zR
+268,TOMBOY,(G)I-DLE,k-pop,energetic,0.87,124.0,0.645,0.755,0.01,0.0,80,False,I NEVER DIE,0IGUXY4JbK18bu9oD4mPIm
+269,ELEVEN,IVE,k-pop,uplifting,0.731,120.0,0.587,0.828,0.062,0.0,79,False,ELEVEN,7n2FZQsaLb7ZRfRPfEeIvr
+270,FOREVER 1,Girls' Generation,k-pop,intense,0.871,123.9,0.297,0.615,0.043,0.0,79,False,FOREVER 1 - The 7th Album,1oen3GpTcA486fTHaT7neg
+271,MONEY,LISA,k-pop,moody,0.553,140.0,0.4,0.826,0.163,0.0,78,False,LALISA,45OX2jjEw1l7lOFJfDP9fv
+272,ZOOM,Jessi,k-pop,moody,0.6,100.0,0.457,0.874,0.009,0.0,78,False,ZOOM,4IaxDf2FixiQXq0mW7key9
+273,Polaroid Love,ENHYPEN,k-pop,uplifting,0.67,138.1,0.651,0.738,0.458,0.0,78,False,DIMENSION : ANSWER,5elW2CKSoqjYoJ32AGDxf1
+274,The Feels,TWICE,k-pop,euphoric,0.903,120.0,0.922,0.808,0.09,0.0,78,False,Formula of Love: O+T=<3,308Ir17KlNdlrbVLHWhlLe
+275,Good Boy Gone Bad,TOMORROW X TOGETHER,k-pop,uplifting,0.695,100.0,0.552,0.475,0.016,0.0,78,False,minisode 2: Thursday's Child,1HsSIPLTQT354yJcQGfEY3
+276,Shootout,"Izzamuzzic, Julien Marchal",k-pop,uplifting,0.578,87.0,0.553,0.663,0.312,0.906,78,False,Shootout,4pTkDIlpFNoeWbahu8pVXW
+277,_WORLD,SEVENTEEN,k-pop,euphoric,0.809,111.0,0.788,0.709,0.312,0.0,78,False,SEVENTEEN 4th Album Repackage 'SECTOR 17',3QwiidVHfeE9y5jl4n2MTC
+278,SNEAKERS,ITZY,k-pop,energetic,0.849,120.0,0.551,0.935,0.019,0.0,78,False,CHECKMATE,2WoluqyWzsgRmFCeHeGlnm
+279,New thing (Prod. ZICO) (Feat. Homies),"ZICO, HOMIES",k-pop,euphoric,0.865,175.1,0.663,0.775,0.045,0.0,78,False,Street Man Fighter Original Vol.3 (Mission by Rank),5mdWIwsJAzR97ShGkt8gcR
+280,28 Reasons,SEULGI,k-pop,moody,0.651,122.0,0.488,0.766,0.211,0.0,78,False,28 Reasons - The 1st Mini Album,1dfsPqH09vnzUWEOsN98Ex
+281,Girls,aespa,k-pop,happy,0.974,172.0,0.65,0.57,0.115,0.001,78,False,Girls - The 2nd Mini Album,2WTHLEVjfefbGoW7F3dXIg
+282,"Mayakkama Kalakkama (From ""Thiruchitrambalam"")","Dhanush, Anirudh Ravichander",k-pop,happy,0.536,124.0,0.877,0.789,0.604,0.0,77,False,"Mayakkama Kalakkama (From ""Thiruchitrambalam"")",2kOH2QZB7F7I1iVXqwKuBF
+283,FEVER,ENHYPEN,k-pop,moody,0.713,73.0,0.471,0.6,0.064,0.0,77,False,BORDER : CARNIVAL,0UzymivvUH5s8z4PeWZJaK
+284,MORE,j-hope,k-pop,moody,0.722,97.0,0.306,0.783,0.005,0.002,77,False,MORE,4XKXphKH76W4zNpkgFS5o2
+285,"TASTE (Lee Know, Hyunjin, Felix)",Stray Kids,k-pop,melancholy,0.623,140.2,0.123,0.626,0.056,0.0,77,False,MAXIDENT,05ib88vsMeLfwlAfrZyz99
+286,Sour Grapes,LE SSERAFIM,k-pop,euphoric,0.801,140.0,0.72,0.779,0.395,0.0,77,False,FEARLESS,6wBpO4Xc4YgShnENGSFA1M
+287,Future Perfect (Pass the MIC),ENHYPEN,k-pop,confident,0.9,156.1,0.526,0.658,0.036,0.0,77,False,MANIFESTO : DAY 1,6PRy17C5LiiN7VCLS6IA98
+288,ONLY,LeeHi,k-pop,sad,0.296,122.9,0.151,0.536,0.892,0.0,77,False,4 ONLY,6TBJkXHPhu3EsMk1bshwuI
+289,Churchill Downs (feat. Drake),"Jack Harlow, Drake",k-pop,moody,0.522,96.4,0.37,0.71,0.615,0.0,77,True,Come Home The Kids Miss You,3EMp20j5E42MxfFbsEsIvD
+290,ANTIFRAGILE,LE SSERAFIM,k-pop,euphoric,0.797,105.0,0.824,0.882,0.082,0.0,77,False,ANTIFRAGILE,4fsQ0K37TOXa3hEQfjEic1
+291,"Thaai Kelavi (From ""Thiruchitrambalam"")","Dhanush, Anirudh Ravichander",k-pop,confident,0.92,82.5,0.494,0.661,0.035,0.0,76,False,"Thaai Kelavi (From ""Thiruchitrambalam"")",1pean7zvZUqcWZaUucH63f
+292,LOCO,ITZY,k-pop,confident,0.886,102.1,0.489,0.759,0.01,0.0,76,False,CRAZY IN LOVE,56Yxkm62GtEpnPyG7TvwLY
+293,CHEERS,SEVENTEEN,k-pop,euphoric,0.848,160.0,0.881,0.74,0.306,0.0,76,False,SEVENTEEN 4th Album Repackage 'SECTOR 17',1pdFdv8R6ezIAUUNkn785b
+294,I CAN'T STOP ME,TWICE,k-pop,euphoric,0.88,150.1,0.769,0.657,0.121,0.0,76,False,Eyes Wide Open,37ZtpRBkHcaq6hHy0X98zn
+295,Shootout (Sped Up),"Izzamuzzic, Julien Marchal",k-pop,happy,0.605,104.6,0.768,0.684,0.216,0.941,76,False,Shootout (Sped Up),3r44Otr6SVUja3SYsCuhVY
+296,"WHATS POPPIN (feat. DaBaby, Tory Lanez & Lil Wayne) - Remix","Jack Harlow, Tory Lanez, DaBaby, Lil Wayne",k-pop,happy,0.723,145.0,0.835,0.904,0.063,0.0,76,True,"WHATS POPPIN (feat. DaBaby, Tory Lanez & Lil Wayne) [Remix]",2MbdDtCv5LUVjYy9RuGTgC
+297,Yours,JIN,k-pop,sad,0.427,72.0,0.157,0.488,0.354,0.0,75,False,Jirisan (Original Television Soundtrack) Pt. 4,66sBTYlkaiyBwf4fhbIHlZ
+298,Psycho,Red Velvet,k-pop,moody,0.666,140.0,0.405,0.664,0.193,0.0,75,False,‘The ReVe Festival’ Finale,3CYH422oy1cZNoo0GTG1TK
+299,LO$ER=LO♡ER,TOMORROW X TOGETHER,k-pop,happy,0.867,125.0,0.687,0.644,0.001,0.0,75,False,The Chaos Chapter: FIGHT OR ESCAPE,21aOLk12MksET8AsbU0SI6
+300,O.O,NMIXX,k-pop,intense,0.767,200.3,0.285,0.39,0.035,0.0,75,False,AD MARE,3lrNsPdn98i6rxO142pLT6
+301,La Bachata,Manuel Turizo,latin,happy,0.679,125.0,0.85,0.835,0.583,0.0,98,False,La Bachata,5ww2BF9slyYgNOk37BlC4u
+302,Me Porto Bonito,"Bad Bunny, Chencho Corleone",latin,moody,0.712,92.0,0.425,0.911,0.09,0.0,97,True,Un Verano Sin Ti,6Sq7ltF9Qa7SNFBsV5Cogx
+303,Tití Me Preguntó,Bad Bunny,latin,melancholy,0.715,106.7,0.187,0.65,0.099,0.0,97,False,Un Verano Sin Ti,1IHWl5LamUGEuP4ozKQSXZ
+304,Efecto,Bad Bunny,latin,melancholy,0.475,98.0,0.234,0.801,0.141,0.0,96,False,Un Verano Sin Ti,5Eax0qFko2dh7Rl2lYs3bx
+305,LOKERA,"Rauw Alejandro, Lyanno, Brray",latin,energetic,0.828,102.0,0.58,0.834,0.21,0.0,91,False,LOKERA,79HZAZNnOE97rb2hnI0XQr
+306,Caile,Luar La L,latin,confident,0.756,121.7,0.461,0.704,0.298,0.0,91,True,L3tra,6i1g5ZRmJZAkDwBaUZ3f2i
+307,Te Felicito,"Shakira, Rauw Alejandro",latin,confident,0.636,174.1,0.575,0.695,0.234,0.0,90,False,Te Felicito,2rurDawMfoKP4uHyb2kJBt
+308,Pepas,Farruko,latin,energetic,0.766,130.0,0.442,0.762,0.008,0.0,86,True,Pepas,5fwSHlTEWpluwOM0Sxnh5k
+309,Hips Don't Lie (feat. Wyclef Jean),"Shakira, Wyclef Jean",latin,euphoric,0.824,100.0,0.758,0.778,0.284,0.0,84,False,"Oral Fixation, Vol. 2 (Expanded Edition)",3ZFTkvIE7kyPt6Nu3PEa7V
+310,Yo Voy (feat. Daddy Yankee),Zion & Lennox,latin,confident,0.697,95.1,0.554,0.808,0.041,0.0,84,False,Motivando a la Yal,5gflgO9EPbIBf16n5TKnQS
+311,Gasolina,Daddy Yankee,latin,euphoric,0.797,96.0,0.741,0.852,0.322,0.0,82,False,Barrio Fino (Bonus Track Version),228BxWXUYQPJrJYHDLOHkj
+312,Promiscuous,"Nelly Furtado, Timbaland",latin,euphoric,0.97,114.3,0.868,0.808,0.057,0.0,82,False,Loose,2gam98EZKrF9XuOkU13ApN
+313,Despacito,"Luis Fonsi, Daddy Yankee",latin,euphoric,0.797,177.9,0.839,0.655,0.198,0.0,80,False,VIDA,6habFhsOp2NvshLv26DqMb
+314,Nostálgico,"Rvssian, Rauw Alejandro, Chris Brown",latin,energetic,0.846,98.0,0.604,0.734,0.166,0.0,80,True,Nostálgico,2BEcap3xJtmiPaHKyfQi4e
+315,Maneater,Nelly Furtado,latin,euphoric,0.777,132.7,0.787,0.796,0.026,0.0,80,False,Loose,4wH4dJgrsxONID6KS2tDQM
+316,"1, 2, 3 (feat. Jason Derulo & De La Ghetto)","Sofía Reyes, Jason Derulo, De La Ghetto",latin,euphoric,0.895,95.0,0.794,0.792,0.165,0.0,79,False,"1, 2, 3 (feat. Jason Derulo & De La Ghetto)",4QtiVmuA88tPQiCOHZuQ5b
+317,Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup (TM) Song] (feat. Freshlyground),"Shakira, Freshlyground",latin,euphoric,0.873,127.0,0.743,0.766,0.006,0.0,79,False,Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup (TM) Song] (feat. Freshlyground),2Cd9iWfcOpGDHLz6tVA3G4
+318,Con Calma,"Daddy Yankee, Snow",latin,euphoric,0.86,94.0,0.656,0.737,0.11,0.0,79,False,Con Calma,5w9c2J52mkdntKOmRLeM2m
+319,Say It Right,Nelly Furtado,latin,euphoric,0.872,116.9,0.809,0.872,0.048,0.001,79,False,Loose,2aI21FnmY7TJVKeMaoQZ0t
+320,Shower,Becky G,latin,melancholy,0.529,120.0,0.121,0.699,0.032,0.0,78,False,Shower,3DmW6y7wTEYHJZlLo1r6XJ
+321,Mambo No. 5 (a Little Bit of...),Lou Bega,latin,happy,0.807,174.1,0.892,0.622,0.103,0.0,77,False,A Little Bit of Mambo,6x4tKaOzfNJpEJHySoiJcs
+322,Hey Mor,"Ozuna, Feid",latin,moody,0.589,98.0,0.399,0.901,0.003,0.0,76,False,OzuTochi,1zsPaEkglFvxjAhrM8yhpr
+323,A Gangster's Wife,"Ms Krazie, Chino Grande",latin,moody,0.59,90.0,0.383,0.822,0.429,0.0,75,True,Smile Now Cry Never,6QNphn62YKaHG1hrnPSoHi
+324,In Da Getto,"J Balvin, Skrillex",latin,uplifting,0.72,127.0,0.631,0.915,0.025,0.0,75,False,In Da Getto,63aj87TQG6F3RVO5nbG2VQ
+325,Del Mar,"Ozuna, Doja Cat, Sia",latin,uplifting,0.636,110.0,0.536,0.759,0.022,0.0,75,True,Enoc,5cpJFiNwYyWwFLH0V6B3N8
+326,Limbo,Daddy Yankee,latin,euphoric,0.875,125.1,0.917,0.806,0.084,0.002,75,False,Prestige,3pDhN3qB33AOPhQEkUCaWt
+327,Danza Kuduro,"Don Omar, Lucenzo",latin,euphoric,0.917,130.0,0.889,0.699,0.078,0.0,74,False,Meet The Orphans,6DXLO8LndZMVOHM0wNbpzg
+328,X,"Nicky Jam, J Balvin",latin,uplifting,0.749,180.0,0.694,0.594,0.034,0.001,74,False,Intimo,5YUyW9opqNsMSEzzecZih1
+329,Calma - Remix,"Pedro Capó, Farruko",latin,euphoric,0.773,126.9,0.761,0.826,0.323,0.0,74,False,Calma (Remix),5iwz1NiezX7WWjnCgY5TH4
+330,El Perdón (with Enrique Iglesias),"Nicky Jam, Enrique Iglesias",latin,uplifting,0.69,179.9,0.66,0.628,0.443,0.0,74,False,Fénix,7qCAVkHWZkF44OzOUKf8Cr
+331,Livin' la Vida Loca,Ricky Martin,latin,happy,0.954,178.0,0.933,0.425,0.004,0.0,74,False,Ricky Martin,0Ph6L4l8dYUuXFmb71Ajnd
+332,Échame La Culpa,"Luis Fonsi, Demi Lovato",latin,energetic,0.897,96.0,0.649,0.733,0.039,0.0,73,False,VIDA,0mlAOSILGRys2IbvyOT5VJ
+333,Easy,"DaniLeigh, Chris Brown",latin,chill,0.301,100.0,0.511,0.799,0.195,0.0,73,False,Easy (Remix),4CMrdHWqic0usIZfTrKoI3
+334,Mañana,Ozuna,latin,uplifting,0.522,91.0,0.692,0.865,0.105,0.015,73,False,OzuTochi,2CGhzWArXQZG86V1Ztv4Q2
+335,Despacito - Remix,"Luis Fonsi, Daddy Yankee, Justin Bieber",latin,euphoric,0.816,178.1,0.816,0.653,0.228,0.0,72,False,Despacito Feat. Justin Bieber (Remix),6rPO02ozF3bM7NnOV4h6s2
+336,Mi Gente,"J Balvin, Willy William",latin,melancholy,0.704,104.7,0.288,0.548,0.017,0.0,72,False,Vibras,7COfe3P7KgfwDwIRB8LIDw
+337,Hawái - Remix,"Maluma, The Weeknd",latin,confident,0.788,180.0,0.609,0.766,0.105,0.0,72,False,Hawái (Remix),0GzuHFG4Ql6DoyxFRnIk3F
+338,Hero,Enrique Iglesias,latin,melancholy,0.641,77.3,0.159,0.346,0.136,0.0,70,False,Escape,1PAgmT6YqGhd6zT9kN9gIo
+339,Viaje,Farruko,latin,euphoric,0.799,122.0,0.658,0.705,0.036,0.417,70,True,Viaje,5b1je14Oz92lpIlIMLieWw
+340,LONDON (feat. J. Cole),"BIA, J. Cole",latin,confident,0.671,132.0,0.563,0.644,0.022,0.0,70,True,LONDON (feat. J. Cole),5vhrsx08dHh2QcVh1Rsiwt
+341,SUBEME LA RADIO (feat. Descemer Bueno & Zion & Lennox),"Enrique Iglesias, Descemer Bueno, Zion & Lennox",latin,euphoric,0.822,91.0,0.66,0.688,0.064,0.0,70,False,SUBEME LA RADIO (feat. Descemer Bueno & Zion & Lennox),7nKBxz47S9SD79N086fuhn
+342,Ram Pam Pam,"Natti Natasha, Becky G",latin,euphoric,0.813,97.0,0.924,0.908,0.305,0.0,69,True,Ram Pam Pam,4DHDIdeayp8xvlyg22wREO
+343,Celoso,Lele Pons,latin,uplifting,0.703,166.0,0.667,0.746,0.352,0.0,67,False,Celoso,33zcmmElV1YbRZe57biUjg
+344,Reggaetón Lento (Remix),"CNCO, Little Mix",latin,energetic,0.911,93.8,0.624,0.534,0.15,0.0,66,False,CNCO,58gqyeFXhOttZW3yetJGPN
+345,Tonight (I'm Fuckin' You),"Enrique Iglesias, Ludacris, DJ Frank E",latin,intense,0.89,126.0,0.321,0.648,0.029,0.0,64,True,Euphoria,3nMb7ToWIxYvmaIG20z6ux
+346,Mi Gente (feat. Beyoncé),"J Balvin, Willy William, Beyoncé",latin,moody,0.716,105.0,0.469,0.759,0.022,0.0,64,False,Mi Gente (feat. Beyoncé),1DoK3CdipMjplLk5LXUdcp
+347,El Doctorado,Tony Dize,latin,euphoric,0.773,120.0,0.75,0.721,0.053,0.0,60,False,El Doctorado,3pjW5482iWgJVqQOpu4AG9
+348,Querida,"Juan Gabriel, Juanes",latin,uplifting,0.586,178.1,0.509,0.427,0.324,0.0,56,False,Los Dúo - Colección Completa (Vol. 1 + Vol. 2),0ctucPlIsYbNGeQuZUAQFe
+349,Jarabe,Kevin Martes 13,latin,euphoric,0.828,98.0,0.69,0.666,0.046,0.0,55,False,Inmortal,2YVn2wkwLYSVkSV6qgKIPg
+350,Llegan Ya,Millonario,latin,moody,0.628,113.0,0.323,0.874,0.067,0.0,55,True,Trap y No Llores,1xwhDD7Ksuzs4bxVNCyYsX
+351,Rude,MAGIC!,reggae,happy,0.758,144.0,0.925,0.773,0.042,0.0,81,False,Don't Kill the Magic,6RtPijgfPKROxEzTHNRiDp
+352,It Wasn't Me,"Shaggy, Rik Rok",reggae,uplifting,0.606,94.8,0.654,0.853,0.056,0.0,79,False,Hot Shot,3WkibOpDF7cQ5xntM1epyf
+353,Locked Away (feat. Adam Levine),"R. City, Adam Levine",reggae,uplifting,0.671,118.4,0.55,0.509,0.304,0.0,78,False,What Dreams Are Made Of,7x5xYW5W42OGPAdHUyyguy
+354,Pass The Dutchie,Musical Youth,reggae,chill,0.418,149.7,0.966,0.805,0.459,0.0,78,False,Anthology,1BkY0N8ChFk2mdLbAUu8ZK
+355,Three Little Birds,Bob Marley & The Wailers,reggae,uplifting,0.49,74.1,0.627,0.826,0.009,0.0,78,False,Exodus,75FYqcxt1YEAtqDLrOeIJn
+356,Could You Be Loved,Bob Marley & The Wailers,reggae,happy,0.72,103.3,0.76,0.916,0.36,0.0,78,False,Uprising,5O4erNlJ74PIF6kGol1ZrC
+357,Is This Love,Bob Marley & The Wailers,reggae,happy,0.559,122.2,0.758,0.776,0.11,0.0,76,False,Kaya,6JRLFiX9NJSoRRKxowlBYr
+358,Angel,"Shaggy, Rayvon",reggae,happy,0.766,170.5,0.807,0.74,0.116,0.0,74,False,Hot Shot,7FDV5ELOJHCGLe52AnttEd
+359,Red Red Wine,UB40,reggae,happy,0.468,89.1,0.843,0.857,0.004,0.0,73,False,The Very Best Of,4uOKFydzAejjSFqYbv1XPt
+360,Sweat (A La La La La Long),Inner Circle,reggae,happy,0.728,173.0,0.94,0.787,0.012,0.0,72,False,Blazzin' Fire,1SssFw74DdHVjRa6ADggdD
+361,Follow The Sun,Xavier Rudd,reggae,sad,0.394,123.9,0.202,0.611,0.534,0.0,71,False,Spirit Bird,3Y7fpFZbHLpAvWJJYGehz0
+362,Boombastic,Shaggy,reggae,happy,0.538,158.3,0.781,0.867,0.242,0.0,70,False,Boombastic,4fxF8ljwryMZX5c9EKrLFE
+363,(I Can't Help) Falling In Love With You,UB40,reggae,happy,0.722,172.4,0.836,0.642,0.044,0.004,70,False,Promises And Lies,7ojJ4XvqBhBcteM0zjMebT
+364,Bang Bang,"K'NAAN, Adam Levine",reggae,happy,0.901,180.0,0.896,0.623,0.079,0.0,69,True,Troubadour,61YzdCCBPM5Pc7lIiD5i8C
+365,Bad Boys (Theme from COPS),Inner Circle,reggae,uplifting,0.722,87.9,0.533,0.781,0.236,0.0,69,False,Blazzin' Fire,0qeKzbUsW0V4ZWRJrHNiD3
+366,"Baby, I Love Your Way","Big Mountain, Tom Lord-Alge",reggae,happy,0.747,147.5,0.776,0.651,0.053,0.0,68,False,The Best of Big Mountain,1Rvl8qsKJurfFTyWLBI9ib
+367,Wavin' Flag - Coca-Cola® Celebration Mix,K'NAAN,reggae,happy,0.767,151.8,0.776,0.58,0.313,0.0,67,False,Troubadour (Champion Edition - Asian Version),4nOygULhEuDO5ZBRNPFaso
+368,Vacation,Dirty Heads,reggae,happy,0.751,150.1,0.839,0.736,0.038,0.0,66,True,Vacation,7cdy4PbCdDZZNjyxoZyE0c
+369,Jungle,Tash Sultana,reggae,moody,0.699,146.0,0.496,0.589,0.285,0.0,66,False,Notion,6t1ahr2f1t9iSjjNFwFb4C
+370,Calabria 2007 (feat. Natasja) - Radio Edit,"Enur, Natasja",reggae,moody,0.556,126.0,0.45,0.888,0.008,0.058,65,False,Calabria 2007 (feat. Natasja),49ou9vBZLTCi4TYoYzR3F9
+371,Medication,"Damian Marley, Stephen Marley",reggae,happy,0.562,85.0,0.81,0.865,0.032,0.0,64,True,Stony Hill,2WQKHNETUytUGsD32TTNeO
+372,韻波句徒,CHEHON,reggae,happy,0.863,122.0,0.928,0.806,0.408,0.0,60,False,BEST,22x5EpcJkfE3SHBONJG6FS
+373,Wavin' Flag,K'NAAN,reggae,happy,0.699,76.0,0.717,0.625,0.13,0.0,59,False,Troubadour,0zREtnLmVnt8KUJZZbSdla
+374,Perfect Spot - Oh Gosh Remix,"Busy Signal, Oh Gosh",reggae,happy,0.792,95.0,0.741,0.862,0.188,0.002,59,False,Perfect Spot (Oh Gosh Remix),5k0xcYedZDXWe48vkgehCc
+375,Patience,"Nas & Damian ""Jr. Gong"" Marley",reggae,moody,0.639,124.2,0.315,0.792,0.204,0.019,58,False,Distant Relatives,2y8pG9CF0HC4cttJ50Pufk
+376,Here Comes the Hotstepper,Ini Kamoze,reggae,moody,0.537,100.4,0.483,0.852,0.033,0.0,58,False,On Your 90's Radio,4vfzROmNsxedKICcHod5Rh
+377,Porta Do Teu Prédio,Maneva,reggae,confident,0.637,142.0,0.559,0.751,0.429,0.0,57,False,Mundo Novo,5YWW66ptUmdgUNBKU72sgX
+378,One Day,Matisyahu,reggae,melancholy,0.61,68.6,0.235,0.346,0.198,0.0,55,False,Light,5JlqbEj7Bbh2RdZgcO5kJE
+379,Não Vai Voltar,Onze:20,reggae,happy,0.617,139.9,0.941,0.641,0.413,0.0,53,False,A Nossa Barraca,4SrXpaZtMokUhhFkgzDMpK
+380,É Tudo Sobre Você - Ao Vivo,MORADA,reggae,melancholy,0.746,137.8,0.165,0.397,0.257,0.0,51,False,É Tudo Sobre Você (Ao Vivo),7HMdbgEuBQHTcitMmhfmB9
+381,Teu Sorriso,"Rael, Cynthia Luz, Malibu",reggae,happy,0.567,86.5,0.706,0.661,0.222,0.0,51,False,Teu Sorriso,73BfMRs1S03dkmzCIDJwIw
+382,Senhor fazei de mim (Um instrumento de tua paz),Marcelo Falcão,reggae,uplifting,0.571,108.0,0.659,0.649,0.241,0.0,50,False,Viver (Mais leve que o ar),010189igJXAPKuys4itwaE
+383,Red Dress,MAGIC!,reggae,happy,0.795,136.0,0.803,0.653,0.089,0.0,50,False,Primary Colours,1MDuXjpO68UVjbBzrTL1Aq
+384,Pescador de ilusões - Ao vivo acústico,O Rappa,reggae,happy,0.806,106.6,0.693,0.385,0.237,0.006,50,False,Acústico MTV,1QJWQRagviM87ff3wQjBkP
+385,Mais leve que o ar,Marcelo Falcão,reggae,happy,0.735,170.0,0.885,0.554,0.434,0.0,49,False,Viver (Mais leve que o ar),2CNSHg6E1xchwIuKuQLHtD
+386,Me Beija,"Gabriel Elias, Roberta Campos",reggae,relaxed,0.428,120.0,0.601,0.674,0.597,0.0,49,False,Me Beija,4s5FI0NH6yiJ85tatkCJ8h
+387,Outro Alguém,Maneva,reggae,uplifting,0.675,150.0,0.682,0.687,0.337,0.0,49,False,Mundo Novo,6Q4RJGUzVQym5RL5iq6627
+388,Pensamentos,SNJ,reggae,confident,0.675,83.5,0.626,0.702,0.363,0.0,49,False,Somos Nos a Justica,4r2I7ioBFYcUezMRnPVlYx
+389,Blusinha Branca,Papas Da Língua,reggae,happy,0.899,170.1,0.779,0.601,0.213,0.0,49,False,Papas Da Língua,1VHjjOOllU87VRa8B2EWiX
+390,Promete,Maneva,reggae,relaxed,0.407,122.9,0.749,0.776,0.644,0.0,49,False,Mundo Novo,41jxXLrYhNsogBNYKHWLih
+391,Pula,Tihuana,reggae,happy,0.937,137.2,0.935,0.78,0.032,0.0,49,False,Ilegal,4N8rEj0nz6oVhyv3aggHfP
+392,Sexta-Feira,"Marcelo Falcão, Cynthia Luz",reggae,uplifting,0.739,96.0,0.647,0.674,0.065,0.0,48,False,Sexta-Feira,2opfAkFHhQCmSZA8bsLy5f
+393,Isaías 6 - Ao Vivo,MORADA,reggae,moody,0.624,139.6,0.34,0.315,0.808,0.0,48,False,Uma Só Voz - Vol. 01 (Ao Vivo),62WaNPi59v5jzBvsrSx5jj
+394,Meus Votos - Ao Vivo,MORADA,reggae,melancholy,0.708,140.0,0.22,0.34,0.377,0.0,48,False,Ele É (Ao Vivo),55QTuyhoVaOlTc295H7lqr
+395,Planeta Numir,El Kuelgue,reggae,uplifting,0.606,94.1,0.681,0.62,0.494,0.0,48,False,Fierrín (Lado A),2htQw6jG3qS8dciE7UhbAG
+396,Rodo cotidiano - Ao vivo,O Rappa,reggae,intense,0.896,128.2,0.392,0.483,0.186,0.0,48,False,O Rappa - Acústico Oficina Francisco Brennand (Deluxe) [Ao Vivo],6JMRXqVpDD1Xu2lAoFOVbS
+397,Perfect Spot,Busy Signal,reggae,happy,0.706,189.9,0.876,0.737,0.204,0.0,48,False,Perfect Spot,3OB8tXG4qxdvs5Y9cZDsMa
+398,El Universal,Kapanga,reggae,happy,0.885,149.9,0.857,0.57,0.064,0.0,48,False,Operacion Rebenque,50RFZ81kvSH0FKGumrw8sQ
+399,No Me Sueltes (Es Posible),Kapanga,reggae,happy,0.908,154.0,0.77,0.551,0.017,0.0,48,False,Lima,1JlxQG0qBaEI2V1f0zkQLT
+400,Qual É o Rosto de Deus?,BRAZA,reggae,happy,0.765,172.0,0.663,0.764,0.493,0.0,47,False,Tijolo por Tijolo,0ZYuaNa0M0XVimhr8biOmX
+401,September,"Earth, Wind & Fire",disco,euphoric,0.832,125.9,0.979,0.697,0.168,0.001,83,False,"The Best Of Earth, Wind & Fire Vol. 1",2grjqo0Frpf2okIBiifQKs
+402,Stayin Alive,Bee Gees,disco,euphoric,0.773,103.6,0.953,0.702,0.029,0.009,80,False,How Can You Mend A Broken Heart,5ubvP9oKmxLUVq506fgLhk
+403,Never Gonna Give You Up,Rick Astley,disco,euphoric,0.939,113.3,0.914,0.721,0.115,0.0,80,False,Whenever You Need Somebody,4cOdK2wGLETKBW3PvgPWqT
+404,Wake Me Up Before You Go-Go,Wham!,disco,happy,0.573,81.5,0.897,0.62,0.271,0.0,80,False,Make It Big,0ikz6tENMONtK6qGkOrU3c
+405,Girls Just Want to Have Fun,Cyndi Lauper,disco,euphoric,0.799,120.4,0.725,0.71,0.22,0.001,79,False,She's So Unusual,4y1LsJpmMti1PfRQV9AWWe
+406,Let's Groove,"Earth, Wind & Fire",disco,happy,0.648,125.0,0.9,0.869,0.121,0.0,79,False,Raise!,3koCCeSaVUyrRo3N2gHrd8
+407,Lady - Hear Me Tonight,Modjo,disco,euphoric,0.808,126.0,0.869,0.72,0.008,0.029,78,False,Modjo (Remastered),49X0LAl6faAusYq02PRAY6
+408,Total Eclipse of the Heart,Bonnie Tyler,disco,melancholy,0.723,130.1,0.19,0.431,0.145,0.0,77,False,The Very Best of Bonnie Tyler,7wuJGgpTNzbUyn26IOY6rj
+409,"More Than A Woman - From ""Saturday Night Fever"" Soundtrack",Bee Gees,disco,uplifting,0.703,106.2,0.673,0.601,0.175,0.0,76,False,How Can You Mend A Broken Heart,2cX2coZS1PYBfPs8wgbdWE
+410,Time After Time,Cyndi Lauper,disco,sad,0.449,130.4,0.294,0.726,0.487,0.0,76,False,She's So Unusual,7o9uu2GDtVDr9nsR7ZRN73
+411,Boogie Wonderland,"Earth, Wind & Fire, The Emotions",disco,euphoric,0.756,131.7,0.963,0.802,0.084,0.008,76,False,I Am,6ztstiyZL6FXzh4aG46ZPD
+412,Destination Calabria - Radio Edit,"Alex Gaudino, Crystal Waters",disco,intense,0.954,128.0,0.312,0.627,0.002,0.001,75,False,Destination Calabria,5TmFTHZp7HjBXjjsFvCY6h
+413,Super Freak,Rick James,disco,euphoric,0.794,132.4,0.962,0.838,0.22,0.0,75,False,Street Songs (Deluxe Edition),2dCmGcEOQrMQhMMS8Vj7Ca
+414,Karma Chameleon,Culture Club,disco,happy,0.73,92.0,0.894,0.668,0.225,0.0,75,False,Colour By Numbers,2wSAWEYUHkt92X4SBAPqZE
+415,Easy,Commodores,disco,chill,0.384,132.9,0.354,0.589,0.112,0.0,75,False,Commodores,1JQ6Xm1JrvHfvAqhl5pwaA
+416,Last Christmas,Wham!,disco,happy,0.478,107.7,0.947,0.735,0.189,0.0,74,False,LAST CHRISTMAS,2FRnf9qhLbvw8fu4IBXx78
+417,How Deep Is Your Love,Bee Gees,disco,chill,0.357,104.9,0.674,0.633,0.105,0.0,74,False,Greatest,2JoZzpdeP2G6Csfdq5aLXP
+418,Hopelessly Devoted To You - From “Grease”,Olivia Newton-John,disco,sad,0.338,110.6,0.322,0.59,0.292,0.013,74,False,Grease (The Original Motion Picture Soundtrack),5BUq9bdtsm3LWw5laJeJ4R
+419,"Holding Out for a Hero - From ""Footloose"" Soundtrack",Bonnie Tyler,disco,happy,0.685,150.1,0.895,0.616,0.025,0.0,74,False,Secret Dreams and Forbidden Fire,5Hyr47BBGpvOfcykSCcaw9
+420,"Hungry Eyes - From ""Dirty Dancing"" Soundtrack",Eric Carmen,disco,uplifting,0.549,109.9,0.552,0.712,0.011,0.0,74,False,The Definitive Collection,31H6au3jhblhr6MMJiXnCq
+421,Call on Me - Radio Mix,Eric Prydz,disco,confident,0.837,126.3,0.447,0.597,0.004,0.001,74,False,Call on Me (Radio Mix),1xNcBAoUw8Hz6LqK2jt4Ff
+422,You Can't Hurry Love,The Supremes,disco,uplifting,0.711,96.9,0.659,0.63,0.299,0.0,74,False,The Supremes A' Go-Go (Expanded Edition),1OppEieGNdItZbE14gLBEv
+423,Olivia,"Die Zipfelbuben, DJ Cashi",disco,euphoric,0.942,141.9,0.832,0.666,0.031,0.0,74,False,Olivia,6weT0OACEb3e4KLQJInf4I
+424,World Hold On - FISHER Rework,"Bob Sinclar, FISHER, Steve Edwards",disco,euphoric,0.883,127.0,0.895,0.771,0.006,0.006,73,False,World Hold On (FISHER Rework),2YDOjCfkGciEXxSutB6LJR
+425,Self Control,Laura Branigan,disco,happy,0.686,106.7,0.778,0.814,0.219,0.004,73,False,Self Control,6JNJERZGJwDVgkmbohBw7u
+426,Words - Original Version 1983,F.R. David,disco,energetic,0.789,123.8,0.527,0.537,0.372,0.0,73,False,Words,1HPJOoIVdUPuaebxzMrVaD
+427,"I Can't Help Myself (Sugar Pie, Honey Bunch)",Four Tops,disco,happy,0.599,127.9,0.971,0.667,0.245,0.0,73,False,Four Tops Second Album,6b6IMqP565TbtFFZg9iFf3
+428,Daddy Cool,Boney M.,disco,euphoric,0.777,124.4,0.929,0.763,0.281,0.79,72,False,Take The Heat Off Me,3WMbD1OyfKuwWDWMNbPQ4g
+429,Tarzan Boy,Baltimora,disco,happy,0.573,107.4,0.716,0.684,0.318,0.028,72,False,Living In The Background,273uCXd7NPrInaiNqtkOrA
+430,Killing Me Softly With His Song,Roberta Flack,disco,sad,0.381,121.9,0.33,0.476,0.727,0.0,72,False,Killing Me Softly,3gsCAGsWr6pUm1Vy7CPPob
+431,Celebration,Kool & The Gang,disco,happy,0.664,121.6,0.906,0.885,0.145,0.048,72,False,Celebrate!,3K7Q9PHUWPTaknlbFPThn2
+432,All Night Long (All Night) - Single Version,Lionel Richie,disco,happy,0.603,108.8,0.827,0.748,0.15,0.0,72,False,Back To Front,4czNORk5MjW5WOn98bki32
+433,Flashdance...What a Feeling - Radio Edit,Irene Cara,disco,moody,0.654,122.5,0.399,0.572,0.006,0.0,72,False,What a Feelin',3cbV252akVZInSvJk7jAYX
+434,You Sexy Thing,Hot Chocolate,disco,happy,0.733,105.9,0.962,0.791,0.523,0.002,72,False,Hot Chocolate,714hERk9U1W8FMYkoC83CO
+435,Born to Be Alive - The Original,Patrick Hernandez,disco,euphoric,0.868,131.5,0.808,0.704,0.083,0.0,72,False,Born to Be Alive (The Original),3XIEWK1V9n25PS9Vb6axj5
+436,I'm So Excited,The Pointer Sisters,disco,happy,0.868,184.3,0.798,0.59,0.096,0.0,72,False,So Excited! (Expanded Edition),1ot6jEe4w4hYnsOPjd3xKQ
+437,(Your Love Keeps Lifting Me) Higher & Higher,Jackie Wilson,disco,happy,0.677,95.8,0.939,0.634,0.318,0.0,72,False,Higher And Higher,5qyq1H5OPMlfuvZQ1wQNo7
+438,Nothing's Gonna Change My Love for You,George Benson,disco,moody,0.614,136.6,0.345,0.553,0.764,0.0,71,False,20/20,0vB4Vd6PtkJSEnWsmqATnZ
+439,Stuck On You,Lionel Richie,disco,sad,0.317,131.8,0.247,0.509,0.621,0.0,71,False,Can't Slow Down,6HPLeKiNm92RbykX2BDTUB
+440,Please Don't Go,KC & The Sunshine Band,disco,energetic,0.75,96.0,0.466,0.445,0.008,0.0,71,False,Do You Wanna Go Party,4zoZQvmST8gliv9S9L8lUw
+441,Endless Love,"Lionel Richie, Diana Ross",disco,sad,0.268,93.5,0.182,0.483,0.866,0.016,71,False,Back To Front,5iwyLsQ5yjnCaRrJGyAPZM
+442,What's Love Got to Do with It,Tina Turner,disco,chill,0.406,97.8,0.792,0.851,0.219,0.0,71,False,What's Love Got to Do with It?,4kOfxxnW1ukZdsNbCKY9br
+443,What A Feeling,Irene Cara,disco,uplifting,0.729,122.0,0.595,0.532,0.382,0.0,71,False,What A Feeling,0aAR5HogGoT68EWFbyRFqx
+444,We Are Family,Sister Sledge,disco,euphoric,0.893,118.7,0.819,0.784,0.3,0.0,71,False,We Are Family (1995 Remaster),5IKLwqBQG6KU6MP2zP80Nu
+445,Midnight Train to Georgia,Gladys Knight & The Pips,disco,chill,0.379,92.0,0.448,0.595,0.271,0.0,71,False,Imagination (Expanded Edition),7MF7QAodbGzNYav5ZfIhAY
+446,Blame It on the Boogie,The Jacksons,disco,happy,0.641,113.3,0.875,0.774,0.076,0.0,71,False,Destiny,3qI94hINNNeb4S7xQi18lS
+447,Sailing,Christopher Cross,disco,sad,0.382,150.0,0.178,0.469,0.364,0.0,71,False,Christopher Cross,6Hu6dzwlvoyg3zBUC8k4BK
+448,Play That Funky Music,Wild Cherry,disco,happy,0.672,109.4,0.933,0.814,0.043,0.0,71,False,Wild Cherry,5uuJruktM9fMdN9Va0DUMl
+449,Rasputin,Boney M.,disco,euphoric,0.752,126.0,0.97,0.69,0.463,0.001,70,False,Daddy Cool,5lWSa1rmuSL6OBPOnkAqoa
+450,Can't Take My Eyes off You,Frankie Valli,disco,energetic,0.764,123.8,0.536,0.575,0.566,0.0,70,False,The Very Best of Frankie Valli & The 4 Seasons,6ft9PAgNOjmZ2kFVP7LGqb
+451,I'm Good (Blue),"David Guetta, Bebe Rexha",edm,intense,0.965,128.0,0.304,0.561,0.004,0.0,98,True,I'm Good (Blue),4uUG5RXrOk84mYEfFvj3cK
+452,Where Are You Now,"Lost Frequencies, Calum Scott",edm,melancholy,0.636,121.0,0.262,0.671,0.515,0.0,88,False,Where Are You Now,3uUuGVFu1V7jTQL60S1r8z
+453,Numb,"Marshmello, Khalid",edm,energetic,0.774,120.0,0.632,0.912,0.121,0.013,87,False,Numb,10xV5l9nhLvFpR8mqzs0bL
+454,Belly Dancer,"Imanbek, BYOR",edm,energetic,0.797,122.0,0.422,0.845,0.058,0.0,87,False,Belly Dancer,7fZBQnc0zXwVybgCIrQQil
+455,The Nights,Avicii,edm,happy,0.835,126.0,0.654,0.527,0.017,0.0,86,False,The Days / Nights,0ct6r3EGTcMLPtrXHDvVjc
+456,The Motto,"Tiësto, Ava Max",edm,energetic,0.763,118.0,0.464,0.754,0.03,0.0,86,False,The Motto,18asYwWugKjjsihZ0YvRxO
+457,Something Just Like This,"The Chainsmokers, Coldplay",edm,moody,0.635,103.0,0.446,0.617,0.05,0.0,85,False,Memories...Do Not Open,6RUKPb4LETWmmr3iAEQktW
+458,Leave Before You Love Me (with Jonas Brothers),"Marshmello, Jonas Brothers",edm,uplifting,0.738,120.0,0.637,0.721,0.002,0.0,85,False,Leave Before You Love Me,4qu63nuBpdn0qHUHuObEj1
+459,Wake Me Up,Avicii,edm,energetic,0.783,124.1,0.643,0.532,0.004,0.001,85,False,True,0nrRP2bk19rLc0orkWPQk2
+460,Words (feat. Zara Larsson),"Alesso, Zara Larsson",edm,moody,0.586,124.0,0.444,0.739,0.025,0.0,85,False,Words (feat. Zara Larsson),1bgKMxPQU7JIZEhNsM1vFs
+461,Bad Memories (feat. Elley Duhé & FAST BOY),"MEDUZA, James Carter, Elley Duhé, FAST BOY",edm,happy,0.767,124.0,0.662,0.607,0.118,0.0,85,False,Bad Memories (feat. Elley Duhé & FAST BOY),3rb0tMq42WfggucPm0HHkA
+462,Crazy What Love Can Do,"David Guetta, Becky Hill, Ella Henderson",edm,moody,0.713,122.9,0.464,0.601,0.028,0.0,85,False,Crazy What Love Can Do,1WCEAGGRD066z2Q89ObXTq
+463,Closer,"The Chainsmokers, Halsey",edm,uplifting,0.524,95.0,0.661,0.748,0.414,0.0,84,False,Closer,7BKLCZ1jbUBVqRi2FVlTVw
+464,Let Me Love You,"DJ Snake, Justin Bieber",edm,melancholy,0.716,100.0,0.163,0.649,0.086,0.0,84,False,Encore,0lYBSQXN6rCTvUZvg9S0lU
+465,Don't Be Shy,"Tiësto, KAROL G",edm,energetic,0.787,120.0,0.513,0.77,0.198,0.0,84,True,Don't Be Shy,0bI7K9Becu2dtXK1Q3cZNB
+466,Hot In It,"Tiësto, Charli XCX",edm,euphoric,0.841,123.0,0.717,0.748,0.004,0.0,84,False,Hot In It,3Z7CaxQkqbIs1rewKi6v4W
+467,Happier,"Marshmello, Bastille",edm,euphoric,0.792,100.0,0.671,0.687,0.191,0.0,83,False,Happier,2dpaYNEQHiRxtZbfNsse99
+468,Moth To A Flame (with The Weeknd),"Swedish House Mafia, The Weeknd",edm,melancholy,0.659,120.1,0.105,0.553,0.003,0.0,83,False,Paradise Again,0VO8gYVDSwM1Qdd2GsMoYK
+469,Where Did You Go? (feat. MNEK),"Jax Jones, MNEK",edm,energetic,0.782,127.0,0.502,0.763,0.182,0.0,83,False,Where Did You Go (feat. MNEK),3sa06xVNmLLYIxdNNmVQN8
+470,Move Your Body,"Öwnboss, Sevek",edm,intense,0.821,125.1,0.249,0.848,0.017,0.0,82,False,Move Your Body,6GomT970rCOkKAyyrwJeZi
+471,Chamber Of Reflection,Mac DeMarco,edm,uplifting,0.557,131.0,0.506,0.538,0.262,0.914,82,False,Salad Days,7H7NyZ3G075GqPx2evsfeb
+472,Friday (feat. Mufasa & Hypeman) - Dopamine Re-Edit,"Riton, Nightcrawlers, Mufasa & Hypeman, Dopamine",edm,euphoric,0.862,123.0,0.801,0.824,0.008,0.0,82,False,Friday (feat. Mufasa & Hypeman) [Dopamine Re-Edit],4cG7HUWYHBV6R6tHn1gxrl
+473,Waiting For Love,Avicii,edm,uplifting,0.736,128.0,0.613,0.579,0.31,0.0,81,False,Stories,2P4OICZRVAQcYAV2JReRfj
+474,Ride It,Regard,edm,euphoric,0.751,117.9,0.884,0.88,0.177,0.0,81,False,Ride It,2tnVG71enUj33Ic2nFN6kZ
+475,OUT OUT (feat. Charli XCX & Saweetie),"Joel Corry, Jax Jones, Charli XCX, Saweetie",edm,euphoric,0.833,124.0,0.796,0.787,0.018,0.007,81,False,OUT OUT (feat. Charli XCX & Saweetie),6Dy1jexKYriXAVG6evyUTJ
+476,My Kind of Woman,Mac DeMarco,edm,energetic,0.765,91.8,0.46,0.501,0.003,0.49,81,False,2,6jgkEbmQ2F2onEqsEhiliL
+477,Don't Let Me Down,"The Chainsmokers, Daya",edm,confident,0.869,159.8,0.422,0.532,0.157,0.005,80,False,Don't Let Me Down,1i1fxkWeaMmKEB4T7zqbzK
+478,More Than You Know,Axwell /\ Ingrosso,edm,uplifting,0.741,123.1,0.571,0.646,0.028,0.0,80,False,More Than You Know,6h5PAsRni4IRlxWr6uDPTP
+479,The Middle,"Zedd, Maren Morris, Grey",edm,moody,0.657,107.0,0.437,0.753,0.171,0.0,80,False,The Middle,09IStsImFySgyp0pIQdqAc
+480,Titanium (feat. Sia),"David Guetta, Sia",edm,intense,0.787,126.1,0.301,0.604,0.068,0.15,80,False,Nothing but the Beat (Ultimate Edition),0TDLuuLlV54CkRRUOahJb4
+481,Thunder,"Gabry Ponte, LUM!X, Prezioso",edm,energetic,0.896,101.2,0.403,0.67,0.034,0.0,80,False,Thunder,2USlegnFJLrVLpoVfPimKB
+482,Woke Up in Love,"Kygo, Gryffin, Calum Scott",edm,melancholy,0.585,106.0,0.188,0.643,0.225,0.0,80,False,Woke Up in Love,21H0pUV2uPIPcFnFhgTBjo
+483,When I’m Gone (with Katy Perry),"Alesso, Katy Perry",edm,energetic,0.886,125.0,0.615,0.685,0.028,0.0,80,False,When I’m Gone (with Katy Perry),5902W4uHWzhtOff1UK7the
+484,Don't You Worry Child - Radio Edit,"Swedish House Mafia, John Martin",edm,energetic,0.84,129.0,0.438,0.612,0.112,0.0,80,False,Don't You Worry Child,2V65y3PX4DkRhy1djlxd9p
+485,Head & Heart (feat. MNEK),"Joel Corry, MNEK",edm,euphoric,0.874,123.0,0.905,0.734,0.168,0.0,80,False,Head & Heart (feat. MNEK),6cx06DFPPHchuUAcTxznu9
+486,Kernkraft 400 (A Better Day),"Topic, A7S",edm,moody,0.727,126.0,0.4,0.623,0.184,0.0,80,False,Kernkraft 400 (A Better Day),3kcKlOkQQEPVwxwljbGJ5p
+487,Love Me Like You Do,Ellie Goulding,edm,moody,0.597,95.0,0.324,0.489,0.27,0.0,79,False,Fifty Shades Freed (Original Motion Picture Soundtrack),0Cy7wt6IlRfBPHXXjmZbcP
+488,In the Name of Love,"Martin Garrix, Bebe Rexha",edm,melancholy,0.519,134.0,0.168,0.501,0.109,0.0,79,False,In the Name of Love,23L5CiUhw2jV1OIMwthR3S
+489,Heartbreak Anthem (with David Guetta & Little Mix),"Galantis, David Guetta, Little Mix",edm,energetic,0.784,124.1,0.479,0.595,0.216,0.0,79,False,Heartbreak Anthem (with David Guetta & Little Mix),5K6Ssv4Z3zRvxt0P6EKUAP
+490,Paradise (feat. Dermot Kennedy),"MEDUZA, Dermot Kennedy",edm,moody,0.595,124.1,0.435,0.632,0.069,0.0,79,False,Paradise,6ft4hAq6yde8jPZY2i5zLr
+491,In My Mind,"Dynoro, Gigi D'Agostino",edm,intense,0.77,125.9,0.163,0.694,0.176,0.0,79,False,In My Mind,0E9ZjEAyAwOXZ7wJC0PD33
+492,Dancing Feet (feat. DNCE),"Kygo, DNCE",edm,energetic,0.797,105.9,0.523,0.75,0.293,0.0,79,False,Dancing Feet (feat. DNCE),4RAR8g8fZNB106ezUurnE0
+493,Heaven Takes You Home (feat. Connie Constance),"Swedish House Mafia, Connie Constance",edm,melancholy,0.738,125.0,0.039,0.665,0.012,0.006,79,False,Paradise Again,3nEHrvNNtgLv9rneTAYVr4
+494,Scared to Be Lonely,"Martin Garrix, Dua Lipa",edm,melancholy,0.54,138.0,0.195,0.584,0.089,0.0,78,False,Scared to Be Lonely,3ebXMykcMXOcLeJ9xZ17XH
+495,Lush Life,Zara Larsson,edm,happy,0.712,98.0,0.799,0.694,0.132,0.0,78,False,So Good,1rIKgCH4H52lrvDcz50hS8
+496,Lose Control,"MEDUZA, Becky Hill, Goodboys",edm,uplifting,0.526,123.9,0.529,0.598,0.129,0.0,78,False,Lose Control,7CHi4DtfK4heMlQaudCuHK
+497,Breaking Me,"Topic, A7S",edm,confident,0.72,122.0,0.664,0.789,0.223,0.0,78,False,Breaking Me,3H7ihDc1dqLriiWXwsc2po
+498,Remember,"Becky Hill, David Guetta",edm,intense,0.862,123.8,0.354,0.612,0.041,0.0,78,False,Remember,4laAKIq9ZxBCwf99rauPYb
+499,It Ain't Me (with Selena Gomez),"Kygo, Selena Gomez",edm,uplifting,0.533,100.0,0.515,0.64,0.119,0.0,77,False,It Ain't Me (with Selena Gomez),3eR23VReFzcdmS7TYCrhCe
+500,"SG (with Ozuna, Megan Thee Stallion & LISA of BLACKPINK)","DJ Snake, Ozuna, Megan Thee Stallion, LISA",edm,euphoric,0.837,100.0,0.702,0.8,0.004,0.003,77,True,"SG (with Ozuna, Megan Thee Stallion & LISA of BLACKPINK)",6IPNp9PfaEqrzotY47TIWy
+501,Everybody Wants To Rule The World,Tears For Fears,synth-pop,energetic,0.795,112.1,0.535,0.645,0.347,0.004,87,False,Songs From The Big Chair (Super Deluxe Edition),4RvWPyQ5RL0ao9LPZeSouE
+502,Take on Me,a-ha,synth-pop,happy,0.902,84.4,0.876,0.573,0.018,0.001,85,False,Hunting High and Low,2WfaOiMkCvy7F5fcp2zZ8L
+503,Sweet Dreams (Are Made of This),"Eurythmics, Annie Lennox, Dave Stewart",synth-pop,happy,0.711,125.1,0.875,0.692,0.225,0.0,82,False,Sweet Dreams (Are Made Of This),1TfqLAPs4K3s2rJMoCokcS
+504,Tainted Love,Soft Cell,synth-pop,uplifting,0.501,144.4,0.623,0.5,0.462,0.0,79,False,Non-Stop Erotic Cabaret,0cGG2EouYCEEC3xfa0tDFV
+505,(I Just) Died In Your Arms,Cutting Crew,synth-pop,uplifting,0.726,124.9,0.507,0.625,0.016,0.0,77,False,Broadcast,4ByEFOBuLXpCqvO1kw8Wdm
+506,Habits (Stay High),Tove Lo,synth-pop,moody,0.65,110.0,0.348,0.733,0.07,0.0,76,False,Queen Of The Clouds,18AJRdgUoO9EYn11N7xzaT
+507,"Take My Breath Away - Love Theme from ""Top Gun""",Berlin,synth-pop,uplifting,0.719,95.8,0.547,0.497,0.061,0.0,76,False,Top Gun - Motion Picture Soundtrack (Special Expanded Edition),15MJ5NThPjj6xhPcts8MiY
+508,You Spin Me Round (Like a Record),Dead Or Alive,synth-pop,happy,0.963,128.2,0.918,0.554,0.0,0.07,76,False,Evolution: The Hits,1ChulFMnwxoD74Me8eX2TU
+509,Don't You Want Me,The Human League,synth-pop,happy,0.738,117.7,0.958,0.731,0.184,0.0,76,False,Dare!,3L7RtEcu1Hw3OXrpnthngx
+510,2 Die 4,Tove Lo,synth-pop,energetic,0.8,118.0,0.534,0.816,0.028,0.0,75,False,2 Die 4,3QK2bbLCTGoFXFt64e5TBY
+511,Don't You (Forget About Me),Simple Minds,synth-pop,euphoric,0.788,111.3,0.675,0.666,0.088,0.063,74,False,Celebrate (Greatest Hits / Expanded Edition),2u96akbqgCRtkjfLMYrgZo
+512,She Drives Me Crazy,Fine Young Cannibals,synth-pop,happy,0.687,108.8,0.965,0.799,0.193,0.0,74,False,The Raw & The Cooked,4d6eqRtpDX7tydHJGDZUBQ
+513,Smalltown Boy,Bronski Beat,synth-pop,happy,0.584,134.5,0.939,0.685,0.288,0.009,73,False,The Age of Consent,5vmRQ3zELMLUQPo2FLQ76x
+514,Ordinary World,Duran Duran,synth-pop,moody,0.652,140.1,0.401,0.472,0.013,0.0,73,False,Duran Duran,0wokCRaKD0zPNhMRXAgVsr
+515,Hungry Like the Wolf,Duran Duran,synth-pop,euphoric,0.812,127.6,0.685,0.691,0.043,0.0,73,False,Rio (Collector's Edition),39lSeqnyjZJejRuaREfyLL
+516,No One Dies From Love,Tove Lo,synth-pop,intense,0.801,121.1,0.346,0.652,0.072,0.0,72,False,No One Dies From Love,62MosvjGMQY3HeGPFEsmM1
+517,Video Killed The Radio Star,The Buggles,synth-pop,melancholy,0.678,131.2,0.251,0.68,0.103,0.008,72,False,The Age Of Plastic,7o7E1nrHWncYY7PY94gCiX
+518,Forever Young,Alphaville,synth-pop,moody,0.483,136.8,0.333,0.489,0.42,0.003,72,False,Forever Young,4S1VYqwfkLit9mKVY3MXoo
+519,Shout,Tears For Fears,synth-pop,energetic,0.942,97.9,0.498,0.511,0.174,0.0,72,False,Songs From The Big Chair,2gQaQUhDCNGfBVXTvxAmXQ
+520,Relax,Frankie Goes To Hollywood,synth-pop,uplifting,0.695,114.9,0.691,0.676,0.326,0.0,72,False,Welcome To The Pleasuredome,2K22nUTdyr48JDwI5t906t
+521,Broken Wings,Mr. Mister,synth-pop,moody,0.5,99.2,0.443,0.286,0.134,0.0,71,False,Welcome To The Real World,78FHUZRbFDCG6VkRAQdFLm
+522,The Promise,When In Rome,synth-pop,intense,0.876,118.0,0.358,0.629,0.086,0.0,71,False,When In Rome,48p5E25cFPanxuwCTmTpuL
+523,Always on My Mind,Pet Shop Boys,synth-pop,happy,0.783,124.9,0.726,0.533,0.012,0.057,71,False,Discography - Complete Singles Collection,07ABETRdek3ACMpRPvQuaT
+524,Golden Brown,The Stranglers,synth-pop,chill,0.383,93.8,0.599,0.562,0.143,0.124,71,False,La Folie,2AX5E86cn9n2dgioZEjirI
+525,Bulletproof,La Roux,synth-pop,euphoric,0.882,123.0,0.682,0.674,0.0,0.0,71,False,La Roux,3kMrazSvILsgcwtidZd1Qd
+526,Cheri Cheri Lady,Modern Talking,synth-pop,happy,0.616,114.2,0.851,0.677,0.458,0.013,70,False,Let's Talk About Love,2aEuA8PSqLa17Y4hKPj5rr
+527,I Love It (feat. Charli XCX),"Icona Pop, Charli XCX",synth-pop,euphoric,0.906,125.9,0.824,0.711,0.01,0.0,70,True,THIS IS... ICONA POP,6HZ9VeI5IRFCNQLXhpF4bq
+528,Brother Louie,Modern Talking,synth-pop,euphoric,0.836,109.0,0.831,0.783,0.396,0.024,70,False,Ready For Romance,5zWZ9iNevP0397xB3jWV2z
+529,Every Time You Go Away - Radio Edit,Paul Young,synth-pop,happy,0.721,164.3,0.844,0.572,0.187,0.0,70,False,From Time To Time - The Singles Collection,05fHQeRbCSjKVS6z0WbQKJ
+530,It's My Life,Talk Talk,synth-pop,happy,0.802,126.3,0.867,0.627,0.197,0.784,70,False,It's My Life,4jhsuQCUCJKA5f0bXb6XdJ
+531,Head Over Heels,Tears For Fears,synth-pop,happy,0.839,95.2,0.653,0.602,0.502,0.001,69,False,Rule The World: The Greatest Hits,748yv6bb3l3CcKS45a6SZ8
+532,Come Undone,Duran Duran,synth-pop,happy,0.793,173.9,0.708,0.542,0.042,0.0,69,False,Duran Duran,0yfNXxlyXdmP0ue1iJijx1
+533,Heaven Is a Place On Earth,Belinda Carlisle,synth-pop,happy,0.852,122.9,0.793,0.64,0.024,0.0,69,False,Greatest Vol.1 - Belinda Carlisle,37Q5anxoGWYdRsyeXkkNoI
+534,True - Single Edit,Spandau Ballet,synth-pop,moody,0.533,97.4,0.391,0.742,0.459,0.148,69,False,True - The Digital E.P.,0CsM8VGDi38kusMv3pxyj1
+535,Wonderful Life,Black,synth-pop,happy,0.521,106.1,0.823,0.72,0.705,0.36,69,False,Wonderful Life,0IWtEFQBwRHaMXZQtGEVcM
+536,West End Girls,Pet Shop Boys,synth-pop,energetic,0.914,113.3,0.576,0.656,0.001,0.063,69,False,Please: Further Listening 1984 - 1986 (2018 Remaster),2Di0qFNb7ATroCGB3q0Ka7
+537,Enola Gay,Orchestral Manoeuvres In The Dark,synth-pop,happy,0.764,143.3,0.932,0.559,0.004,0.03,69,False,Organisation,3NYCaxkggl0Hh8vQptSUvV
+538,Amour plastique,Videoclub,synth-pop,sad,0.354,120.0,0.245,0.7,0.765,0.002,68,False,Amour plastique,7M3HuQRRAm1QD4kftmq0bb
+539,Off Of My Mind,"Icona Pop, VIZE",synth-pop,confident,0.752,126.0,0.565,0.798,0.128,0.036,68,False,Off Of My Mind,1HHnQYqcnlnE9q7LGFFGFj
+540,Eternal Flame,The Bangles,synth-pop,chill,0.358,79.0,0.399,0.526,0.525,0.0,68,False,The Essential Bangles,5MoDQWMDMaAGDEiWsJfeCi
+541,Together Forever,Rick Astley,synth-pop,euphoric,0.933,115.1,0.896,0.702,0.052,0.0,68,False,Whenever You Need Somebody,5eFiEFtrq5dLgVHSZANUNl
+542,Dance Hall Days,Wang Chung,synth-pop,uplifting,0.589,102.7,0.54,0.664,0.259,0.006,68,False,Points On The Curve,2JvPJ8ydPuN2NhpH4oti6I
+543,Don't Leave Me This Way (with Sarah Jane Morris),"The Communards, Sarah Jane Morris",synth-pop,happy,0.926,132.0,0.901,0.64,0.135,0.0,68,False,Communards,0ire4j2mcGovF5JA1D2cTp
+544,Lessons In Love,Level 42,synth-pop,euphoric,0.839,113.2,0.864,0.709,0.159,0.002,68,False,Running In The Family,3EGI5qmVmGlfgy9BmNb1R8
+545,What I Like About You,The Romantics,synth-pop,happy,0.942,159.8,0.912,0.514,0.282,0.0,68,False,The Romantics,4ebcE2SmkG7nplvzFAWRu7
+546,Ni tú ni nadie,Alaska Y Dinarama,synth-pop,uplifting,0.677,137.8,0.677,0.601,0.519,0.0,67,False,Deseo Carnal,7LpS82vPDLgZAHWRtWBBRj
+547,Never Ending Story,Limahl,synth-pop,happy,0.622,122.3,0.851,0.599,0.359,0.002,66,False,Don't Suppose,1F43XlPBiwAUUIhrUGzylO
+548,Love Changes (Everything),Climie Fisher,synth-pop,happy,0.868,111.1,0.806,0.624,0.305,0.0,66,False,Everything,1y748kOQshZECWk5MddfOv
+549,Blue Monday '88,New Order,synth-pop,euphoric,0.893,130.5,0.951,0.681,0.0,0.383,66,False,The Best of New Order,31MOjWj3CT3dCQsMV2b8Wu
+550,Alive And Kicking,Simple Minds,synth-pop,energetic,0.913,103.3,0.561,0.572,0.075,0.0,66,False,Once Upon A Time (Super Deluxe),2x5IXUFOcvvBUtEpnCBNlp
+551,Glory Box,Portishead,trip hop,melancholy,0.434,119.7,0.207,0.51,0.177,0.516,71,False,Dummy,3Ty7OTBNSigGEpeW2PqcsC
+552,Teardrop,Massive Attack,trip hop,sad,0.419,77.0,0.216,0.615,0.017,0.497,71,False,Mezzanine,67Hna13dNDkZvBpTXRIaOJ
+553,Who Is She ?,I Monster,trip hop,intense,0.802,152.7,0.101,0.392,0.076,0.009,67,False,Neveroddoreven,1QxcWlk8PivolUaWcpAoNq
+554,Six Days - Remix,"DJ Shadow, Mos Def",trip hop,happy,0.943,171.8,0.718,0.641,0.035,0.0,66,False,The Fast And The Furious: Tokyo Drift (Original Motion Picture Soundtrack),5j3QqRGflS4o5jbsFSwKW1
+555,You Wish,Nightmares On Wax,trip hop,dreamy,0.244,103.5,0.421,0.774,0.72,0.915,65,False,In A Space Outta Sound,2MddqD0MryxIAKS03raHsz
+556,Missing - Todd Terry Remix / Radio Edit,Everything But The Girl,trip hop,happy,0.853,123.5,0.652,0.739,0.022,0.004,65,False,Like The Deserts Miss The Rain,1IsvXZXAV9EBC4hBKW6yDN
+557,Unfinished Sympathy - 2012 Mix/Master,Massive Attack,trip hop,happy,0.835,114.4,0.703,0.592,0.039,0.209,64,False,Blue Lines (2012 Mix/Master),0j5FJJOmmnXPd0XajFWkMF
+558,cellophane,FKA twigs,trip hop,sad,0.284,98.3,0.229,0.431,0.871,0.0,63,False,MAGDALENE,7x8pIrhMu9FCmqqHNyuH0P
+559,Roads,Portishead,trip hop,sad,0.294,76.1,0.192,0.607,0.778,0.162,63,False,Dummy,2sW8fmnISifQTRgnRrQTYW
+560,Angel,Massive Attack,trip hop,melancholy,0.309,107.3,0.067,0.714,0.016,0.807,63,False,Mezzanine,7uv632EkfwYhXoqf8rhYrg
+561,Breathe,"Télépopmusik, Angela McCluskey",trip hop,uplifting,0.684,114.0,0.616,0.684,0.385,0.29,63,False,Genetic World,0uKrhHBDUQ4w5fv4qwOubP
+562,In The Waiting Line,"Zero 7, Sophie Barker",trip hop,chill,0.33,79.0,0.378,0.561,0.76,0.134,63,False,Simple Things,5ARrtxJLVCeTv5TWo1oKgC
+563,The Sea,Morcheeba,trip hop,intense,0.761,150.0,0.248,0.535,0.017,0.114,62,False,Big Calm,0xjkgYSzHjBZNvyUaC9cXX
+564,Sour Times,Portishead,trip hop,uplifting,0.633,94.1,0.55,0.698,0.051,0.272,62,False,Dummy,6vTtCOimcPs5H1Jr9d0Aep
+565,Where You Belong,Little Dragon,trip hop,chill,0.436,83.0,0.36,0.737,0.161,0.106,62,False,"New Me, Same Us",0WPOxxoEVoglAvhqroDpQA
+566,Anything You Want - Not That,Belleruche,trip hop,happy,0.777,122.3,0.952,0.954,0.054,0.786,62,False,The Express,6sI5m6cabkKWBuDh0kXMKk
+567,Insomnia - Radio Edit,Faithless,trip hop,intense,0.837,127.1,0.279,0.712,0.009,0.007,62,False,Pure... 90s Dance Party,3dX6WDwnHwYzB5t754oB4T
+568,Rome Wasn't Built in a Day,Morcheeba,trip hop,happy,0.807,112.0,0.689,0.61,0.077,0.0,62,False,Fragments of Freedom,6lsumzVFKP9SnfKcuGwqVp
+569,Nobody Speak,"DJ Shadow, Run The Jewels",trip hop,intense,0.814,160.1,0.301,0.618,0.04,0.002,61,True,The Mountain Will Fall,7Gc9OoiYsUrByC8tzD7kYY
+570,Mad About You,Hooverphonic,trip hop,intense,0.844,170.4,0.155,0.465,0.001,0.399,61,False,The Magnificent Tree,5drK2kTE2mrUdV33iHWyrx
+571,Superstylin',Groove Armada,trip hop,happy,0.798,129.0,0.928,0.742,0.003,0.001,61,False,Goodbye Country (Hello Nightclub),2yWyFT6bW1Rd9cjVvYi4v8
+572,tears in the club (feat. the weeknd),"FKA twigs, The Weeknd",trip hop,happy,0.717,168.0,0.72,0.616,0.194,0.0,60,True,CAPRISONGS,1GsSM1Fju5J1Fsu51jEsTg
+573,God is A DJ,"Faithless, David Guetta",trip hop,intense,0.964,126.0,0.115,0.598,0.044,0.654,60,False,God Is a DJ,4exGSaz6lVTxxZVF1xVD4k
+574,killer,FKA twigs,trip hop,happy,0.619,78.8,0.757,0.401,0.168,0.0,60,False,killer,4QUzLCXrpHO4c6dGyZlpO2
+575,Muy Tranquilo,Gramatik,trip hop,happy,0.621,89.9,0.749,0.641,0.24,0.03,60,False,SB3,6O7qFEXmLQcOsV37wrgJDz
+576,Que Sera,Wax Tailor,trip hop,moody,0.721,83.0,0.415,0.714,0.273,0.245,60,False,Tales of the Forgotten Melodies,6TSDRzJGwbK9cajVbtqlPV
+577,I Wonder,Protassov,trip hop,energetic,0.781,80.0,0.421,0.798,0.153,0.066,60,False,Shalina Music,5fuJMvVKNeTbIcflFTLqg6
+578,My Friend,Groove Armada,trip hop,intense,0.867,94.1,0.153,0.473,0.009,0.691,60,False,Goodbye Country (Hello Nightclub),5LRxSyiIRHQD26h1mdM0Ir
+579,ATK,Bonobo,trip hop,energetic,0.88,128.0,0.581,0.705,0.005,0.862,59,False,ATK,3AaGCSpUFAmtB1XGxz5IWk
+580,Cirrus,Bonobo,trip hop,intense,0.844,119.0,0.364,0.64,0.395,0.933,59,False,The North Borders,2lJ4d8MCT6ZlDRHKJ1br14
+581,Destiny,"Zero 7, Sia, Sophie Barker",trip hop,moody,0.576,138.0,0.471,0.63,0.217,0.686,59,False,Simple Things,27ViQppP3LZPCJl2A0w9kp
+582,Sexy Boy,Air,trip hop,melancholy,0.652,111.9,0.211,0.437,0.001,0.614,59,False,Moon Safari,6INLpBxo9F5QMer04VXEnd
+583,Shadows,"Bonobo, Jordan Rakei",trip hop,uplifting,0.576,114.0,0.593,0.658,0.091,0.393,59,False,Fragments,7aLYQgzGLy8duSSdTJa1ik
+584,Koop Island Blues,Koop,trip hop,uplifting,0.537,79.2,0.521,0.555,0.731,0.052,59,False,Koop Islands,28Zg3EXyibO3UEda2WirSV
+585,Roygbiv,Boards of Canada,trip hop,melancholy,0.521,84.0,0.118,0.631,0.02,0.923,59,False,Music Has The Right To Children,2XQSgmtEY2titXhfY414dy
+586,At the River,Groove Armada,trip hop,moody,0.514,136.1,0.44,0.697,0.03,0.532,59,False,Vertigo,0KIPa0YuQ5QFmlAqRyXNd9
+587,Cumbia Sobre el Mar,"Quantic, Flowering Inferno",trip hop,uplifting,0.601,84.6,0.662,0.615,0.073,0.427,59,False,Dog With a Rope (Quantic Presenta Flowering Inferno),61muv9lHtgN18qbm9oK9pH
+588,Ritual Union,Little Dragon,trip hop,happy,0.738,144.0,0.796,0.7,0.038,0.005,59,False,Ritual Union,5uTjNzGKCQ50synrf9dWmT
+589,Seize The Day,"Wax Tailor, Charlotte Savary",trip hop,uplifting,0.516,83.0,0.502,0.634,0.153,0.665,58,False,Seize The Day,04rz2UaJqbK4aUs7TSk7Sw
+590,All That We Perceive,Thievery Corporation,trip hop,happy,0.832,90.5,0.951,0.698,0.025,0.947,58,False,The Richest Man In Babylon,2knKUI1k57Q8Ox12Cxj8Pc
+591,What Else Is There?,Röyksopp,trip hop,intense,0.927,115.0,0.342,0.704,0.185,0.108,58,False,The Understanding,2cTOee6bTauDFK1QuDS1BD
+592,The Sensual Woman,The Herbaliser,trip hop,melancholy,0.18,90.0,0.189,0.781,0.048,0.923,58,False,Very Mercenary,31U21fwH5izi4fVA2f1HKa
+593,Painting Silhouettes,Quantic,trip hop,moody,0.522,92.9,0.491,0.635,0.444,0.353,57,False,Magnetica,32HnpHOQjhWREkRYXVTUYc
+594,Jungle Drum,Emilíana Torrini,trip hop,happy,0.89,118.3,0.858,0.637,0.131,0.005,57,False,Me and Armini,49sGyqfSqURWHIKDbkTfdQ
+595,Mad About You - Live at Koningin Elisabethzaal 2012,Hooverphonic,trip hop,sad,0.445,77.9,0.188,0.386,0.606,0.0,56,False,With Orchestra Live,5YwVDOWMKH7T0KtvpPSESQ
+596,Alone in Kyoto,Air,trip hop,melancholy,0.366,180.0,0.079,0.525,0.958,0.751,56,False,Talkie Walkie,40UlFC0dIxv7lAEJaPZLnm
+597,Blood Like Lemonade,Morcheeba,trip hop,uplifting,0.588,168.1,0.627,0.652,0.001,0.385,56,False,Blood Like Lemonade,6V472EZ0ymkw3zEDOqlIew
+598,Lebanese Blonde,Thievery Corporation,trip hop,energetic,0.831,92.0,0.648,0.812,0.246,0.789,56,False,It Takes A Thief: The Very Best Of Thievery Corporation,39U4h0IXSCndWnKfemilvG
+599,Enchantica,Jon Kennedy,trip hop,melancholy,0.354,127.8,0.21,0.75,0.416,0.791,56,False,Enchantica,3a6baEh0mz5BIK2bxZlzH1
+600,Today,"Zero 7, José González",trip hop,uplifting,0.673,168.4,0.57,0.576,0.062,0.006,56,False,The Garden,0jiKqHfWmSgPInSsGWBjbL
+601,Freaks,Surf Curse,punk,energetic,0.941,179.6,0.407,0.345,0.0,0.633,86,False,Freaks,7EkWXAI1wn8Ii883ecd9xr
+602,All The Small Things,blink-182,punk,happy,0.897,148.7,0.684,0.434,0.01,0.0,83,False,Enema Of The State,2m1hi0nfMR9vdGC8UcrnwU
+603,There Is a Light That Never Goes Out,The Smiths,punk,happy,0.769,136.2,0.876,0.523,0.04,0.0,81,False,The Queen Is Dead,0WQiDwKJclirSYG9v5tayI
+604,Teenagers,My Chemical Romance,punk,happy,0.857,111.6,0.856,0.463,0.051,0.0,81,False,The Black Parade,7j31rVgGX9Q2blT92VBEA0
+605,Basket Case,Green Day,punk,happy,0.943,85.1,0.781,0.442,0.003,0.0,81,False,Dookie,6L89mwZXSOwYl76YXfX13s
+606,"You're Gonna Go Far, Kid",The Offspring,punk,energetic,0.917,126.1,0.601,0.55,0.004,0.0,81,True,"Rise And Fall, Rage And Grace",6TfBA04WJ3X1d1wXhaCFVT
+607,The Kids Aren't Alright,The Offspring,punk,happy,0.943,99.6,0.766,0.523,0.007,0.0,81,False,Americana,4EchqUKQ3qAQuRNKmeIpnf
+608,The Middle,Jimmy Eat World,punk,happy,0.849,162.2,0.903,0.643,0.037,0.0,81,False,Bleed American,6GG73Jik4jUlQCkKg9JuGO
+609,Still into You,Paramore,punk,happy,0.923,136.0,0.765,0.602,0.01,0.0,80,False,Paramore,1yjY7rpaAQvKwpdUliHx0d
+610,This Is Why,Paramore,punk,uplifting,0.737,123.0,0.689,0.723,0.004,0.003,80,False,This Is Why,7z84Fwf1R3Z2BwHCP620CI
+611,Should I Stay or Should I Go,The Clash,punk,happy,0.836,113.4,0.82,0.743,0.08,0.0,80,False,Combat Rock (Remastered),39shmbIHICJ2Wxnk1fPSdz
+612,What's My Age Again?,blink-182,punk,energetic,0.951,157.7,0.468,0.391,0.013,0.0,80,True,Enema Of The State,4LJhJ6DQS7NwE7UKtvcM52
+613,Cigarette Daydreams,Cage The Elephant,punk,melancholy,0.676,114.0,0.273,0.636,0.081,0.0,79,False,Melophobia,2tznHmp70DxMyr2XhWLOW0
+614,American Idiot,Green Day,punk,happy,0.988,186.1,0.769,0.38,0.0,0.0,79,True,American Idiot,6nTiIhLmQ3FWhvrGafw2zj
+615,Welcome to the Black Parade,My Chemical Romance,punk,angry,0.905,97.0,0.236,0.217,0.0,0.0,79,False,The Black Parade,5wQnmLuC1W7ATsArWACrgW
+616,Wake Me up When September Ends,Green Day,punk,intense,0.814,105.0,0.146,0.546,0.023,0.0,78,False,American Idiot,3ZffCQKLFLUvYM59XKLbVm
+617,I Miss You,blink-182,punk,uplifting,0.714,110.0,0.593,0.423,0.001,0.0,78,False,blink-182,1AdYZ6X00nXmO613Y7GJOl
+618,I Love Rock 'N Roll,Joan Jett & the Blackhearts,punk,happy,0.716,94.4,0.901,0.535,0.326,0.0,78,False,I Love Rock 'N' Roll (Expanded Edition),2Cdvbe2G4hZsnhNMKyGrie
+619,Psycho Killer,Talking Heads,punk,happy,0.521,123.1,0.942,0.721,0.071,0.005,78,False,Talking Heads '77 (Deluxe Version),1i6N76fftMZhijOzFQ5ZtL
+620,Santeria,Sublime,punk,energetic,0.765,90.8,0.567,0.682,0.027,0.0,78,False,Sublime,2hnMS47jN0etwvFPzYk11f
+621,"Dear Maria, Count Me In",All Time Low,punk,energetic,0.895,181.0,0.572,0.459,0.007,0.0,77,False,"So Wrong, It's Right",0JJP0IS4w0fJx01EcrfkDe
+622,Friday I'm In Love,The Cure,punk,energetic,0.763,136.2,0.514,0.526,0.001,0.0,77,False,Wish,4QlzkaRHtU8gAdwqjWmO8n
+623,Heaven Knows I'm Miserable Now,The Smiths,punk,happy,0.759,114.0,0.774,0.609,0.028,0.0,77,False,Hatful of Hollow,1xaTREM89RbIxkcjlpf4Uw
+624,I'm Not Okay (I Promise),My Chemical Romance,punk,angry,0.94,179.7,0.255,0.21,0.006,0.0,77,True,Three Cheers for Sweet Revenge,7lRlq939cDG4SzWOF4VAnd
+625,This Charming Man,The Smiths,punk,happy,0.846,103.9,0.751,0.611,0.005,0.0,77,False,The Smiths,1FvDJ9KGxcqwv1utyPL3JZ
+626,Boys Don't Cry,The Cure,punk,happy,0.836,168.8,0.671,0.462,0.005,0.0,77,False,Three Imaginary Boys,1QFh8OH1e78dGd3VyJZCAC
+627,Self Esteem,The Offspring,punk,happy,0.862,104.6,0.706,0.488,0.02,0.0,77,False,Smash,1FkoVC85Ds3mFoK0fVqEqP
+628,In Too Deep,Sum 41,punk,happy,0.844,116.0,0.766,0.568,0.0,0.0,76,False,"All Killer, No Filler",1HNE2PX70ztbEl6MLxrpNL
+629,Face Down,The Red Jumpsuit Apparatus,punk,energetic,0.932,93.0,0.464,0.545,0.001,0.0,76,False,Don't You Fake It,4wzjNqjKAKDU82e8uMhzmr
+630,Судно (Борис Рижий),Molchat Doma,punk,energetic,0.75,160.0,0.467,0.484,0.697,0.862,75,False,Этажи,1SHB1hp6267UK9bJQUxYvO
+631,Popular Monster,Falling In Reverse,punk,angry,0.897,165.1,0.358,0.461,0.008,0.0,75,True,Popular Monster,4GssB27iJeqmfGxS94Tfij
+632,Hard Times,Paramore,punk,happy,0.818,120.0,0.916,0.695,0.006,0.0,75,False,After Laughter,0w5Bdu51Ka25Pf3hojsKHh
+633,Savior,Rise Against,punk,energetic,0.932,112.5,0.478,0.554,0.002,0.0,75,False,Appeal To Reason,1vcxF91pWs9uNwDROuiCPB
+634,Come a Little Closer,Cage The Elephant,punk,intense,0.778,148.0,0.304,0.44,0.026,0.0,74,False,Melophobia,4sebUbjqbcgDSwG6PbSGI0
+635,Ain't No Rest for the Wicked,Cage The Elephant,punk,happy,0.849,156.0,0.917,0.636,0.044,0.0,74,False,Cage The Elephant (Expanded Edition),3Pzh926pXggbMe2ZpXyMV7
+636,Fat Lip,Sum 41,punk,energetic,0.914,196.5,0.626,0.402,0.001,0.0,74,True,"All Killer, No Filler",4KacUpvbA3Mfo05gttTjhN
+637,The Anthem,Good Charlotte,punk,happy,0.939,177.8,0.893,0.494,0.007,0.0,74,False,The Young and The Hopeless,0BRHnOFm6sjxN1i9LJrUDu
+638,Ocean Avenue,Yellowcard,punk,happy,0.904,173.7,0.786,0.486,0.0,0.0,74,False,Ocean Avenue,23oxJmDc1V9uLUSmN2LIvx
+639,Tonight Tonight,Hot Chelle Rae,punk,happy,0.783,100.0,0.814,0.686,0.076,0.0,73,False,Whatever,2i0AUcEnsDm3dsqLrFWUCq
+640,The Passenger,Iggy Pop,punk,happy,0.889,134.9,0.696,0.498,0.095,0.0,73,False,Lust For Life,15BQ7vEDv2LJuh8TxWIhtd
+641,Voices In My Head,Falling In Reverse,punk,confident,0.898,173.2,0.639,0.546,0.027,0.0,73,True,Voices In My Head,5XUuldRjPXcP5QxyEN4IXT
+642,Blitzkrieg Bop,Ramones,punk,happy,0.783,176.7,0.902,0.385,0.0,0.47,73,False,Ramones (40th Anniversary Deluxe Edition; 2016 Remaster),4KcH1ZRV2W1q7Flq0QqC76
+643,Wish You Were Here,Neck Deep,punk,uplifting,0.496,160.0,0.535,0.53,0.428,0.0,73,False,The Peace And The Panic,4Ssi6tKwrTHi5qvDndrZRP
+644,Just Like Heaven,The Cure,punk,energetic,0.94,151.4,0.48,0.437,0.052,0.001,73,False,"Kiss Me, Kiss Me, Kiss Me",4NnWuGQujzWUEg0uZokO5M
+645,London Calling,The Clash,punk,happy,0.801,133.8,0.776,0.651,0.123,0.0,73,False,London Calling (Remastered),5jzma6gCzYtKB1DbEwFZKH
+646,Lonely Boy,The Black Keys,punk,energetic,0.872,166.3,0.607,0.356,0.004,0.01,73,False,El Camino,5G1sTBGbZT5o4PNRc75RKI
+647,I'm Just a Kid,Simple Plan,punk,energetic,0.834,110.1,0.422,0.527,0.001,0.0,72,False,"No Pads, No Helmets...Just Balls (15th Anniversary Tour Edition)",6otiaV2fagE3s8IvP6WkwG
+648,The Drug In Me Is You,Falling In Reverse,punk,confident,0.855,145.1,0.644,0.548,0.015,0.0,72,True,The Drug In Me Is You,1mB7dCUM7sPyNab6R43nlj
+649,Fell In Love With a Girl,The White Stripes,punk,angry,0.982,95.8,0.299,0.356,0.713,0.001,72,False,White Blood Cells,21Qsj3cMVCx2xF2EVVNbEu
+650,MIDDLE OF THE NIGHT,Loveless,punk,angry,0.938,92.9,0.163,0.384,0.0,0.0,71,False,MIDDLE OF THE NIGHT,1Gwu3d6lZjL99kw4dcFCsq
+651,Unholy (feat. Kim Petras),"Sam Smith, Kim Petras",pop,melancholy,0.472,131.1,0.238,0.714,0.013,0.0,100,False,Unholy (feat. Kim Petras),3nqQXoyQOWXiESFLlDF1hG
+652,Under The Influence,Chris Brown,pop,moody,0.69,117.0,0.31,0.733,0.064,0.0,96,True,Indigo (Extended),5IgjP7X4th6nMNDh4akUHb
+653,I Ain't Worried,OneRepublic,pop,euphoric,0.797,140.0,0.825,0.704,0.083,0.001,96,False,"I Ain’t Worried (Music From The Motion Picture ""Top Gun: Maverick"")",4h9wh7iOZ0GGn8QVp4RAOB
+654,As It Was,Harry Styles,pop,uplifting,0.731,173.9,0.662,0.52,0.342,0.001,95,False,As It Was,4LRPiXqCikLlN15c3yImP7
+655,Glimpse of Us,Joji,pop,sad,0.317,169.9,0.268,0.44,0.891,0.0,94,False,Glimpse of Us,6xGruZOHLs39ZbVccQTuPZ
+656,Sweater Weather,The Neighbourhood,pop,intense,0.807,124.1,0.398,0.612,0.05,0.018,93,False,I Love You.,2QjOHCTQ1Jl3zawyYOpxh6
+657,Another Love,Tom Odell,pop,melancholy,0.537,122.8,0.131,0.445,0.695,0.0,93,True,Long Way Down (Deluxe),3JvKfv6T31zO0ini8iNItO
+658,Left and Right (Feat. Jung Kook of BTS),"Charlie Puth, Jung Kook, BTS",pop,happy,0.592,101.1,0.719,0.881,0.619,0.0,92,False,Left and Right (Feat. Jung Kook of BTS),0mBP9X2gPCuapvpZ7TGDk3
+659,Calm Down (with Selena Gomez),"Rema, Selena Gomez",pop,euphoric,0.806,107.0,0.802,0.801,0.382,0.001,92,False,Calm Down (with Selena Gomez),0WtM2NBVQNNJLh6scP13H8
+660,Blinding Lights,The Weeknd,pop,moody,0.73,171.0,0.334,0.514,0.001,0.0,91,False,After Hours,0VjIjW4GlUZAMYd2vXMi3b
+661,Starboy,"The Weeknd, Daft Punk",pop,moody,0.587,186.0,0.486,0.679,0.141,0.0,90,True,Starboy,7MXVkk9YMctZqd1Srtv4MB
+662,MIDDLE OF THE NIGHT,Elley Duhé,pop,melancholy,0.611,185.7,0.09,0.41,0.023,0.0,90,False,MIDDLE OF THE NIGHT,58HvfVOeJY7lUuCqF0m3ly
+663,Dandelions,Ruth B.,pop,moody,0.692,117.0,0.454,0.609,0.016,0.0,90,False,Safe Haven,2eAvDnpXP5W0cVtiI0PUxV
+664,Until I Found You,Stephen Sanchez,pop,melancholy,0.508,101.4,0.227,0.539,0.727,0.0,90,False,Until I Found You,0T5iIrXA4p5GsubkhuBIKV
+665,I Was Never There,"The Weeknd, Gesaffelstein",pop,melancholy,0.737,113.3,0.155,0.323,0.142,0.0,90,False,"My Dear Melancholy,",1cKHdTo9u0ZymJdPGSh6nq
+666,Running Up That Hill (A Deal With God),Kate Bush,pop,melancholy,0.547,108.4,0.197,0.629,0.72,0.003,90,False,Hounds Of Love,75FEaRjZTKLhTrFGsfMUXR
+667,lovely (with Khalid),"Billie Eilish, Khalid",pop,sad,0.296,115.3,0.12,0.351,0.934,0.0,89,False,lovely (with Khalid),0u2P5u6lvoDfwTYjAADbn4
+668,STAY (with Justin Bieber),"The Kid LAROI, Justin Bieber",pop,energetic,0.764,169.9,0.478,0.591,0.038,0.0,89,True,STAY (with Justin Bieber),5HCyWlXZPP0y6Gqq8TgA20
+669,One Kiss (with Dua Lipa),"Calvin Harris, Dua Lipa",pop,energetic,0.862,124.0,0.592,0.791,0.037,0.0,89,False,One Kiss (with Dua Lipa),7ef4DlsgrMEH11cDZd32M6
+670,Watermelon Sugar,Harry Styles,pop,energetic,0.816,95.4,0.557,0.548,0.122,0.0,89,False,Fine Line,6UelLqGlWMcVH1E5c4H7lY
+671,Night Changes,One Direction,pop,moody,0.52,120.0,0.37,0.672,0.859,0.0,88,False,FOUR (Deluxe),5O2P9iiztwhomNh8xkR9lJ
+672,Ghost,Justin Bieber,pop,moody,0.741,154.0,0.441,0.601,0.185,0.0,88,False,Justice,6I3mqTwhRpn34SLVafSH7G
+673,Woman,Doja Cat,pop,euphoric,0.764,108.0,0.881,0.824,0.089,0.003,88,True,Planet Her,6Uj1ctrBOjOas8xZXGqKk4
+674,Heat Waves,Glass Animals,pop,uplifting,0.525,80.9,0.531,0.761,0.44,0.0,88,False,Dreamland (+ Bonus Levels),02MWAaffLxlfxAUY7c5dvx
+675,Bad Habits,Ed Sheeran,pop,energetic,0.893,126.0,0.537,0.807,0.045,0.0,88,False,=,3rmo8F54jFF8OgYsqTxm5d
+676,drivers license,Olivia Rodrigo,pop,sad,0.431,143.9,0.137,0.561,0.768,0.0,88,True,SOUR,5wANPM4fQCJwkGd4rN57mH
+677,traitor,Olivia Rodrigo,pop,sad,0.339,100.6,0.085,0.38,0.691,0.0,88,False,SOUR,5CZ40GBx1sQ9agT82CLQCT
+678,good 4 u,Olivia Rodrigo,pop,confident,0.664,166.9,0.688,0.563,0.335,0.0,88,True,SOUR,4ZtFanR9U6ndgddUvNcjcG
+679,Don’t Blame Me,Taylor Swift,pop,melancholy,0.534,135.9,0.193,0.615,0.106,0.0,88,False,reputation,1R0a2iXumgCiFb7HEZ7gUE
+680,Happier Than Ever,Billie Eilish,pop,sad,0.225,81.1,0.297,0.332,0.767,0.003,88,True,Happier Than Ever,4RVwu0g32PAqgUiJoXsdF8
+681,Perfect,Ed Sheeran,pop,sad,0.448,95.0,0.168,0.599,0.163,0.0,87,False,÷ (Deluxe),0tgVpDi06FyKpA1z0VMD4v
+682,Bad Decisions (with BTS & Snoop Dogg),"benny blanco, BTS, Snoop Dogg",pop,euphoric,0.861,120.0,0.955,0.762,0.018,0.0,87,False,Bad Decisions (with BTS & Snoop Dogg),0xzI1KAr0Yd9tv8jlIk3sn
+683,Someone You Loved,Lewis Capaldi,pop,chill,0.405,109.9,0.446,0.501,0.751,0.0,87,False,Divinely Uninspired To A Hellish Extent,7qEHsqek33rTcFNT9PFqLf
+684,THATS WHAT I WANT,Lil Nas X,pop,confident,0.846,88.0,0.546,0.737,0.006,0.0,87,True,MONTERO,0e8nrvls4Qqv5Rfa2UhqmO
+685,Heather,Conan Gray,pop,sad,0.425,102.1,0.27,0.357,0.584,0.0,87,False,Kid Krow,4xqrdfXkTW4T0RauPLv3WA
+686,Shape of You,Ed Sheeran,pop,happy,0.652,96.0,0.931,0.825,0.581,0.0,86,False,÷ (Deluxe),7qiZfU4dY1lWllzX7mPBI3
+687,There's Nothing Holdin' Me Back,Shawn Mendes,pop,euphoric,0.813,122.0,0.969,0.866,0.38,0.0,86,False,Illuminate (Deluxe),7JJmb5XwzOO8jgpou264Ml
+688,INDUSTRY BABY (feat. Jack Harlow),"Lil Nas X, Jack Harlow",pop,happy,0.704,150.0,0.894,0.736,0.02,0.0,86,True,INDUSTRY BABY (feat. Jack Harlow),27NovPIUIRrOZoCHxABJwK
+689,Peaches (feat. Daniel Caesar & Giveon),"Justin Bieber, Daniel Caesar, Giveon",pop,moody,0.696,90.0,0.464,0.677,0.321,0.0,86,True,Justice,4iJyoBOLtHqaGxP12qzhQI
+690,abcdefu,GAYLE,pop,moody,0.54,121.9,0.415,0.695,0.299,0.0,86,True,abcdefu,4fouWK6XVHhzl78KzQ1UjL
+691,august,Taylor Swift,pop,moody,0.623,89.9,0.403,0.532,0.538,0.0,86,False,folklore,3hUxzQpSfdDqwM3ZTFQY0K
+692,In The Stars,Benson Boone,pop,moody,0.54,78.0,0.3,0.362,0.338,0.0,86,False,In The Stars,1ei3hzQmrgealgRKFxIcWn
+693,Let Me Down Slowly,Alec Benjamin,pop,moody,0.557,150.1,0.483,0.652,0.74,0.0,85,False,Narrated For You,2qxmye6gAegTMjLKEBoR3d
+694,Infinity,Jaymes Young,pop,moody,0.673,122.0,0.494,0.671,0.148,0.0,85,False,Feel Something,1SOClUWhOi8vHZYMz3GluK
+695,Blank Space,Taylor Swift,pop,uplifting,0.703,96.0,0.57,0.76,0.103,0.0,85,False,1989 (Deluxe),1u8c2t2Cy7UBoG4ArRcF5g
+696,positions,Ariana Grande,pop,euphoric,0.802,144.0,0.682,0.737,0.468,0.0,85,True,Positions,35mvY5S1H3J2QZyna3TFe0
+697,Hymn for the Weekend,Coldplay,pop,moody,0.693,90.0,0.412,0.491,0.211,0.0,85,False,A Head Full of Dreams,3RiPr603aXAoi4GHyXx0uy
+698,Levitating (feat. DaBaby),"Dua Lipa, DaBaby",pop,euphoric,0.825,103.0,0.915,0.702,0.009,0.0,85,False,Future Nostalgia,5nujrmhLynf4yMoMtj8AQF
+699,Memories,Maroon 5,pop,relaxed,0.327,91.0,0.595,0.775,0.841,0.0,85,False,JORDI (Deluxe),4cktbXiXOapiLBMprHFErI
+700,Shinunoga E-Wa,Fujii Kaze,pop,energetic,0.76,158.1,0.519,0.6,0.166,0.0,85,False,HELP EVER HURT NEVER,0o9zmvc5f3EFApU52PPIyW
+701,Beggin',Måneskin,indie pop,energetic,0.8,134.0,0.589,0.714,0.127,0.0,86,False,Chosen,3Wrjm47oTz2sjIgck11l5e
+702,THE LONELIEST,Måneskin,indie pop,melancholy,0.595,129.8,0.237,0.519,0.002,0.0,85,False,THE LONELIEST,1Ame8XTX6QHY0l0ahqUhgv
+703,YKWIM?,Yot Club,indie pop,melancholy,0.537,123.7,0.228,0.372,0.937,0.873,84,False,Bipolar,2vWBUC9djv6BtiGlmKiQaH
+704,Losing My Religion,R.E.M.,indie pop,happy,0.855,125.6,0.803,0.666,0.179,0.0,84,False,Out Of Time (25th Anniversary Edition),31AOj9sFz2gM0O3hMARRBx
+705,Formula,Labrinth,indie pop,melancholy,0.664,144.7,0.226,0.574,0.045,0.055,83,False,Euphoria (Original Score from the HBO Series),6EtKlIQmGPB9SX8UjDJG5s
+706,Mount Everest,Labrinth,indie pop,chill,0.428,87.7,0.44,0.494,0.236,0.07,83,True,Imagination & the Misfit Kid,1ZdhOMWyFR8Iv9eylMGYg2
+707,I WANNA BE YOUR SLAVE,Måneskin,indie pop,happy,0.608,132.5,0.958,0.75,0.002,0.0,83,True,Teatro d'ira - Vol. I,4pt5fDVTg5GhEvEtlz9dKk
+708,Washing Machine Heart,Mitski,indie pop,energetic,0.822,106.0,0.567,0.613,0.009,0.506,83,False,Be the Cowboy,3jjsRKEsF42ccXf8kWR3nu
+709,Lovers Rock,TV Girl,indie pop,energetic,0.871,105.0,0.572,0.559,0.0,0.005,83,False,French Exit,6dBUzqjtbnIa1TwYbyw5CM
+710,Line Without a Hook,Ricky Montgomery,indie pop,uplifting,0.652,190.0,0.507,0.432,0.262,0.0,82,False,Montgomery Ricky,5NvOZCjZaGGGL597exlQWv
+711,Prom Queen,Beach Bunny,indie pop,happy,0.797,143.8,0.751,0.528,0.0,0.011,82,False,Prom Queen,6MpCaSIOfqBqbMED4kXgNY
+712,Not Allowed,TV Girl,indie pop,energetic,0.905,105.0,0.563,0.67,0.669,0.0,82,True,Who Really Cares,3IznIgmXtrUaoPWpQTy5jB
+713,Alien Blues,Vundabar,indie pop,energetic,0.757,82.3,0.433,0.467,0.081,0.908,82,False,Gawk,11iIikXxC6NP0Ma8vMD27x
+714,golden hour,JVKE,indie pop,melancholy,0.593,94.5,0.153,0.515,0.653,0.162,81,False,this is what ____ feels like (Vol. 1-4),5odlY52u43F5BjByhxg7wg
+715,Sofia,Clairo,indie pop,uplifting,0.619,113.0,0.641,0.744,0.598,0.004,81,False,Immunity,7B3z0ySL9Rr0XvZEAjWZzM
+716,Always Forever,Cults,indie pop,moody,0.742,163.4,0.36,0.174,0.002,0.281,81,False,Static,2enPRFda84VE2wtI8c86Uf
+717,rises the moon,Liana Flores,indie pop,sad,0.129,137.3,0.203,0.483,0.947,0.145,81,False,recently,51Grh1RyUDcMBbpuyUIUHI
+718,Still Don't Know My Name,Labrinth,indie pop,moody,0.63,89.6,0.313,0.316,0.471,0.262,80,False,Euphoria (Original Score from the HBO Series),6N22FZs2ZhPBYi3b9XPajV
+719,we fell in love in october,girl in red,indie pop,sad,0.366,130.0,0.237,0.566,0.113,0.181,80,False,we fell in love in october / forget her,6FYfhKknpt05Om6YPcEYAg
+720,Are You Bored Yet? (feat. Clairo),"Wallows, Clairo",indie pop,uplifting,0.683,120.0,0.64,0.682,0.156,0.0,80,False,Nothing Happens,57RA3JGafJm5zRtKJiKPIm
+721,Good Looking,Suki Waterhouse,indie pop,melancholy,0.558,150.0,0.267,0.377,0.079,0.0,80,False,Good Looking,3L3G4XFQqtFe9a3azMacZ5
+722,I Can't Handle Change,Roar,indie pop,chill,0.438,185.7,0.39,0.247,0.045,0.001,80,False,I Can't Handle Change,0I1eFRytp4XRhLCjT6tZm7
+723,Bubble Gum,Clairo,indie pop,sad,0.017,208.0,0.229,0.509,0.979,0.0,80,False,Bubble Gum,3zksbXteOCeSusJ5Xltr3t
+724,Everybody Talks,Neon Trees,indie pop,happy,0.924,155.0,0.725,0.471,0.003,0.0,80,False,Picture Show,2iUmqdfGZcHIhS3b9E9EWq
+725,Looking Out for You,Joy Again,indie pop,happy,0.9,100.7,0.937,0.682,0.088,0.063,80,False,Looking Out for You,3jfZ9M23l0L7RxzYMTgBTv
+726,Cigarettes out the Window,TV Girl,indie pop,uplifting,0.659,113.6,0.594,0.625,0.12,0.0,80,False,Who Really Cares,6QeYSvYqYUsfBzsApbjDHO
+727,Brazil,Declan McKenna,indie pop,uplifting,0.617,121.1,0.665,0.687,0.094,0.0,80,False,What Do You Think About the Car?,4sNG6zQBmtq7M8aeeKJRMQ
+728,Him & I (with Halsey),"G-Eazy, Halsey",indie pop,melancholy,0.731,87.9,0.191,0.589,0.053,0.0,79,True,The Beautiful & Damned,5k38wzpLb15YgncyWdTZE4
+729,Without Me,Halsey,indie pop,uplifting,0.488,136.0,0.533,0.752,0.297,0.0,79,True,Manic,6FZDfxM3a3UCqtzo5pxSLZ
+730,"Love Me Like You Do - From ""Fifty Shades Of Grey""",Ellie Goulding,indie pop,melancholy,0.606,189.9,0.275,0.262,0.247,0.0,79,False,Delirium (Deluxe),3zHq9ouUJQFQRf3cm1rRLu
+731,Fireflies,Owl City,indie pop,moody,0.662,180.1,0.472,0.512,0.028,0.0,79,False,Ocean Eyes,3DamFFqW32WihKkTVlwTYQ
+732,Cloud 9,Beach Bunny,indie pop,happy,0.929,81.0,0.902,0.637,0.002,0.0,79,False,Honeymoon,6vFsBXYczYsP0H3lgunZOm
+733,Best Day Of My Life,American Authors,indie pop,energetic,0.902,100.0,0.538,0.673,0.059,0.0,79,False,"Oh, What A Life",5Hroj5K7vLpIG4FNCRIjbP
+734,Mr Loverman,Ricky Montgomery,indie pop,moody,0.526,130.0,0.488,0.639,0.245,0.0,79,False,Montgomery Ricky,2IVsRhKrx8hlQBOWy4qebo
+735,Juliet,Cavetown,indie pop,moody,0.586,131.8,0.364,0.546,0.003,0.001,79,True,Animal Kingdom,45ROR8UMn60YEVQnDy0uVF
+736,Tongue Tied,Grouplove,indie pop,intense,0.936,113.0,0.371,0.56,0.008,0.0,79,False,Never Trust a Happy Song,0GO8y8jQk1PkHzS31d699N
+737,dumb dumb,mazie,indie pop,uplifting,0.472,122.1,0.589,0.783,0.22,0.0,79,False,the rainbow cassette,4qbEaaJ29p32GI8EWQmm6R
+738,First Love / Late Spring,Mitski,indie pop,melancholy,0.543,100.0,0.102,0.445,0.001,0.014,79,False,Bury Me At Makeout Creek,3sslYZcFKtUvIEWN9lADgr
+739,Show Me How,Men I Trust,indie pop,relaxed,0.267,166.0,0.544,0.791,0.674,0.534,79,False,Show Me How,01TyFEZu6mHbffsVfxgrFn
+740,"Me, Myself & I","G-Eazy, Bebe Rexha",indie pop,moody,0.674,112.0,0.389,0.756,0.018,0.0,78,True,When It's Dark Out,40YcuQysJ0KlGQTeGUosTC
+741,I Feel Like I'm Drowning,Two Feet,indie pop,melancholy,0.577,104.9,0.235,0.717,0.708,0.004,78,False,A 20 Something Fuck,3aauaXWRgwCMoykMbI0Jq1
+742,Good Time,"Owl City, Carly Rae Jepsen",indie pop,happy,0.872,126.0,0.682,0.56,0.024,0.0,78,False,The Midsummer Station,1kPpge9JDLpcj15qgrPbYX
+743,Nobody,Mitski,indie pop,moody,0.717,117.3,0.487,0.398,0.07,0.0,78,False,Be the Cowboy,2P5yIMu2DNeMXTyOANKS6k
+744,Devil Town,Cavetown,indie pop,energetic,0.759,100.0,0.501,0.576,0.12,0.0,78,False,Cavetown,0vf2eBw2inhl8y61cYQMv2
+745,Kilby Girl,The Backseat Lovers,indie pop,sad,0.444,162.3,0.225,0.329,0.058,0.035,78,False,When We Were Friends,1170VohRSx6GwE6QDCHPPH
+746,Walls Could Talk,Halsey,indie pop,chill,0.423,95.2,0.571,0.626,0.128,0.0,77,True,hopeless fountain kingdom (Deluxe),5ln5yQdUywVbf8HhFsOcd6
+747,So Good,Halsey,indie pop,moody,0.627,165.0,0.311,0.576,0.038,0.0,77,False,So Good,6kxaaIeowajN7w21PfMLbu
+748,Go Fuck Yourself,Two Feet,indie pop,sad,0.327,74.9,0.292,0.765,0.571,0.048,77,True,First Steps,4NZrZgrRoR4GwR7flWOXRI
+749,Cool Kids,Echosmith,indie pop,happy,0.671,130.0,0.786,0.719,0.037,0.0,77,False,Talking Dreams (Deluxe Edition),13P5rwmk2EsoFRIz9UCeh9
+750,Someone To You,BANNERS,indie pop,happy,0.903,75.0,0.652,0.52,0.005,0.0,77,False,Where The Shadow Ends,2f0pn9DkEJwAzXApnFh5cr
+751,I Wanna Be Yours,Arctic Monkeys,rock,chill,0.417,67.5,0.479,0.464,0.136,0.022,92,False,AM,5XeFesFbtLpXzIVDNQP22n
+752,"Sex, Drugs, Etc.",Beach Weather,rock,energetic,0.839,144.0,0.465,0.572,0.013,0.01,90,False,Chit Chat,7DbdUf8aHSYoliSjO6LZv6
+753,Bones,Imagine Dragons,rock,uplifting,0.742,114.1,0.571,0.773,0.021,0.0,89,False,Bones,0HqZX76SFLDz2aW8aiqi7G
+754,Hold Me Closer,"Elton John, Britney Spears",rock,energetic,0.75,126.0,0.486,0.667,0.075,0.0,89,False,Hold Me Closer,72yP0DUlWPyH8P7IoxskwN
+755,Believer,Imagine Dragons,rock,happy,0.78,124.9,0.666,0.776,0.062,0.0,88,False,Evolve,0pqnGHJpmpxLKifKRmU6WP
+756,Mary On A Cross,Ghost,rock,energetic,0.9,130.0,0.561,0.466,0.0,0.001,88,False,Seven Inches Of Satanic Panic,2HZLXBOnaSRhXStMLrq9fD
+757,Do I Wanna Know?,Arctic Monkeys,rock,moody,0.532,85.0,0.405,0.548,0.186,0.0,88,False,AM,5FVd6KXrgO9B3JPmC8OPst
+758,505,Arctic Monkeys,rock,angry,0.866,140.3,0.248,0.526,0.003,0.0,88,False,Favourite Worst Nightmare,0BxE4FqsDD1Ot4YuBXwAPp
+759,Daddy Issues,The Neighbourhood,rock,moody,0.521,85.0,0.337,0.588,0.068,0.149,87,False,Wiped Out!,5E30LdtzQTGqRvNd7l6kG5
+760,Enemy (with JID) - from the series Arcane League of Legends,"Imagine Dragons, JID, Arcane, League of Legends",rock,confident,0.783,77.0,0.555,0.728,0.237,0.0,86,False,Enemy (with JID) [from the series Arcane League of Legends],1r9xUipOqoNwggBpENDsvJ
+761,Softcore,The Neighbourhood,rock,moody,0.568,94.0,0.37,0.575,0.048,0.0,86,False,Hard To Imagine The Neighbourhood Ever Changing,2K7xn816oNHJZ0aVqdQsha
+762,Every Breath You Take,The Police,rock,happy,0.452,117.4,0.74,0.82,0.543,0.003,86,False,Synchronicity (Remastered 2003),1JSTJqkT5qHq8MDJnJbRE1
+763,Mr. Brightside,The Killers,rock,angry,0.911,148.0,0.236,0.352,0.001,0.0,86,False,Hot Fuss,003vvx7Niy0yvhvHt4a68B
+764,House of Memories,Panic! At The Disco,rock,energetic,0.817,110.0,0.506,0.506,0.003,0.0,85,False,Death of a Bachelor,2DgdHcjWmO3qd50RzuBLgZ
+765,Stressed Out,Twenty One Pilots,rock,uplifting,0.637,170.0,0.648,0.734,0.046,0.0,85,False,Blurryface,3CRDbSIZ4r5MsZ0YwxuEkn
+766,Back In Black,AC/DC,rock,happy,0.7,188.4,0.763,0.31,0.011,0.01,85,False,Back In Black,08mG3Y1vljYA6bvDt4Wqkj
+767,Somewhere Only We Know,Keane,rock,moody,0.665,172.0,0.304,0.448,0.06,0.0,85,False,Hopes And Fears,1SKPmfSYaPsETbRHaiA18G
+768,Creep,Radiohead,rock,sad,0.43,91.8,0.104,0.515,0.01,0.0,85,True,Pablo Honey,70LcF31zb1H0PyJoS1Sx1r
+769,Livin' On A Prayer,Bon Jovi,rock,happy,0.887,122.5,0.795,0.532,0.078,0.0,85,False,Slippery When Wet,37ZJ0p5Jm13JPevGcx4SkF
+770,Sweet Child O' Mine,Guns N' Roses,rock,energetic,0.91,125.1,0.629,0.454,0.087,0.1,84,True,Appetite For Destruction,7o2CTH4ctstm8TNelqjb51
+771,Hotel California,Eagles,rock,uplifting,0.508,147.1,0.609,0.579,0.006,0.0,84,False,Hotel California (2013 Remaster),40riOy7x9W7GXjyGp4pjAv
+772,Highway to Hell,AC/DC,rock,energetic,0.913,115.7,0.423,0.574,0.061,0.002,84,False,Highway to Hell,2zYzyRzz6pRmhPzyfMEC8s
+773,Thunderstruck,AC/DC,rock,angry,0.89,133.5,0.259,0.502,0.0,0.012,84,False,The Razors Edge,57bgtoPSgt236HzfBOd8kj
+774,Seven Nation Army,The White Stripes,rock,sad,0.446,123.6,0.278,0.743,0.004,0.118,84,False,Elephant,3dPQuX8Gs42Y7b454ybpMR
+775,Counting Stars,OneRepublic,rock,moody,0.705,122.0,0.477,0.664,0.065,0.0,83,False,Native,2tpWsVSb9UEmDRxAl1zhX1
+776,Cold Heart - PNAU Remix,"Elton John, Dua Lipa, PNAU",rock,happy,0.8,116.0,0.934,0.795,0.035,0.0,83,False,The Lockdown Sessions,6JIC3hbC28JZKZ8AlAqX8h
+777,Sunshine,OneRepublic,rock,happy,0.875,140.1,0.774,0.697,0.137,0.0,83,False,Sunshine,5r43qanLhUCdBj8HN3fa6B
+778,Safe And Sound,Capital Cities,rock,happy,0.819,118.0,0.766,0.655,0.0,0.004,83,False,In A Tidal Wave Of Mystery (Deluxe Edition),6Z8R6UsFuGXGtiIxiD8ISb
+779,Little Dark Age,MGMT,rock,uplifting,0.712,97.5,0.62,0.705,0.01,0.001,83,False,Little Dark Age,2Y0iGXY6m6immVb2ktbseM
+780,Shut Up and Dance,WALK THE MOON,rock,energetic,0.866,128.0,0.619,0.578,0.007,0.0,83,False,TALKING IS HARD,4kbj5MwxO1bq9wjT5g9HaA
+781,Smells Like Teen Spirit,Nirvana,rock,happy,0.912,116.8,0.72,0.502,0.0,0.0,83,False,Nevermind (Remastered),4CeeEOM32jQcH3eN9Q2dGj
+782,You Get Me So High,The Neighbourhood,rock,angry,0.881,88.0,0.387,0.551,0.186,0.079,83,False,Hard To Imagine The Neighbourhood Ever Changing,7zwn1eykZtZ5LODrf7c0tS
+783,Have You Ever Seen The Rain,Creedence Clearwater Revival,rock,happy,0.697,116.1,0.774,0.741,0.066,0.0,83,False,Pendulum (Expanded Edition),2LawezPeJhN4AWuSB0GtAU
+784,Pumped Up Kicks,Foster The People,rock,happy,0.71,128.0,0.965,0.733,0.145,0.115,83,False,Torches,7w87IxuO7BDcJ3YUqCyMTT
+785,Don't Stop Believin',Journey,rock,uplifting,0.748,118.9,0.514,0.5,0.127,0.0,83,False,Escape (Bonus Track Version),4bHsxqR3GMrXTxEPLuK5ue
+786,Iris,The Goo Goo Dolls,rock,moody,0.715,155.9,0.497,0.315,0.001,0.0,83,False,Dizzy up the Girl,6Qyc6fS4DsZjB2mRW9DsQs
+787,Africa,TOTO,rock,chill,0.373,92.7,0.732,0.671,0.257,0.0,83,False,Toto IV,2374M0fQpWi3dLnB54qaLX
+788,Electric Love,BØRNS,rock,energetic,0.797,120.0,0.518,0.611,0.005,0.001,82,False,Dopamine,2GiJYvgVaD2HtM8GqD9EgQ
+789,Ride,Twenty One Pilots,rock,uplifting,0.713,75.0,0.566,0.645,0.008,0.0,82,False,Blurryface,2Z8WuEywRWYTKe1NybPQEW
+790,All I Want,Kodaline,rock,sad,0.411,187.4,0.159,0.188,0.174,0.153,82,False,In A Perfect World (Expanded Edition),0NlGoUyOJSuSHmngoibVAs
+791,Riptide,Vance Joy,rock,uplifting,0.731,101.7,0.51,0.484,0.431,0.0,82,False,Dream Your Life Away,7yq4Qj7cqayVTp3FF9CWbm
+792,Summer Of '69,Bryan Adams,rock,happy,0.834,139.1,0.774,0.508,0.018,0.0,82,False,Reckless (30th Anniversary / Deluxe Edition),0GONea6G2XdnHWjNZd6zt3
+793,Bohemian Rhapsody,Queen,rock,sad,0.404,71.1,0.224,0.414,0.271,0.0,82,False,A Night At The Opera (2011 Remaster),4u7EnebtmKWzUH433cf5Qv
+794,Classic,MKTO,rock,happy,0.791,102.1,0.756,0.72,0.038,0.0,82,False,MKTO,6FE2iI43OZnszFLuLtvvmg
+795,No Surprises,Radiohead,rock,sad,0.393,76.4,0.118,0.255,0.058,0.004,82,False,OK Computer,10nyNJ6zNy2YVYLrcwLccB
+796,"Hey, Soul Sister",Train,rock,happy,0.886,97.0,0.795,0.673,0.185,0.0,82,False,"Save Me, San Francisco (Golden Gate Edition)",4HlFJV71xXKIGcU3kRyttv
+797,Zombie,The Cranberries,rock,moody,0.649,166.9,0.312,0.309,0.016,0.006,82,False,No Need To Argue (The Complete Sessions 1994-1995),7EZC6E7UjZe63f1jRmkWxt
+798,Dream On,Aerosmith,rock,sad,0.433,160.9,0.224,0.307,0.388,0.0,82,False,Aerosmith,5MxNLUsfh7uzROypsoO5qe
+799,Here Comes The Sun,The Beatles,rock,moody,0.54,129.2,0.394,0.557,0.034,0.002,82,False,Abbey Road (Remastered),6dGnYIeXmHdcikdzNNDMm2
+800,Don't Stop Me Now,Queen,rock,confident,0.868,156.3,0.609,0.559,0.048,0.0,82,False,Jazz (2011 Remaster),5T8EDUDqKcs6OSOwEsfqG7
+801,"Quevedo: Bzrp Music Sessions, Vol. 52","Bizarrap, Quevedo",hip hop,confident,0.782,128.0,0.55,0.621,0.013,0.033,99,False,"Quevedo: Bzrp Music Sessions, Vol. 52",2tTmW7RDtMQtBk7m2rYeSw
+802,Super Freaky Girl,Nicki Minaj,hip hop,happy,0.891,133.0,0.912,0.95,0.065,0.0,92,True,Super Freaky Girl,4C6Uex2ILwJi9sZXRdmqXp
+803,Jimmy Cooks (feat. 21 Savage),"Drake, 21 Savage",hip hop,moody,0.673,165.9,0.366,0.529,0.0,0.0,91,True,"Honestly, Nevermind",3F5CgOj3wFlRv51JsHbxhe
+804,STAR WALKIN' (League of Legends Worlds Anthem),Lil Nas X,hip hop,moody,0.715,141.9,0.308,0.637,0.148,0.0,90,True,STAR WALKIN' (League of Legends Worlds Anthem),38T0tPVZHcPZyhtOcCP7pF
+805,BILLIE EILISH.,Armani White,hip hop,happy,0.509,100.0,0.765,0.9,0.115,0.0,89,True,BILLIE EILISH.,27ZZdyTSQWI7Cug2d2PkqV
+806,Gangsta's Paradise,"Coolio, L.V.",hip hop,moody,0.514,80.0,0.386,0.647,0.066,0.0,89,False,Gangsta's Paradise,1DIXPcTDzTj8ZMHt3PDt8p
+807,About Damn Time,Lizzo,hip hop,happy,0.743,109.0,0.722,0.836,0.1,0.0,89,True,About Damn Time,1PckUlxKqWQs3RlWXVBLw3
+808,WAIT FOR U (feat. Drake & Tems),"Future, Drake, Tems",hip hop,moody,0.642,83.4,0.339,0.463,0.314,0.0,89,True,I NEVER LIKED YOU,59nOXPmaKlBfGMDeOVGrIK
+809,Without Me,Eminem,hip hop,confident,0.669,112.2,0.662,0.908,0.003,0.0,88,True,The Eminem Show,7lQ8MOhq6IN2w8EYcFNSUk
+810,No Role Modelz,J. Cole,hip hop,moody,0.521,100.0,0.494,0.69,0.324,0.0,88,True,2014 Forest Hills Drive,68Dni7IE4VyPkTOH9mRWHr
+811,The Real Slim Shady,Eminem,hip hop,happy,0.661,104.5,0.76,0.949,0.03,0.0,87,True,The Marshall Mathers LP,3yfqSUWxFvZELEM4PmlwIR
+812,Betty (Get Money),Yung Gravy,hip hop,confident,0.772,102.0,0.58,0.723,0.005,0.0,87,False,Betty (Get Money),4cacyP5c3PMlfnyjpg13xW
+813,Hope,XXXTENTACION,hip hop,melancholy,0.457,146.0,0.225,0.592,0.661,0.0,86,True,?,2ZRo7axmMPeSVUvDbGkJah
+814,Till I Collapse,"Eminem, Nate Dogg",hip hop,intense,0.847,171.4,0.1,0.548,0.062,0.0,86,True,The Eminem Show,4xkOaSrkexMciUUogZKVTS
+815,Everybody Dies In Their Nightmares,XXXTENTACION,hip hop,confident,0.57,130.0,0.689,0.734,0.847,0.0,85,True,17,3GVkPk8mqxz0itaAriG1L7
+816,One Dance,"Drake, Wizkid, Kyla",hip hop,moody,0.625,104.0,0.37,0.792,0.008,0.002,85,False,Views,1zi7xx7UVEFkmKfv06H8x0
+817,Jocelyn Flores,XXXTENTACION,hip hop,chill,0.391,134.0,0.437,0.872,0.469,0.0,84,True,17,7m9OqQk4RVRkw9JJdeAw96
+818,God's Plan,Drake,hip hop,chill,0.449,77.2,0.357,0.754,0.033,0.0,84,True,Scorpion,6DCZcSspjsKoFjzjrWoCdn
+819,HUMBLE.,Kendrick Lamar,hip hop,moody,0.621,150.0,0.421,0.908,0.0,0.0,84,True,DAMN.,7KXjTSCq5nL1LoYtL7XAwS
+820,goosebumps,Travis Scott,hip hop,moody,0.728,130.0,0.43,0.841,0.085,0.0,84,True,Birds In The Trap Sing McKnight,6gBFPUFcJLzWGx4lenP6h2
+821,Still D.R.E.,"Dr. Dre, Snoop Dogg",hip hop,confident,0.775,93.4,0.527,0.816,0.16,0.0,84,True,2001,503OTo2dSqe7qk76rgsbep
+822,Summer High,AP Dhillon,hip hop,happy,0.541,115.0,0.952,0.86,0.165,0.163,83,False,Summer High,1aL9518P5G72N92b48tuKw
+823,No Love,Shubh,hip hop,happy,0.487,137.0,0.722,0.768,0.24,0.0,83,False,No Love,08Isz2ETWSBhvIl8UpKYsp
+824,MONTERO (Call Me By Your Name),Lil Nas X,hip hop,happy,0.503,178.8,0.71,0.593,0.293,0.0,83,True,MONTERO,1SC5rEoYDGUK4NfG82494W
+825,Mask Off,Future,hip hop,sad,0.434,150.1,0.281,0.833,0.01,0.022,83,True,FUTURE,0VgkVdmE4gld66l8iyGjgx
+826,All The Stars (with SZA),"Kendrick Lamar, SZA",hip hop,confident,0.633,96.9,0.552,0.698,0.06,0.0,83,True,Black Panther The Album Music From And Inspired By,3GCdLUSnKSMJhs4Tj6CV3s
+827,N95,Kendrick Lamar,hip hop,moody,0.67,140.0,0.408,0.79,0.377,0.0,83,True,Mr. Morale & The Big Steppers,0fX4oNGBWO3dSGUZcVdVV2
+828,In Da Club,50 Cent,hip hop,happy,0.713,90.1,0.777,0.899,0.255,0.0,83,True,Get Rich Or Die Tryin',7iL6o9tox1zgHpKUfh9vuC
+829,SICKO MODE,Travis Scott,hip hop,moody,0.73,155.0,0.446,0.834,0.005,0.0,83,True,ASTROWORLD,2xLMifQCjDGFmkHkpNLD9h
+830,Baller,"Shubh, Ikky",hip hop,confident,0.702,180.2,0.674,0.711,0.005,0.016,82,False,Baller,42TMa2hgBNjte4uV7jNCnQ
+831,Excuses,"AP Dhillon, Gurinder Gill, Intense",hip hop,moody,0.717,95.0,0.494,0.837,0.084,0.0,82,False,Excuses,29m79w9xPMH4YCD6r8JSmV
+832,See You Again (feat. Charlie Puth),"Wiz Khalifa, Charlie Puth",hip hop,melancholy,0.481,80.0,0.283,0.689,0.369,0.0,82,False,See You Again (feat. Charlie Puth),2JzZzZUQj3Qff7wapcbKjc
+833,Unforgettable,"French Montana, Swae Lee",hip hop,happy,0.769,98.0,0.733,0.726,0.029,0.01,82,True,Jungle Rules,3B54sVLJ402zGa6Xm4YGNe
+834,HIGHEST IN THE ROOM,Travis Scott,hip hop,sad,0.427,76.5,0.06,0.598,0.055,0.0,82,True,HIGHEST IN THE ROOM,3eekarcy7kvN4yt5ZFzltW
+835,Praise The Lord (Da Shine) (feat. Skepta),"A$AP Rocky, Skepta",hip hop,melancholy,0.569,80.0,0.294,0.854,0.061,0.082,82,True,TESTING,7ycWLEP1GsNjVvcjawXz3z
+836,She Knows (feat. Amber Coffman & Cults),"J. Cole, Cults, Amber Coffman",hip hop,melancholy,0.74,118.0,0.183,0.766,0.019,0.078,82,True,Born Sinner (Deluxe Version),0Fs9cdPDhptWEDJmiCbkEW
+837,Tu Aake Dekhle,King,hip hop,intense,0.84,96.0,0.192,0.77,0.515,0.005,81,False,The Carnival,0yCWDaAgOtg6TKlNCg9rwA
+838,That That (prod. & feat. SUGA of BTS),"PSY, SUGA",hip hop,happy,0.962,130.0,0.906,0.905,0.03,0.0,81,False,PSY 9th,7GNRUsU3M4XNDDB9xle5Dz
+839,Thousand Miles,The Kid LAROI,hip hop,melancholy,0.657,80.6,0.203,0.376,0.086,0.0,81,True,Thousand Miles,1r8ZCjfrQxoy2wVaBUbpwg
+840,Space Cadet (feat. Gunna),"Metro Boomin, Gunna",hip hop,confident,0.464,109.0,0.638,0.901,0.368,0.0,81,True,NOT ALL HEROES WEAR CAPES (Deluxe),1fewSx2d5KIZ04wsooEBOz
+841,It's You,Ali Gatie,hip hop,moody,0.463,96.0,0.397,0.732,0.374,0.0,80,False,YOU,5DqdesEfbRyOlSS3Tf6c29
+842,WITHOUT YOU,The Kid LAROI,hip hop,chill,0.413,93.0,0.467,0.662,0.213,0.0,80,True,F*CK LOVE (SAVAGE),27OeeYzk6klgBh83TSvGMA
+843,We Rollin,Shubh,hip hop,melancholy,0.504,85.0,0.275,0.82,0.261,0.0,79,True,We Rollin,6ZYxNjuAU9Vy3VtF6W1dtE
+844,Astronaut In The Ocean,Masked Wolf,hip hop,moody,0.695,150.0,0.472,0.778,0.175,0.0,79,True,Astronaut In The Ocean,3Ofmpyhv5UAQ70mENzB277
+845,Life Goes On,Oliver Tree,hip hop,confident,0.49,80.0,0.569,0.7,0.186,0.0,79,False,"Ugly is Beautiful: Shorter, Thicker & Uglier (Deluxe)",0eu4C55hL6x29mmeAjytzC
+846,Old Town Road - Remix,"Lil Nas X, Billy Ray Cyrus",hip hop,confident,0.619,136.0,0.639,0.878,0.053,0.0,79,False,7 EP,2YpeDb67231RjR0MgVLzsG
+847,295,Sidhu Moose Wala,hip hop,confident,0.794,91.4,0.432,0.557,0.179,0.0,78,False,Moosetape,5W7DOVGQLTigu09afW7QMT
+848,Insane,"AP Dhillon, Shinda Kahlon, Gurinder Gill, Gminxr",hip hop,moody,0.572,99.0,0.304,0.796,0.416,0.0,77,False,Insane,3UhmuWcFaLS3AO3kI9ynQ2
+849,The Last Ride,Sidhu Moose Wala,hip hop,confident,0.647,89.0,0.638,0.792,0.03,0.0,77,False,The Last Ride,7B4uYqxTpTOS1sgxFB9Ann
+850,Money Rain - Phonk Remix,"VTORNIK, Phonk",hip hop,happy,0.791,102.0,0.746,0.936,0.355,0.006,77,True,Money Rain (Phonk Remix),4P0r0yO7HNPvOra7BHGixH
+851,Envolver,Anitta,funk,moody,0.736,92.0,0.396,0.812,0.152,0.003,84,False,Envolver,3IAfUEeaXRX9s9UdKOJrFI
+852,Californication,Red Hot Chili Peppers,funk,intense,0.767,96.5,0.328,0.592,0.002,0.002,82,False,Californication (Deluxe Edition),48UPSzbZjgc449aqz8bxox
+853,It Was A Good Day,Ice Cube,funk,happy,0.744,82.4,0.794,0.798,0.33,0.0,82,True,The Predator,2qOm7ukLyHUXWyR4ZWLwxA
+854,Can't Stop,Red Hot Chili Peppers,funk,happy,0.938,91.5,0.875,0.618,0.018,0.0,82,False,By the Way (Deluxe Edition),3ZOEytgrvLwQaqXreDs2Jx
+855,Under the Bridge,Red Hot Chili Peppers,funk,chill,0.345,84.6,0.458,0.559,0.058,0.0,82,False,Blood Sugar Sex Magik (Deluxe Edition),3d9DChrdc6BOeFsbrZ3Is0
+856,Ain't No Mountain High Enough,"Marvin Gaye, Tammi Terrell",funk,happy,0.6,130.0,0.8,0.663,0.43,0.0,82,False,United,7tqhbajSfrz2F7E1Z75ASX
+857,The Next Episode,"Dr. Dre, Snoop Dogg",funk,intense,0.909,95.3,0.309,0.922,0.028,0.0,81,True,2001,4LwU4Vp6od3Sb08CsP99GC
+858,Hit 'Em Up - Single Version,"2Pac, Outlawz",funk,confident,0.844,95.2,0.586,0.916,0.039,0.0,81,True,Greatest Hits,0Z2J91b2iTGLVTZC4fKgxf
+859,The Reason,Hoobastank,funk,melancholy,0.671,83.0,0.068,0.472,0.013,0.0,81,False,The Reason (15th Anniversary Deluxe),77loZpT5Y5PRP1S451P9Yz
+860,Forgot About Dre,"Dr. Dre, Eminem",funk,uplifting,0.74,134.0,0.621,0.924,0.083,0.0,80,True,2001,7iXF2W9vKmDoGAhlHdpyIa
+861,Killing In The Name,Rage Against The Machine,funk,happy,0.833,88.8,0.661,0.466,0.027,0.0,80,True,Rage Against The Machine - XX (20th Anniversary Special Edition),59WN2psjkt1tyaxjspN8fp
+862,Incendeia,MC Kevin o Chris,funk,happy,0.461,135.1,0.864,0.893,0.713,0.041,80,True,Incendeia,4m1mqQuy34Nzh0480VR364
+863,You Know How We Do It,Ice Cube,funk,uplifting,0.52,92.9,0.601,0.747,0.098,0.054,79,True,Lethal Injection,2Ih217RCGAmyQR68Nn7Cqo
+864,Ambitionz Az A Ridah,2Pac,funk,happy,0.91,87.3,0.805,0.801,0.002,0.001,79,True,All Eyez On Me,5g9lS8deSIxItFBmZRC4vN
+865,California Love - Original Version,"2Pac, Roger, Dr. Dre",funk,happy,0.85,91.5,0.761,0.763,0.03,0.0,79,True,Greatest Hits,3ia3dJETSOllPsv3LJkE35
+866,Ain't No Sunshine,Bill Withers,funk,chill,0.415,78.2,0.515,0.527,0.457,0.0,79,False,Just As I Am,1k1Bqnv2R0uJXQN4u6LKYt
+867,My Girl,The Temptations,funk,relaxed,0.418,104.6,0.694,0.572,0.635,0.0,79,False,The Temptations Sing Smokey,745H5CctFr12Mo7cqa1BMH
+868,"Young, Wild & Free (feat. Bruno Mars)","Snoop Dogg, Wiz Khalifa, Bruno Mars",funk,uplifting,0.655,95.1,0.531,0.715,0.052,0.0,78,True,"Young, Wild & Free (feat. Bruno Mars)",5HQVUIKwCEXpe7JIHyY734
+869,Drop It Like It's Hot,"Snoop Dogg, Pharrell Williams",funk,confident,0.632,92.0,0.662,0.888,0.19,0.0,77,True,R&G (Rhythm & Gangsta): The Masterpiece,2NBQmPrOEEjA8VbeWOQGxO
+870,Break Stuff,Limp Bizkit,funk,energetic,0.884,108.9,0.624,0.432,0.013,0.001,77,True,Significant Other,5cZqsjVs6MevCnAkasbEOX
+871,Symphony (feat. Zara Larsson),"Clean Bandit, Zara Larsson",funk,moody,0.605,123.0,0.454,0.715,0.239,0.0,76,False,What Is Love? (Deluxe Edition),72gv4zhNvRVdQA0eOenCal
+872,Lovely Day,Bill Withers,funk,happy,0.651,97.9,0.706,0.692,0.292,0.002,76,False,Menagerie,0bRXwKfigvpKZUurwqAlEh
+873,Rollin' (Air Raid Vehicle),Limp Bizkit,funk,happy,0.933,96.3,0.709,0.603,0.006,0.0,76,True,Chocolate Starfish And The Hot Dog Flavored Water,3IV4swNduIRunHREK80owz
+874,Rockabye (feat. Sean Paul & Anne-Marie),"Clean Bandit, Sean Paul, Anne-Marie",funk,happy,0.763,102.0,0.742,0.72,0.406,0.0,75,False,Rockabye (feat. Sean Paul & Anne-Marie),5knuzwU65gJK7IF5yJsuaW
+875,Ele Te Bota Soca Soca,"MC Mazzie, Mc Rd, DJ NpcSize, DJ Wizard",funk,happy,0.746,130.1,0.752,0.896,0.108,0.0,75,True,Ele Te Bota Soca Soca,30096a5EMOSaF9c2aSa4TH
+876,I Just Called To Say I Love You,Stevie Wonder,funk,uplifting,0.551,113.5,0.65,0.748,0.243,0.0,75,False,At The Close Of A Century,6RNDeRnWsRMjPdNVgupZCs
+877,What's The Difference,"Dr. Dre, Eminem, Xzibit",funk,happy,0.821,91.9,0.77,0.772,0.223,0.0,75,True,2001,1SWVDBtw6h3tm9OehOkDhv
+878,Purple Rain,Prince,funk,melancholy,0.452,113.1,0.189,0.367,0.035,0.002,75,False,Purple Rain,54X78diSLoUDI3joC2bjMz
+879,Drive,Incubus,funk,happy,0.792,90.6,0.666,0.645,0.056,0.012,75,False,Make Yourself,7nnWIPM5hwE3DaUBkvOIpy
+880,I Got 5 On It,"Luniz, Michael Marshall",funk,confident,0.706,173.9,0.58,0.6,0.209,0.0,75,False,Operation Stackola,4IYKjN1DrYzxKXt0umJqsG
+881,Behind Blue Eyes,Limp Bizkit,funk,melancholy,0.489,120.3,0.09,0.595,0.497,0.0,74,False,Results May Vary,1MTQHCpraD4S8g5PAFKzoj
+882,Messages from the Stars,The Rah Band,funk,happy,0.821,113.5,0.698,0.649,0.056,0.003,74,False,Going Up,6lYY2HktYKpV1pUamfRlU1
+883,Tick Tock (feat. 24kGoldn),"Clean Bandit, Mabel, 24kGoldn",funk,happy,0.705,101.0,0.946,0.779,0.369,0.0,73,False,Tick Tock (feat. 24kGoldn),27u7t9d7ZQoyjsCROHuZJ3
+884,"These Days (feat. Jess Glynne, Macklemore & Dan Caplen)","Rudimental, Jess Glynne, Macklemore, Dan Caplen",funk,energetic,0.809,92.2,0.55,0.653,0.194,0.0,73,False,"These Days (feat. Jess Glynne, Macklemore & Dan Caplen)",5CLGzJsGqhCEECcpnFQA8x
+885,Butterfly,Crazy Town,funk,energetic,0.811,103.5,0.609,0.736,0.001,0.0,73,False,The Gift Of Game,4BggEwLhGfrbrl7JBhC8EC
+886,Nuthin But A G'Thang,Snoop Dogg,funk,happy,0.676,94.6,0.705,0.813,0.008,0.0,72,True,Bird Of Prey - The Complete Fantasy Playlist,1Mt7JLzBMXjTVKcdeD437t
+887,Downtown,"Anitta, J Balvin",funk,uplifting,0.679,166.0,0.619,0.775,0.18,0.0,72,False,Downtown,3Ga6eKrUFf12ouh9Yw3v2D
+888,Check Yo Self - Remix,"Ice Cube, Das EFX",funk,happy,0.735,101.4,0.768,0.934,0.031,0.0,71,True,Bootlegs And B-Sides,3NGT0Td7H4Is1qrlDQJxma
+889,Olha A Explosão,MC Kevinho,funk,moody,0.635,90.0,0.379,0.778,0.107,0.0,70,False,Olha A Explosão,6Q4foUefrAyCt8VxJFML56
+890,Lobby,"Anitta, Missy Elliott",funk,moody,0.711,111.9,0.436,0.759,0.048,0.0,70,False,Lobby,7DByUXWmz1lQau0HLmdg1v
+891,Bum Bum Tam Tam,"MC Fioti, Future, J Balvin, Stefflon Don, Juan Magán",funk,uplifting,0.675,132.0,0.659,0.896,0.346,0.0,69,True,Bum Bum Tam Tam,6k2900NjJeVqZM55G3Danu
+892,Parado no Bailão,"MC L da Vinte, MC Gury",funk,moody,0.599,86.5,0.478,0.828,0.381,0.0,69,False,Parado no Bailão,3Hb9kUdm4yf839Fle4RIdT
+893,Cult of Personality,Living Colour,funk,energetic,0.918,92.0,0.539,0.504,0.002,0.0,68,False,Vivid (Expanded Edition),5e3YOg6fIkP0wD5TyxcHOH
+894,More Than Words,Extreme,funk,sad,0.134,182.9,0.258,0.403,0.469,0.0,67,False,Extreme II: Pornograffitti (Deluxe),58c8pMaXi3xdpBIVfG6WGC
+895,Bola Rebola,"Tropkillaz, J Balvin, Anitta, ZAAC",funk,happy,0.777,130.0,0.865,0.834,0.22,0.006,66,False,Bola Rebola,1OUPXna2MCgAt3VNmXJBtg
+896,Taca a Xereca pra Mim,MC Kaique da VP,funk,chill,0.449,130.0,0.491,0.953,0.018,0.0,63,True,Taca a Xereca pra Mim,2GqCEJpzmD81AJ2H0Hyz5T
+897,Desce Pro Play (PA PA PA),"ZAAC, Anitta, Tyga",funk,confident,0.71,100.0,0.635,0.935,0.077,0.0,63,False,Desce Pro Play (PA PA PA),4zGtfOglDBfVUypabBwIjQ
+898,Bad Boy,"Yung Bae, bbno$, Billy Marchiafava",funk,happy,0.82,118.0,0.781,0.861,0.032,0.0,62,False,Bad Boy,1dtTRXifeGC51adYy0902s
+899,Memory Lane,AcesToAces,funk,moody,0.699,128.0,0.417,0.649,0.0,0.676,62,False,Memory Lane,5QOhIyCkKcHzBSHLHZaF39
+900,Sem pressa,"MC GP, Mc Kadu, Mc Kanhoto, MC Ryan SP, Caio Passos, DJ Guh Mix",funk,happy,0.671,77.8,0.905,0.583,0.298,0.0,61,False,Sem Pressa,6nOifXpg2iL2WAHkZamsei
+901,Evergreen (You Didn’t Deserve Me At All),Omar Apollo,soul,romantic,0.336,82.0,0.31,0.697,0.598,0.005,88,False,Ivory,2TktkzfozZifbQhXjT6I33
+902,Only Love Can Hurt Like This,Paloma Faith,soul,intense,0.885,91.0,0.304,0.566,0.096,0.0,87,False,A Perfect Contradiction (Outsiders' Expanded Edition),62ke5zFUJN6RvtXZgVH0F8
+903,All of Me,John Legend,soul,romantic,0.264,119.9,0.331,0.422,0.922,0.0,85,False,Love In The Future (Expanded Edition),3U4isOIWM3VvDubwSI3y7a
+904,Pink + White,Frank Ocean,soul,romantic,0.545,159.9,0.549,0.545,0.667,0.0,85,False,Blonde,3xKsf9qdS1CyvXSMEid6g8
+905,Lost,Frank Ocean,soul,moody,0.603,123.1,0.497,0.913,0.027,0.001,85,True,channel ORANGE,3GZD6HmiNUhxXYf8Gch723
+906,Easy On Me,Adele,soul,sad,0.366,142.0,0.13,0.604,0.578,0.0,84,False,Easy On Me,0gplL1WMoJ6iYaPgMCL0gX
+907,Oh My God,Adele,soul,romantic,0.725,88.1,0.55,0.534,0.091,0.0,82,False,30,3Kkjo3cT83cw09VJyrLNwX
+908,Someone Like You,Adele,soul,romantic,0.319,135.2,0.294,0.556,0.893,0.0,81,False,21,3bNv3VuUOKgrf5hu3YcuRo
+909,Ivy,Frank Ocean,soul,romantic,0.386,116.4,0.466,0.575,0.785,0.0,81,True,Blonde,2ZWlPOoWh0626oTaHrnl2a
+910,Back To Black,Amy Winehouse,soul,romantic,0.422,122.7,0.378,0.403,0.134,0.0,81,True,Back To Black (Deluxe Edition),3FAclTFfvUuQYnEsptbK8w
+911,Stand by Me,Ben E. King,soul,relaxed,0.306,118.1,0.605,0.65,0.57,0.0,80,False,Don't Play That Song (Mono),3SdTKo2uVsxFblQjpScoHy
+912,Chicago,Michael Jackson,soul,confident,0.756,176.1,0.55,0.608,0.078,0.0,80,False,XSCAPE,5BKKy9fIJL5uM9fz1SnqyP
+913,If I Ain't Got You,Alicia Keys,soul,sad,0.444,118.4,0.166,0.609,0.603,0.0,80,False,The Diary Of Alicia Keys,3XVBdLihbNbxUwZosxcGuJ
+914,Renegade,Aaryan Shah,soul,melancholy,0.561,103.1,0.207,0.551,0.509,0.367,79,True,Renegade,3yWF3DqFBNLvf7s4C7mKUm
+915,"Or Nah (feat. The Weeknd, Wiz Khalifa & DJ Mustard) - Remix","Ty Dolla $ign, The Weeknd, Wiz Khalifa, Mustard",soul,sad,0.33,122.0,0.211,0.805,0.22,0.0,79,True,"Or Nah (feat. The Weeknd, Wiz Khalifa & DJ Mustard) [Remix]",7t2bFihaDvhIrd2gn2CWJO
+916,Here's Your Perfect,Jamie Miller,soul,moody,0.454,113.1,0.424,0.558,0.499,0.0,78,False,Here's Your Perfect,2aTKrdenCq5qBOoJPFdn4P
+917,Human,Rag'n'Bone Man,soul,confident,0.707,75.1,0.554,0.602,0.393,0.0,78,False,Human (Deluxe),58zsLZPvfflaiIbNWoA22O
+918,American Boy,"Estelle, Kanye West",soul,confident,0.729,117.9,0.512,0.727,0.171,0.0,78,True,Shine,22UDw8rSfLbUsaAGTXQ4Z8
+919,No One,Alicia Keys,soul,melancholy,0.549,90.0,0.167,0.644,0.021,0.0,78,False,As I Am (Expanded Edition),6IwKcFdiRQZOWeYNhUiWIv
+920,On My Own,Darci,soul,romantic,0.593,130.0,0.579,0.767,0.032,0.0,77,True,On My Own,0F4FejjWi3bf5vGOkuQwPS
+921,Sunday Best,Surfaces,soul,romantic,0.525,112.0,0.694,0.878,0.183,0.0,77,False,Where the Light Is,1Cv1YLb4q0RzL6pybtaMLo
+922,Girl on Fire,Alicia Keys,soul,melancholy,0.706,92.5,0.144,0.482,0.135,0.001,77,False,Girl on Fire (Remixes) - EP,4esOae7i4rqTbAu9o5Pxco
+923,Put Your Records On,Corinne Bailey Rae,soul,romantic,0.511,96.0,0.542,0.739,0.167,0.0,77,False,Corinne Bailey Rae,2nGFzvICaeEWjIrBrL2RAx
+924,I Want You Back,The Jackson 5,soul,happy,0.538,196.6,0.886,0.469,0.305,0.0,77,False,Diana Ross Presents The Jackson 5,5LxvwujISqiB8vpRYv887S
+925,No Diggity,"Blackstreet, Dr. Dre, Queen Pen",soul,confident,0.646,88.6,0.67,0.867,0.303,0.0,77,False,Another Level,6MdqqkQ8sSC0WB4i8PyRuQ
+926,At My Worst,Pink Sweat$,soul,relaxed,0.415,91.9,0.667,0.813,0.777,0.0,76,False,PINK PLANET,2MJz8BxxMsERULatmBikDH
+927,Only Love Can Hurt Like This - Slowed Down Version,Paloma Faith,soul,intense,0.854,82.0,0.387,0.554,0.102,0.0,76,False,Only Love Can Hurt Like This (Slowed Down Version),48CKzGWOC65n8a8kdANJV8
+928,Happier Than Ever,ASTN,soul,melancholy,0.457,97.6,0.266,0.667,0.341,0.0,76,True,Happier Than Ever,7es56D0QedGMsK39wl2yFX
+929,Crazy,Gnarls Barkley,soul,romantic,0.587,112.0,0.64,0.855,0.051,0.007,76,False,St. Elsewhere,1vxw6aYJls2oq3gW0DujAo
+930,Blurred Lines,"Robin Thicke, T.I., Pharrell Williams",soul,happy,0.599,120.0,0.843,0.853,0.003,0.0,76,False,Blurred Lines (Deluxe),0n4bITAu0Y0nigrz3MFJMb
+931,(Sittin' On) the Dock of the Bay,Otis Redding,soul,romantic,0.367,103.6,0.535,0.769,0.684,0.0,76,False,The Dock of the Bay (Mono),3zBhihYUHBmGd2bcQIobrF
+932,Love,Keyshia Cole,soul,moody,0.519,116.7,0.318,0.688,0.064,0.0,76,False,The Way It Is,0W4NhJhcqKCqEP2GIpDCDq
+933,CHAINSAW BLOOD,Vaundy,soul,energetic,0.855,147.0,0.549,0.528,0.0,0.0,75,False,CHAINSAW BLOOD,3lUOzabhWYyRImRszpJGOU
+934,Drama (feat. Drake),"Roy Woods, Drake",soul,sad,0.362,122.0,0.113,0.709,0.157,0.0,75,True,Exis,0PXp9QxBfSKGGpWUNaws2X
+935,Rock with You - Single Version,Michael Jackson,soul,happy,0.535,114.0,0.848,0.808,0.179,0.0,75,False,Off the Wall,7oOOI85fVQvVnK5ynNMdW7
+936,Bleeding Love,Leona Lewis,soul,melancholy,0.656,104.0,0.225,0.638,0.188,0.0,75,False,Spirit,7wZUrN8oemZfsEd1CGkbXE
+937,At Last,Etta James,soul,romantic,0.348,87.4,0.328,0.274,0.547,0.013,75,False,At Last!,4Hhv2vrOTy89HFRcjU3QOx
+938,Return of the Mack,Mark Morrison,soul,energetic,0.833,95.5,0.612,0.715,0.006,0.0,75,False,Return of the Mack,3jDdpx9PMlfMBS5tOBHFm9
+939,"Valerie - Live At BBC Radio 1 Live Lounge, London / 2007",Amy Winehouse,soul,relaxed,0.371,96.6,0.684,0.772,0.744,0.0,75,False,Back To Black (Deluxe Edition),6nLvaCZFR1wEzW3sIKpsnr
+940,Spicy (feat. Post Malone),"Ty Dolla $ign, Post Malone",soul,melancholy,0.51,100.0,0.118,0.782,0.143,0.0,74,True,Featuring Ty Dolla $ign,5IUtvfNvOyVYZUa6AJFrnP
+941,My Friends (feat. Lil Durk),"Ty Dolla $ign, Mustard, Lil Durk",soul,moody,0.478,170.0,0.441,0.633,0.056,0.0,74,True,My Friends (feat. Lil Durk),0wTTf3msjDJ8NcZGTmQJQV
+942,Love$ick (feat. A$AP Rocky),"Mura Masa, A$AP Rocky",soul,happy,0.763,88.8,0.721,0.625,0.147,0.011,74,True,Mura Masa,3sTN90bIP2cJ1783ctHykO
+943,Kiss from a Rose,Seal,soul,melancholy,0.533,131.7,0.224,0.584,0.684,0.0,74,False,Seal,3YKptz29AsOlm7WAVnztBh
+944,Feeling Good,Nina Simone,soul,romantic,0.326,79.2,0.546,0.399,0.864,0.0,73,False,I Put A Spell On You,6Rqn2GFlmvmV4w9Ala0I1e
+945,Rise Up,Andra Day,soul,sad,0.316,118.6,0.174,0.398,0.805,0.0,73,False,Cheers to the Fall,0tV8pOpiNsKqUys0ilUcXz
+946,You Know I'm No Good,Amy Winehouse,soul,happy,0.496,103.4,0.799,0.694,0.014,0.004,73,False,Back To Black (Deluxe Edition),0DMRKqrpd0QO4RWiEdMib0
+947,Pony,Ginuwine,soul,happy,0.605,142.0,0.966,0.749,0.002,0.038,73,True,R&B: From Doo-Wop To Hip-Hop,6mz1fBdKATx6qP4oP1I65G
+948,Come With Me,"Surfaces, salem ilese",soul,happy,0.565,111.9,0.931,0.876,0.16,0.028,72,False,Pacifico,16frIpnyUb9poRwQxQTmaC
+949,I Try,Macy Gray,soul,happy,0.642,76.4,0.736,0.593,0.313,0.001,72,False,On How Life Is,5TAf4lnZCZTLlZHNZMLFLi
+950,Please Don't Go,Joel Adams,soul,intense,0.768,84.3,0.235,0.513,0.012,0.0,71,False,Please Don't Go,3cNjgVBKTJ1SvKhunrCdVy
+951,Calling My Phone,"Lil Tjay, 6LACK",r&b,sad,0.393,104.9,0.202,0.907,0.451,0.0,81,True,Destined 2 Win,3J8EOeKLTLXORtWPpOU5bE
+952,2055,Sleepy Hallow,r&b,confident,0.512,80.5,0.638,0.829,0.492,0.0,81,True,Still Sleep?,4XvcHTUfIlWfyJTRG0aqlo
+953,Die Young (feat. 347aidan),"Sleepy Hallow, 347aidan",r&b,confident,0.582,77.5,0.675,0.808,0.827,0.0,81,True,Die Young (feat. 347aidan),6EbVuwU7EnKeF2hdpViXCH
+954,Beat the Odds,Lil Tjay,r&b,moody,0.625,84.8,0.478,0.498,0.054,0.0,81,True,Beat the Odds,2BJWxD8xKrDv8vneTvTIm9
+955,Bitter Sweet Symphony,The Verve,r&b,energetic,0.917,171.2,0.518,0.356,0.034,0.0,80,False,Urban Hymns (Remastered 2016),57iDDD9N9tTWe75x6qhStw
+956,In My Head,Lil Tjay,r&b,moody,0.545,143.0,0.407,0.684,0.159,0.0,79,True,In My Head,1HvTxgCj0mTzQlEo0zLvFb
+957,Johnny B. Goode,Chuck Berry,r&b,happy,0.803,168.0,0.969,0.534,0.741,0.0,76,False,Berry Is On Top,2QfiRTz5Yc8DdShCxG1tB2
+958,Transgender,Crystal Castles,r&b,intense,0.914,137.9,0.036,0.522,0.0,0.847,75,False,(III),26ZzSLUJMmYp5u1hDELEWH
+959,Unchained Melody,The Righteous Brothers,r&b,romantic,0.208,98.5,0.288,0.339,0.396,0.001,75,False,Just Once In My Life,2qhASBzpbFhPRtrnZ5lLnz
+960,Young Folks,Peter Bjorn and John,r&b,happy,0.812,138.2,0.662,0.699,0.016,0.001,75,False,Writer's Block,4dyx5SzxPPaD8xQIid5Wjj
+961,2 Mins of Pain (feat. Alborosie),"Sleepy Hallow, Alborosie",r&b,chill,0.434,148.0,0.785,0.886,0.101,0.0,74,True,2 Mins of Pain (feat. Alborosie),2NVXBBbO4xGO851zrMfCFi
+962,"Oh, Pretty Woman",Roy Orbison,r&b,happy,0.603,127.4,0.958,0.619,0.712,0.0,73,False,"Oh, Pretty Woman",48i055G1OT5KxGGftwFxWy
+963,Weight On Me,"Sheff G, Sleepy Hallow",r&b,confident,0.533,122.0,0.626,0.801,0.707,0.0,73,True,One and Only,6A4hgJdwriera4WSUl4moW
+964,"December, 1963 (Oh What a Night!)",Frankie Valli & The Four Seasons,r&b,happy,0.495,104.4,0.967,0.737,0.059,0.0,73,False,Who Loves You,1hQFF33xi8ruavZNyovtUN
+965,"Love Is All Around - From ""Four Weddings And A Funeral""",Wet Wet Wet,r&b,romantic,0.689,84.1,0.547,0.523,0.228,0.0,72,False,Picture This (20th Anniversary Edition),0PCGfA36HrVPmsBZJ57zOU
+966,No One Knows,Queens of the Stone Age,r&b,romantic,0.584,170.4,0.685,0.509,0.037,0.0,72,False,Songs For The Deaf,6y20BV5L33R8YXM0YuI38N
+967,Paris to Tokyo,"Fivio Foreign, The Kid LAROI",r&b,confident,0.787,146.7,0.406,0.642,0.018,0.0,71,True,Paris to Tokyo,5QvW5lK6mkfTegpAK9JOO7
+968,End Of The Road,Boyz II Men,r&b,romantic,0.427,149.7,0.529,0.64,0.066,0.0,71,False,Cooleyhighharmony (Bonus Tracks Version),3l3xTXsUXeWlkPqzMs7mPD
+969,Two Weeks,Grizzly Bear,r&b,happy,0.712,159.9,0.704,0.537,0.289,0.006,71,False,Veckatimest,0iTpQYzJnYgh7kIxyq8A2O
+970,"No Suburban, Pt. 2",Sheff G,r&b,confident,0.458,144.0,0.616,0.85,0.476,0.0,71,True,One and Only,3VayB5gLZGODx8b7RO1y5f
+971,City of Gods,"Fivio Foreign, Kanye West, Alicia Keys",r&b,confident,0.801,147.4,0.497,0.474,0.102,0.0,70,True,City of Gods,4huBDGP4I3S0pYI0EaRN1c
+972,You Never Can Tell,Chuck Berry,r&b,happy,0.852,157.4,0.884,0.525,0.731,0.0,70,False,St. Louis To Liverpool,6FT83pFXKhDlXDsNJFAHWz
+973,Put Your Head On My Shoulder,Paul Anka,r&b,romantic,0.335,115.8,0.474,0.547,0.747,0.0,69,False,Put Your Head On My Shoulder: The Very Best Of Paul Anka,2DpJ9T2RVRanZcYFHKOAfA
+974,Crimewave,Crystal Castles,r&b,happy,0.691,120.0,0.888,0.746,0.184,0.026,69,False,Crystal Castles,3TjliM0xQ3fkza0RpINRrq
+975,Vanished,Crystal Castles,r&b,energetic,0.868,120.0,0.641,0.713,0.002,0.0,69,False,Crystal Castles,0Q2YGyMeeZMAvzebtxoQ5f
+976,We Belong Together,Ritchie Valens,r&b,relaxed,0.247,106.5,0.768,0.684,0.872,0.0,69,False,Ritchie Valens,7caj6X6NMX3tlhWnu1du6V
+977,Sugar Sugar,The Archies,r&b,happy,0.725,122.4,0.965,0.757,0.399,0.0,69,False,Everything's Archie,6MTd61g9zq6CB1FnJydjEb
+978,Sing,Travis,r&b,intense,0.905,163.1,0.259,0.33,0.0,0.0,69,False,The Invisible Band,4yA2SM7XCLkSgkBUSoZb5S
+979,Let's Twist Again,Chubby Checker,r&b,happy,0.709,167.8,0.907,0.604,0.099,0.0,68,False,It's Pony Time/Let's Twist Again,1INWPr855fwWdAOeecbu0W
+980,Tell 'Em,Rah Swish,r&b,happy,0.724,145.1,0.9,0.831,0.023,0.0,67,True,Tell 'Em,6IuN5rqcAeHmzK5d5r0RWL
+981,All I Have to Do Is Dream,The Everly Brothers,r&b,romantic,0.462,96.2,0.534,0.534,0.839,0.0,67,False,The Very Best of The Everly Brothers,7dblNGnRXEBrVJunazs2U5
+982,I'll Make Love To You,Boyz II Men,r&b,melancholy,0.49,142.4,0.202,0.559,0.103,0.0,67,False,II,7dfl9X38RhIvB3oSmmneq3
+983,First,Cold War Kids,r&b,romantic,0.692,78.0,0.561,0.468,0.02,0.0,67,False,Hold My Home,3omXshBamrREltcf24gYDC
+984,Ride With Me (feat. Kid Ink) - Brennan Heart Remix,"Tungevaag, Kid Ink, Brennan Heart",r&b,intense,0.864,150.0,0.142,0.693,0.278,0.039,66,False,Ride With Me (feat. Kid Ink) [Brennan Heart Remix],74CkeJ0vYYTdQImnaLy759
+985,Scatter Brain (feat. Ludacris & JID),"Conway the Machine, Ludacris, JID",r&b,moody,0.478,136.0,0.355,0.855,0.068,0.0,66,True,La Maquina,4w7lBzX0EcDuy8tQLQvjC2
+986,Desabafo / Deixa Eu Dizer,"Marcelo D2, Claudia",r&b,happy,0.869,85.4,0.786,0.6,0.036,0.0,65,False,A Arte Do Barulho,5GCz9BOkt17aI6ZOR3EiUl
+987,Come A Little Bit Closer,Jay & The Americans,r&b,happy,0.684,132.5,0.881,0.636,0.52,0.002,65,False,Come A Little Bit Closer: The Best Of Jay & The Americans,252YuUdUaC5OojaBU0H1CP
+988,Lonesome Town,Ricky Nelson,r&b,romantic,0.193,77.0,0.273,0.404,0.794,0.0,63,False,Ricky Sings Again (Expanded Edition / Remastered),0SsYlkXxZ5vkWOTsKxMfMz
+989,Johnny P's Caddy,"Benny The Butcher, J. Cole",r&b,confident,0.819,150.5,0.581,0.535,0.584,0.0,63,True,Johnny P's Caddy,6AshXllQhobwSXsdpgp41w
+990,Rhythm of the Rain,The Cascades,r&b,romantic,0.66,116.6,0.672,0.659,0.627,0.0,61,False,Rhythm Of The Rain,7GHf8dQ2wA71wYOuRsQCZP
+991,A Teenager In Love,Dion & The Belmonts,r&b,relaxed,0.377,79.0,0.619,0.555,0.671,0.0,61,False,Presenting Dion And The Belmonts,0QGwOFQChzflLAmPq5NwKo
+992,Travelin' Man,Ricky Nelson,r&b,relaxed,0.44,123.2,0.843,0.723,0.667,0.0,61,False,Rick Is 21,1sM0yZDxUhPQhkDh2CLd6l
+993,All For Love,"Tungevaag, Raaban, Richard Smitt",r&b,happy,0.901,125.1,0.651,0.689,0.145,0.0,59,False,All For Love,5VGBgPVFO3e0lWz4WHYntQ
+994,I Will Follow You,Ricky Nelson,r&b,relaxed,0.442,120.8,0.749,0.671,0.758,0.0,58,False,For Your Sweet Love,4Y6pdMS2PwGshq1MYcJ9fC
+995,I Love You Will Still Sound The Same,Oh Honey,r&b,happy,0.737,114.0,0.702,0.607,0.035,0.0,58,False,With Love - EP,6KRddNr4XlooytDWtefT7L
+996,DLZ,TV On The Radio,r&b,energetic,0.88,176.1,0.542,0.513,0.031,0.003,57,False,Dear Science,6La3P2zp9KaW1d35hwm0Xh
+997,Stupid Cupid,Connie Francis,r&b,happy,0.725,136.8,0.963,0.606,0.831,0.0,57,False,The Collection,0KM3fzzUBVW0vW7RmFh28v
+998,No Se Lo Digas A Ella,Banda Cuisillos,r&b,romantic,0.625,78.7,0.552,0.49,0.503,0.0,56,False,Lo Mejor De,0mDGPYN5mD8189OTUNlMQT
+999,Only You (And You Alone),The Platters,r&b,romantic,0.231,80.0,0.303,0.486,0.936,0.0,56,False,The Magic Touch: An Anthology,0S5cs4lAkx99tGjoWS4Jtk
+1000,Zoio De Lula - Ao Vivo,Charlie Brown Jr.,r&b,happy,0.866,87.8,0.835,0.632,0.056,0.0,55,False,Acústico (Ao Vivo),2QGuFhaQDrGKqtkOgItDJS
+1001,Sweet Home Alabama,Lynyrd Skynyrd,blues,happy,0.605,97.8,0.886,0.596,0.181,0.0,81,True,Second Helping (Expanded Edition),7e89621JPkKaeDSTQ3avtg
+1002,For What It's Worth,Buffalo Springfield,blues,happy,0.519,98.9,0.822,0.653,0.406,0.021,78,False,Buffalo Springfield,1qRA5BS78u3gME0loMl9AA
+1003,I See Red,Everybody Loves an Outlaw,blues,sad,0.448,156.9,0.221,0.509,0.007,0.014,77,False,I See Red,5MAK1nd8R6PWnle1Q1WJvh
+1004,Free Bird,Lynyrd Skynyrd,blues,intense,0.834,118.2,0.338,0.249,0.074,0.0,77,False,Pronounced' Leh-'Nerd 'Skin-'Nerd,5EWPGh7jbTNO2wakv8LjUI
+1005,All Along the Watchtower,Jimi Hendrix,blues,energetic,0.805,113.3,0.564,0.438,0.003,0.0,77,False,Electric Ladyland,2aoo2jlRnM3A0NyLQqMN2f
+1006,La Grange,ZZ Top,blues,confident,0.64,80.5,0.606,0.545,0.002,0.03,77,False,Tres Hombres (Expanded 2006 Remaster),70YvYr2hGlS01bKRIho1HM
+1007,Play with Fire (feat. Yacht Money),"Sam Tinnesz, Yacht Money",blues,nostalgic,0.539,75.0,0.39,0.573,0.016,0.0,76,False,Play with Fire (feat. Yacht Money),7vguMCv8uVuZLiQJ156u3Z
+1008,Wonderful Tonight,Eric Clapton,blues,chill,0.214,95.5,0.485,0.572,0.649,0.129,76,False,Slowhand 35th Anniversary (Super Deluxe),6zC0mpGYwbNTpk9SKwh08f
+1009,Baba O'Riley,The Who,blues,melancholy,0.724,117.3,0.15,0.489,0.313,0.185,76,False,Who's Next (Deluxe Edition),3qiyyUfYe7CRYLucrPmulD
+1010,(Don't Fear) The Reaper,Blue Öyster Cult,blues,intense,0.927,141.5,0.385,0.333,0.003,0.0,76,False,Agents Of Fortune,5QTxFnGygVM4jFQiBovmRo
+1011,The Boys Are Back In Town,Thin Lizzy,blues,happy,0.706,80.8,0.768,0.445,0.234,0.0,76,False,Jailbreak (Deluxe Edition),43DeSV93pJPT4lCZaWZ6b1
+1012,No Rain,Blind Melon,blues,uplifting,0.476,148.1,0.566,0.389,0.619,0.0,76,False,Blind Melon,6txWz9UapYHVxEd7dDIHXT
+1013,Listen to the Music,The Doobie Brothers,blues,happy,0.598,105.9,0.913,0.645,0.221,0.0,76,False,Toulouse Street,7Ar4G7Ci11gpt6sfH9Cgz5
+1014,House of the Rising Sun,The Animals,blues,melancholy,0.484,117.4,0.299,0.316,0.0,0.004,75,False,The Singles Plus,4mn2kNTqiGLwaUR8JdhJ1l
+1015,Drunk (And I Don't Wanna Go Home),"Elle King, Miranda Lambert",blues,energetic,0.884,120.0,0.626,0.612,0.005,0.0,75,False,Drunk (And I Don't Wanna Go Home),0QULNNd9z5s35entfiiXoa
+1016,I Say a Little Prayer,Aretha Franklin,blues,chill,0.355,133.0,0.499,0.592,0.478,0.0,75,False,Aretha Now,3NfxSdJnVdon1axzloJgba
+1017,Layla,Derek & The Dominos,blues,energetic,0.902,115.7,0.497,0.404,0.577,0.297,74,False,Layla And Other Assorted Love Songs (Remastered 2010),2kkvB3RNRzwjFdGhaUA0tz
+1018,River,Leon Bridges,blues,sad,0.184,128.4,0.177,0.635,0.665,0.0,74,False,Coming Home (Deluxe),3hhbDnFUb2bicI2df6VurK
+1019,Simple Man,Lynyrd Skynyrd,blues,energetic,0.752,120.5,0.403,0.422,0.037,0.0,74,False,Pronounced' Leh-'Nerd 'Skin-'Nerd,1ju7EsSGvRybSNEsRvc7qY
+1020,The Joker,Steve Miller Band,blues,chill,0.448,83.3,0.796,0.596,0.365,0.0,74,False,The Joker,1bp2IO61zbQrbWNmKKxg3f
+1021,Centerfold,The J. Geils Band,blues,happy,0.677,114.4,0.888,0.653,0.249,0.0,74,False,Freeze Frame,1ynmMEK1fkyiZ6Z6F3ThEt
+1022,Ex's & Oh's,Elle King,blues,energetic,0.921,140.0,0.446,0.612,0.018,0.0,73,False,Love Stuff,70eDxAyAraNTiD6lx2ZEnH
+1023,Smoke On The Water,Deep Purple,blues,happy,0.676,114.2,0.805,0.598,0.13,0.225,73,False,Machine Head (Remastered),5MMnwYs0hIxkENRsbkWJ2G
+1024,Born To Be Wild,Steppenwolf,blues,uplifting,0.71,145.9,0.53,0.438,0.262,0.537,73,False,Steppenwolf,63OFKbMaZSDZ4wtesuuq6f
+1025,Beyond,Leon Bridges,blues,melancholy,0.687,76.0,0.187,0.581,0.229,0.0,73,False,Good Thing,1Omt5bfz1tZUCqd26HxbS0
+1026,All Right Now,Free,blues,happy,0.472,120.1,0.824,0.787,0.221,0.0,73,False,Fire And Water,1gcESexgftSuLuML57Y69q
+1027,Sharp Dressed Man,ZZ Top,blues,energetic,0.859,125.1,0.446,0.601,0.0,0.001,73,False,Eliminator,1UBQ5GK8JaQjm5VbkBZY66
+1028,End Of The Line,Traveling Wilburys,blues,happy,0.836,167.0,0.932,0.578,0.163,0.0,73,False,"The Traveling Wilburys, Vol. 1",4HA2jo7wkMdN1lmLO6ryzE
+1029,Trouble,Cage The Elephant,blues,melancholy,0.623,77.9,0.298,0.47,0.392,0.0,72,False,Tell Me I'm Pretty,5n0CTysih20NYdT2S0Wpe8
+1030,White Rabbit,Jefferson Airplane,blues,sad,0.293,106.8,0.322,0.551,0.486,0.0,72,False,Surrealistic Pillow,4vpeKl0vMGdAXpZiQB2Dtd
+1031,Hard To Handle,The Black Crowes,blues,happy,0.79,103.8,0.961,0.599,0.003,0.002,72,False,Shake Your Money Maker,05NYcsjJwOYq4jIiKPVj9p
+1032,Midnight Rider,Allman Brothers Band,blues,uplifting,0.532,94.5,0.68,0.585,0.209,0.008,72,False,Idlewild South (Deluxe Edition Remastered),1hHGUdFaiJHw9hVZGJWYO2
+1033,Long Train Runnin',The Doobie Brothers,blues,happy,0.912,117.4,0.843,0.575,0.092,0.002,72,False,The Captain and Me,4nXkbcTj3nyww1cHkw5RAP
+1034,You Ain't Seen Nothing Yet,Bachman-Turner Overdrive,blues,chill,0.439,118.4,0.76,0.475,0.0,0.0,72,False,Not Fragile,0HOrDVS349XFcpCYsO2hAP
+1035,The Weight,The Band,blues,uplifting,0.551,143.9,0.518,0.63,0.373,0.0,72,False,Music From Big Pink (Remastered),0P7DoyGrr4Wp9w5TotEtUC
+1036,Behind Blue Eyes,The Who,blues,nostalgic,0.622,126.8,0.342,0.394,0.213,0.0,71,False,Who's Next (Deluxe Edition),0cKk8BKEi7zXbdrYdyqBP5
+1037,Little Wing,Jimi Hendrix,blues,nostalgic,0.534,70.8,0.426,0.515,0.181,0.003,71,False,Axis: Bold As Love,1Eolhana7nKHYpcYpdVcT5
+1038,Purple Haze,Jimi Hendrix,blues,energetic,0.905,108.9,0.486,0.533,0.009,0.578,71,False,Are You Experienced,0wJoRiX5K5BxlqZTolB2LD
+1039,I'd Rather Go Blind,Etta James,blues,relaxed,0.433,82.5,0.611,0.477,0.689,0.0,71,False,Tell Mama,1kPBT8S2wJFNAyBMnGVZgL
+1040,Bad To The Bone,George Thorogood & The Destroyers,blues,happy,0.727,149.2,0.955,0.459,0.006,0.065,71,False,BAD TO THE BONE,6s0NHplywwr1IjnQpUpWJk
+1041,Highway Tune,Greta Van Fleet,blues,energetic,0.962,124.0,0.506,0.582,0.01,0.128,71,False,From The Fires,7aOor99o8NNLZYElOXlBG1
+1042,Sunshine Of Your Love,Cream,blues,happy,0.594,115.1,0.734,0.683,0.385,0.0,71,False,Disraeli Gears (Deluxe Edition),2K2M0TcglCRLLpFOzKeFZA
+1043,Get It On,T. Rex,blues,happy,0.878,126.6,0.911,0.728,0.176,0.856,71,False,Electric Warrior,0LoQuiekvzqx7n8flgEKzF
+1044,I'm Not In Love,10cc,blues,melancholy,0.523,133.7,0.164,0.404,0.685,0.0,71,False,The Original Soundtrack,5HQEmiV2lKnSO6qa2fsR7x
+1045,Mississippi Queen,Mountain,blues,uplifting,0.624,139.7,0.637,0.581,0.099,0.0,71,False,Climbing!,4vO9dmzNRqDhFY3jD1a3P7
+1046,Gimme All Your Lovin',ZZ Top,blues,energetic,0.788,120.1,0.63,0.63,0.003,0.024,71,False,Eliminator,0OBwxFLu6Yj61s2OagYbgY
+1047,Hit the Road Jack,Ray Charles,blues,happy,0.571,173.1,0.962,0.598,0.704,0.0,70,False,True Genius,5dUMh0ugelpKfoFp3qChuK
+1048,Somebody to Love,Jefferson Airplane,blues,uplifting,0.578,132.4,0.654,0.504,0.408,0.0,70,False,Surrealistic Pillow,4uGIJG1jYFonGc4LGp5uQL
+1049,White Room,Cream,blues,nostalgic,0.576,109.8,0.457,0.553,0.191,0.007,70,False,Wheels Of Fire,3Xls4cNOwy01dtrNXb1inG
+1050,A Sunday Kind Of Love,Etta James,blues,chill,0.285,85.9,0.402,0.421,0.829,0.0,70,False,At Last!,0zGLlXbHlrAyBN1x6sY0rb
+1051,Something in the Orange,Zach Bryan,country,sad,0.192,175.2,0.148,0.369,0.555,0.0,89,False,Something in the Orange,3WMj8moIAXJhHsyLaqIIHI
+1052,You Proof,Morgan Wallen,country,energetic,0.85,119.7,0.644,0.731,0.252,0.0,86,False,You Proof,5uU1uuyaUIBOiiUSQG7Wl3
+1053,Rock and A Hard Place,Bailey Zimmerman,country,nostalgic,0.568,122.0,0.394,0.582,0.577,0.0,84,False,Rock and A Hard Place,4686eQ81DEswHa90bcdlC9
+1054,Wasted On You,Morgan Wallen,country,melancholy,0.657,196.0,0.252,0.505,0.373,0.001,83,False,Dangerous: The Double Album,3cBsEDNhFI9E82vPj3kvi3
+1055,Fortunate Son,Creedence Clearwater Revival,country,uplifting,0.663,132.8,0.663,0.64,0.201,0.008,82,False,Willy And The Poor Boys (Expanded Edition),4BP3uh0hFLFRb5cjsgLqDh
+1056,She Had Me At Heads Carolina,Cole Swindell,country,happy,0.912,134.9,0.722,0.607,0.124,0.0,82,False,Stereotype,200x8ONbPfFzByUr3fVz46
+1057,The Kind of Love We Make,Luke Combs,country,nostalgic,0.745,102.0,0.464,0.608,0.023,0.0,82,False,The Kind of Love We Make,28n8z9IQKyjMPxmvYMBqZa
+1058,Tennessee Whiskey,Chris Stapleton,country,chill,0.37,48.7,0.512,0.392,0.205,0.01,81,False,Traveller,3fqwjXwUGN6vbzIwvyFMhx
+1059,Whiskey Glasses,Morgan Wallen,country,happy,0.68,150.0,0.707,0.614,0.369,0.0,81,False,If I Know Me,6foY66mWZN0pSRjZ408c00
+1060,Beautiful Crazy,Luke Combs,country,chill,0.402,103.3,0.382,0.551,0.676,0.0,80,False,This One's for You Too (Deluxe Edition),2rxQMGVafnNaRaXlRMWPde
+1061,Buy Dirt,"Jordan Davis, Luke Bryan",country,nostalgic,0.559,177.9,0.437,0.586,0.639,0.0,80,False,Buy Dirt,69AIpwGNLxr4qS1X5ynx60
+1062,Bad Moon Rising,Creedence Clearwater Revival,country,happy,0.774,178.9,0.942,0.508,0.059,0.0,80,False,Green River (Expanded Edition),20OFwXhEXf12DzwXmaV7fj
+1063,More Than a Feeling,Boston,country,melancholy,0.681,108.8,0.285,0.377,0.001,0.002,79,False,Boston,1QEEqeFIZktqIpPI4jSVSF
+1064,Forever After All,Luke Combs,country,nostalgic,0.65,152.0,0.456,0.487,0.191,0.0,79,False,What You See Ain't Always What You Get (Deluxe Edition),6IBcOGPsniK3Pso1wHIhew
+1065,"10,000 Hours (with Justin Bieber)","Dan + Shay, Justin Bieber",country,nostalgic,0.63,90.0,0.43,0.654,0.153,0.0,78,False,"10,000 Hours (with Justin Bieber)",2wrJq5XKLnmhRXHIAf9xBa
+1066,You're Still The One,Shania Twain,country,uplifting,0.494,133.8,0.634,0.585,0.363,0.0,78,False,Come On Over,1wb4P4F0sxAQ2KXrRvsx6n
+1067,Before He Cheats,Carrie Underwood,country,melancholy,0.749,147.9,0.29,0.519,0.271,0.0,78,False,Some Hearts,0ZUo4YjG4saFnEJhdWp9Bt
+1068,Thank God,"Kane Brown, Katelyn Brown",country,nostalgic,0.455,99.9,0.441,0.738,0.695,0.0,78,False,Different Man,1brnLTvarI9D1hLP6z2Ar8
+1069,Man! I Feel Like A Woman!,Shania Twain,country,uplifting,0.639,124.9,0.674,0.657,0.581,0.0,78,False,Come On Over,6sxptembJVty4sNtcPMAVz
+1070,Wagon Wheel,Darius Rucker,country,uplifting,0.66,148.1,0.574,0.537,0.455,0.0,78,False,True Believers,3xdjjKMcMOFgo1eQrfbogM
+1071,Tennessee Orange,Megan Moroney,country,melancholy,0.488,156.0,0.268,0.38,0.126,0.0,78,False,Tennessee Orange,29zZmiBDLykYYTj7RN6VhV
+1072,Fancy Like,Walker Hayes,country,happy,0.765,80.0,0.855,0.647,0.111,0.0,77,False,Country Stuff The Album,58UKC45GPNTflCN6nwCUeF
+1073,Take It Easy,Eagles,country,happy,0.67,139.2,0.74,0.575,0.343,0.0,77,False,Eagles (2013 Remaster),4yugZvBYaoREkJKtbG08Qr
+1074,9 to 5,Dolly Parton,country,happy,0.783,105.4,0.813,0.554,0.416,0.0,77,False,9 To 5 And Odd Jobs,4w3tQBXhn5345eUXDGBWZG
+1075,The Boys Of Summer,Don Henley,country,happy,0.549,176.9,0.907,0.516,0.501,0.006,77,False,Building The Perfect Beast,4gvea7UlDkAvsJBPZAd4oB
+1076,A Horse with No Name,"America, George Martin",country,happy,0.506,123.2,0.831,0.654,0.686,0.015,76,False,America,54eZmuggBFJbV7k248bTTt
+1077,Be Like That - feat. Swae Lee & Khalid,"Kane Brown, Swae Lee, Khalid",country,nostalgic,0.626,87.0,0.322,0.727,0.047,0.0,75,False,Be Like That (feat. Swae Lee & Khalid),5f1joOtoMeyppIcJGZQvqJ
+1078,In Case You Didn't Know,Brett Young,country,nostalgic,0.536,148.0,0.434,0.607,0.386,0.0,75,False,Brett Young,10M2Ex445zw585Ducldzkw
+1079,The Bones,Maren Morris,country,nostalgic,0.57,77.0,0.334,0.612,0.278,0.0,75,False,GIRL,7yFhA2fUsL2oIMWlw5DaHQ
+1080,Life is a Highway,Rascal Flatts,country,happy,0.952,103.0,0.655,0.582,0.003,0.0,75,False,Me And My Gang,2Fs18NaCDuluPG1DHGw1XG
+1081,"Take Me Home, Country Roads",John Denver,country,chill,0.43,82.2,0.547,0.38,0.546,0.0,75,False,"The John Denver Collection, Vol 1: Take Me Home Country Roads",1QbOvACeYanja5pbnJbAmk
+1082,The Gambler,Kenny Rogers,country,happy,0.501,87.0,0.86,0.671,0.342,0.0,75,False,The Gambler,5KqldkCunQ2rWxruMEtGh0
+1083,Next Thing You Know,Jordan Davis,country,nostalgic,0.597,78.5,0.414,0.557,0.646,0.0,75,False,Next Thing You Know,2lNTHWu2I5Tcz9ukWsV5Jj
+1084,Play It Again,Luke Bryan,country,energetic,0.886,143.9,0.595,0.506,0.092,0.0,75,False,Crash My Party,03fT3OHB9KyMtGMt2zwqCT
+1085,Need You Now,Lady A,country,nostalgic,0.717,107.9,0.316,0.581,0.03,0.0,74,False,Need You Now,7GAaTpSoTWUTbP2Yxlt4Hd
+1086,Hurt,Johnny Cash,country,sad,0.392,90.4,0.163,0.534,0.649,0.0,74,False,American IV: The Man Comes Around,28cnXtME493VX9NOw9cIUh
+1087,The Good Ones,Gabby Barrett,country,nostalgic,0.552,90.0,0.331,0.519,0.18,0.0,74,False,Goldmine,3hLuHKzG1cmlRpq53ZVWd8
+1088,I Hope,Gabby Barrett,country,nostalgic,0.536,76.0,0.377,0.466,0.095,0.0,74,False,Goldmine,23T0OX7QOiIUFShSzbJ5Uo
+1089,Right Down the Line,Gerry Rafferty,country,chill,0.322,128.2,0.77,0.783,0.213,0.002,74,False,City to City,2Xb6wJYGi0QXwURw5WWvI5
+1090,Old Time Rock & Roll,Bob Seger,country,happy,0.937,124.1,0.964,0.714,0.206,0.0,74,False,Stranger In Town,5EOoMWIB9iK4ZpcSex9Ec7
+1091,Your Man,Josh Turner,country,happy,0.637,100.5,0.785,0.744,0.337,0.0,73,False,Your Man,1WzAeadSKJhqykZFbJNmQv
+1092,I Quit Drinking,"Kelsea Ballerini, LANY",country,chill,0.418,95.0,0.386,0.607,0.394,0.0,73,False,I Quit Drinking,6OcCk1dbAb7XNHsC098oEM
+1093,Knockin' On Heaven's Door,Bob Dylan,country,sad,0.396,140.2,0.229,0.513,0.251,0.177,73,False,Pat Garrett & Billy The Kid (Soundtrack From The Motion Picture),6HSXNV0b4M4cLJ7ljgVVeh
+1094,Jolene,Dolly Parton,country,happy,0.537,110.6,0.809,0.674,0.566,0.0,73,False,Jolene,2SpEHTbUuebeLkgs9QB7Ue
+1095,Heaven,Kane Brown,country,uplifting,0.556,80.0,0.521,0.677,0.263,0.0,73,False,Kane Brown (Deluxe Edition),1HXy5I3HTWq8OvxCn0z7G7
+1096,Simple,Florida Georgia Line,country,happy,0.882,199.8,0.864,0.362,0.079,0.0,73,False,Can't Say I Ain't Country,4L9Ds4mpD3SuYoWwFUlv16
+1097,Any Man Of Mine,Shania Twain,country,happy,0.725,78.2,0.784,0.592,0.207,0.0,73,False,The Woman In Me,0pdfN7nOHMYmKykzu1cyfm
+1098,Speechless,Dan + Shay,country,chill,0.438,135.9,0.386,0.616,0.356,0.0,72,False,Dan + Shay,3GJ4hzg4lrGwU51Y3VARbF
+1099,Tequila,Dan + Shay,country,nostalgic,0.581,86.0,0.494,0.489,0.031,0.0,72,False,Dan + Shay,42fw0rxRO2xbesF6mJfd4Y
+1100,Chattahoochee,Alan Jackson,country,happy,0.706,174.5,0.819,0.606,0.362,0.0,72,False,A Lot About Livin' (And A Little 'Bout Love),59kHPbwyyCApYA8RQQEuXm
+1101,Atlantis,Seafret,folk,melancholy,0.479,166.2,0.213,0.4,0.053,0.0,90,False,Tell Me It's Real (Expanded Edition),1Fid2jjqsHViMX6xNH70hE
+1102,The Night We Met,Lord Huron,folk,sad,0.369,87.0,0.102,0.544,0.969,0.279,83,False,Strange Trails,3hRV0jL3vUpRrcy398teAU
+1103,Little Talks,Of Monsters and Men,folk,energetic,0.757,103.0,0.417,0.457,0.021,0.0,80,False,My Head Is An Animal,2ihCaVdNZmnHZWt0fvAM7B
+1104,Brown Eyed Girl,Van Morrison,folk,happy,0.583,150.6,0.908,0.491,0.185,0.0,80,False,Blowin' Your Mind!,3yrSvpt2l1xhsV9Em88Pul
+1105,Ophelia,The Lumineers,folk,uplifting,0.573,76.0,0.566,0.664,0.613,0.0,79,False,Cleopatra,5NORWMFC27ywGSZxi8uquP
+1106,Ho Hey,The Lumineers,folk,nostalgic,0.471,79.9,0.421,0.682,0.765,0.0,79,False,The Lumineers (Deluxe Edition),1K3LRUEcUz5FMtPYyg0F45
+1107,Budapest,George Ezra,folk,nostalgic,0.455,127.8,0.389,0.717,0.085,0.0,79,False,Wanted on Voyage (Expanded Edition),2ixsaeFioXJmMgkkbd4uj1
+1108,Vienna,Billy Joel,folk,nostalgic,0.495,124.9,0.308,0.532,0.659,0.0,79,False,The Stranger (Legacy Edition),4U45aEWtQhrm8A5mxPaFZ7
+1109,Uptown Girl,Billy Joel,folk,happy,0.944,129.0,0.792,0.701,0.075,0.0,79,False,An Innocent Man,5zA8vzDGqPl2AzZkEYQGKh
+1110,Atlantis - Extra Sped Up Version,Seafret,folk,melancholy,0.561,99.8,0.215,0.471,0.047,0.0,78,False,Atlantis,3u6PxWema1snbjLbFEyjkJ
+1111,Shotgun,George Ezra,folk,happy,0.735,115.7,0.754,0.673,0.286,0.0,78,False,Staying at Tamara's,4ofwffwvvnbSkrMSCKQDaC
+1112,Fast Car,Tracy Chapman,folk,sad,0.292,104.0,0.194,0.711,0.313,0.0,78,False,Tracy Chapman,2M9ro2krNb7nr7HSprkEgo
+1113,Sweet Caroline,Neil Diamond,folk,relaxed,0.127,63.0,0.578,0.529,0.611,0.0,78,False,Sweet Caroline,62AuGbAkt8Ox2IrFFb8GKV
+1114,California Dreamin' - Single Version,The Mamas & The Papas,folk,uplifting,0.608,112.4,0.637,0.552,0.352,0.0,78,False,If You Can Believe Your Eyes & Ears,4s6LhHAV5SEsOV0lC2tjvJ
+1115,Stuck In The Middle With You,Stealers Wheel,folk,happy,0.575,123.8,0.964,0.82,0.094,0.0,78,False,Stealers Wheel,3Vby4nGmtbDo7HDJamOWkT
+1116,Where'd All the Time Go?,Dr. Dog,folk,energetic,0.82,166.3,0.575,0.454,0.132,0.001,77,False,"Shame, Shame (Deluxe Edition)",0UV5zxRMz6AO4ZwUOZNIKI
+1117,Wild World,Yusuf / Cat Stevens,folk,uplifting,0.542,152.9,0.567,0.48,0.345,0.001,77,False,Tea For The Tillerman (Remastered 2020),7mjSHL2Eb0kAwiKbvNNyD9
+1118,Piano Man,Billy Joel,folk,nostalgic,0.55,177.7,0.429,0.331,0.605,0.0,77,False,Piano Man (Legacy Edition),70C4NyhjD5OZUMzvWZ3njJ
+1119,Green Green Grass,George Ezra,folk,happy,0.738,113.0,0.8,0.685,0.07,0.0,77,False,Green Green Grass,3rk4aJ0vAj3cFUIQEeASkT
+1120,Free Fallin',Tom Petty,folk,chill,0.449,84.4,0.572,0.623,0.212,0.0,77,False,Full Moon Fever,5tVA6TkbaAH9QMITTQRrNv
+1121,Happy Together,The Turtles,folk,relaxed,0.367,120.2,0.588,0.584,0.55,0.0,76,False,Happy Together,1JO1xLtVc8mWhIoE3YaCL0
+1122,American Pie,Don McLean,folk,nostalgic,0.481,138.4,0.491,0.531,0.699,0.0,76,False,American Pie,1fDsrQ23eTAVFElUMaf38X
+1123,I Believe,KAMRAD,folk,happy,0.681,118.0,0.775,0.711,0.124,0.0,76,False,I Believe,2CewvqbfMOcnvYE3yayAJV
+1124,Let Her Go,Passenger,folk,melancholy,0.541,76.3,0.217,0.445,0.359,0.0,75,False,All the Little Lights (Deluxe),2pUpNOgJBIBCcjyQZQ00qU
+1125,You're Somebody Else,flora cash,folk,melancholy,0.452,103.0,0.235,0.713,0.841,0.004,75,False,You're Somebody Else,0pdKRp2sUthTPe7RLWpPqQ
+1126,My Sweet Lord,George Harrison,folk,uplifting,0.701,120.9,0.583,0.537,0.097,0.0,75,False,All Things Must Pass (Remastered 2014),0qdQUeKVyevrbKhAo0ibxS
+1127,"Mrs. Robinson - From ""The Graduate"" Soundtrack",Simon & Garfunkel,folk,happy,0.457,92.0,0.813,0.606,0.713,0.0,75,False,Bookends,0iOZM63lendWRTTeKhZBSC
+1128,Coastline,Hollow Coves,folk,nostalgic,0.496,100.2,0.427,0.67,0.627,0.003,74,False,Wanderlust,4sDbdBjuYQVdNNB4PiHUPo
+1129,I Found,Amber Run,folk,sad,0.303,124.9,0.252,0.567,0.862,0.006,74,False,5AM (Expanded Edition),5zT5cMnMKoyruPj13TQXGx
+1130,Beige,Yoke Lore,folk,melancholy,0.677,167.9,0.218,0.434,0.384,0.068,74,False,Goodpain,7uYQELhe7g6QLIzZDOlhbW
+1131,Father And Son,Yusuf / Cat Stevens,folk,chill,0.326,136.2,0.371,0.495,0.541,0.0,74,False,Tea For The Tillerman (Remastered 2020),476V2d6iA2tWXgQboKmTtA
+1132,Better Days,Dermot Kennedy,folk,nostalgic,0.553,100.0,0.352,0.68,0.409,0.0,74,False,Better Days,48USW4aYqrylYWJmFPbC8A
+1133,Baby Can I Hold You,Tracy Chapman,folk,chill,0.422,74.4,0.468,0.692,0.081,0.0,74,False,Tracy Chapman,2DjWsDGgL1xNbhnr7f6t5F
+1134,Atlantis - Sped Up Version,Seafret,folk,melancholy,0.544,90.0,0.138,0.425,0.056,0.0,73,False,Atlantis,72VBmMUTEVWFcDUVgMbqo0
+1135,As the World Caves In,Matt Maltese,folk,melancholy,0.45,123.8,0.18,0.331,0.365,0.005,73,False,As the World Caves In,4JE6agBLHGA5TaF6FlqfBD
+1136,Home,Edward Sharpe & The Magnetic Zeros,folk,melancholy,0.591,111.7,0.116,0.541,0.289,0.0,73,False,Up From Below,0cBPuDA3xUjR4Vh9o7CKy8
+1137,Skinny Love,Bon Iver,folk,sad,0.263,76.4,0.109,0.592,0.845,0.0,73,False,"For Emma, Forever Ago",3B3eOgLJSqPEA0RfboIQVM
+1138,The Sound of Silence - Acoustic Version,Simon & Garfunkel,folk,sad,0.216,106.8,0.328,0.525,0.837,0.0,73,False,"Wednesday Morning, 3 A.M.",5y788ya4NvwhBznoDIcXwK
+1139,You're the Inspiration,Chicago,folk,nostalgic,0.602,74.0,0.388,0.583,0.368,0.0,73,False,Chicago 17 (Expanded & Remastered),36lkJSDyMEZoWTqtRj8Q8q
+1140,Someone To Stay,Vancouver Sleep Clinic,folk,melancholy,0.473,108.9,0.242,0.436,0.588,0.0,72,False,Revival,2xlV2CuWgpPyE9e0GquKDN
+1141,Big Black Car,Gregory Alan Isakov,folk,chill,0.186,110.0,0.468,0.6,0.909,0.001,72,False,This Empty Northern Hemisphere,3Kj2EWpIBnvETsYq4cq0IH
+1142,Innocence and Sadness,Dermot Kennedy,folk,relaxed,0.403,67.9,0.651,0.538,0.926,0.0,72,False,Songs of Sonder,1oZqKv594G6ojGvDhEFsDw
+1143,Beach Baby,Bon Iver,folk,sad,0.081,114.4,0.092,0.669,0.983,0.41,72,False,Blood Bank,2LXtyj95dK56ENS1QLt4IB
+1144,Dream A Little Dream Of Me,The Mamas & The Papas,folk,sad,0.313,92.5,0.349,0.413,0.791,0.0,72,False,The Papas & The Mamas,27hhIs2fp6w06N5zx4Eaa5
+1145,O Re Piya,"Salim–Sulaiman, Rahat Fateh Ali Khan, Jaideep Sahni",folk,nostalgic,0.532,100.0,0.494,0.586,0.779,0.001,71,False,Aaja Nachle,7cWnks0lsRtpAi87COOiXK
+1146,"Welcome Home, Son",Radical Face,folk,nostalgic,0.497,145.0,0.401,0.587,0.723,0.782,71,False,Ghost,6HTVZeVQ9J6Uiq6tHESxU9
+1147,Annie's Song,John Denver,folk,chill,0.305,146.1,0.464,0.304,0.871,0.004,71,False,Back Home Again,4J0DbyODwZJcmIAiTSJfMF
+1148,Leave a Light On,Tom Walker,folk,melancholy,0.624,69.0,0.267,0.586,0.015,0.0,71,False,Leave a Light On,6lOWoTqVnAWXchddtTH31W
+1149,"Soldier, Poet, King",The Oh Hellos,folk,energetic,0.758,118.0,0.484,0.347,0.031,0.001,71,False,Dear Wormwood,3xtiXNDbSKxy20I7D6vFUg
+1150,Saturday Sun,Vance Joy,folk,happy,0.864,100.0,0.706,0.637,0.484,0.0,71,False,Nation of Two,2RiBogNRfulkNf7fVbPOrJ
+1151,Just the Two of Us (feat. Bill Withers),"Grover Washington, Jr., Bill Withers",jazz,uplifting,0.497,95.8,0.585,0.749,0.41,0.05,77,False,Anthology,1ko2lVN0vKGUl9zrU0qSlT
+1152,Don't Know Why,Norah Jones,jazz,relaxed,0.219,88.6,0.635,0.745,0.851,0.0,76,False,Come Away With Me (Super Deluxe Edition),1zNXF2svmdlNxfS5XeNUgr
+1153,Sway,Michael Bublé,jazz,happy,0.639,126.0,0.737,0.713,0.753,0.0,74,False,Michael Bublé,2ajUl8lBLAXOXNpG4NEPMz
+1154,Come Away With Me,Norah Jones,jazz,sad,0.141,76.6,0.146,0.436,0.902,0.0,74,False,Come Away With Me (Super Deluxe Edition),6jGnykaS6TkWp15utXSAeI
+1155,Feeling Good,Michael Bublé,jazz,moody,0.548,115.1,0.477,0.535,0.533,0.0,73,False,It's Time,1AM8QdDFZMq6SrrqUnuQ9P
+1156,What A Wonderful World,Louis Armstrong,jazz,sad,0.258,108.2,0.192,0.399,0.792,0.0,73,False,What A Wonderful World,1qCQTy0fTXerET4x8VHyr9
+1157,Sunrise,Norah Jones,jazz,relaxed,0.299,156.8,0.679,0.526,0.941,0.097,73,False,Feels Like Home,7zkLpY72g6lKQbiHDqri1S
+1158,Haven't Met You Yet,Michael Bublé,jazz,happy,0.733,122.6,0.796,0.615,0.152,0.0,72,False,Crazy Love,4fIWvT19w9PR0VVBuPYpWA
+1159,Just the Two of Us,"Grover Washington, Jr.",jazz,chill,0.429,95.4,0.597,0.743,0.447,0.362,71,False,Winelight,5fdNHVZHbWB1AaXk4RBGVD
+1160,L-O-V-E,Nat King Cole,jazz,relaxed,0.373,78.2,0.663,0.425,0.686,0.0,71,False,L-O-V-E,4QxDOjgpYtQDxxbWPuEJOy
+1161,Time Moves Slow,"BADBADNOTGOOD, Samuel T. Herring",jazz,sad,0.376,140.0,0.308,0.591,0.478,0.028,71,False,IV,1IqF5PUDUnaykHLs0RWbDO
+1162,93 'Til Infinity,Souls Of Mischief,jazz,confident,0.672,206.2,0.688,0.59,0.125,0.0,71,False,93 'til Infinity,0PV1TFUMTBrDETzW6KQulB
+1163,I Just Couldn't Save You Tonight (feat. Aurélie) - Story of Kale - Original Motion Picture Soundtrack,"Ardhito Pramono, Aurélie",jazz,sad,0.322,85.1,0.152,0.372,0.851,0.0,71,False,I Just Couldn't Save You Tonight (feat. Aurélie) [Story of Kale - Original Motion Picture Soundtrack],5AkV53fo1u01mi8r22JNeF
+1164,Alexander Hamilton,"Leslie Odom Jr., Daveed Diggs, Okieriete Onaodowan, Lin-Manuel Miranda, Phillipa Soo, Christopher Jackson, Original Broadway Cast of Hamilton, Anthony Ramos",jazz,relaxed,0.435,132.0,0.552,0.609,0.522,0.0,70,False,Hamilton (Original Broadway Cast Recording),4TTV7EcfroSLWzXRY6gLv6
+1165,Everybody Loves Somebody,Dean Martin,jazz,chill,0.391,119.2,0.461,0.366,0.854,0.0,68,False,Everybody Loves Somebody,5I9sHwLDX28tLtzVgKLtpr
+1166,It Runs Through Me,"Tom Misch, De La Soul",jazz,melancholy,0.607,96.9,0.274,0.802,0.205,0.001,68,False,Geography,02CygBCQOIyEuhNZqHHcNx
+1167,The Girl From Ipanema,"Stan Getz, João Gilberto, Astrud Gilberto",jazz,chill,0.194,129.9,0.443,0.664,0.909,0.0,68,False,The Girl From Ipanema - The Bossa Nova Years,3898C4AbdbptwYet6547e5
+1168,Let It Snow! Let It Snow! Let It Snow!,Dean Martin,jazz,relaxed,0.24,134.0,0.701,0.451,0.912,0.0,68,False,A Winter Romance,2uFaJJtFpPDc5Pa95XzTvg
+1169,Solitude,Billie Holiday,jazz,sad,0.15,98.7,0.19,0.462,0.984,0.001,67,False,Solitude,30QD4VRP9yEneOh0eGTrtJ
+1170,Cheek To Cheek,"Ella Fitzgerald, Louis Armstrong",jazz,relaxed,0.264,122.5,0.657,0.663,0.706,0.0,67,False,The Complete Ella And Louis On Verve,33jt3kYWjQzqn3xyYQ5ZEh
+1171,Unforgettable,Nat King Cole,jazz,sad,0.182,136.1,0.178,0.349,0.92,0.015,67,False,Unforgettable,648TTtYB0bH0P8Hfy0FmkL
+1172,I Fall In Love Too Easily,Chet Baker,jazz,sad,0.066,128.6,0.292,0.532,0.94,0.005,66,False,Chet Baker Sings,0F845nujLVqCb0XMZCh5Pc
+1173,Movie,Tom Misch,jazz,sad,0.379,122.0,0.182,0.785,0.391,0.016,66,False,Geography,6pxElwU80zhjbCC77Vn8EI
+1174,Take Five,The Dave Brubeck Quartet,jazz,relaxed,0.26,174.3,0.598,0.454,0.539,0.001,66,False,Time Out,1YQWosTIljIvxAgHWTp7KP
+1175,Dream A Little Dream Of Me - Single Version,"Ella Fitzgerald, Louis Armstrong",jazz,chill,0.104,76.5,0.394,0.443,0.913,0.0,66,False,"Love, Ella",78MI7mu1LV1k4IA2HzKmHe
+1176,I Put A Spell On You,Nina Simone,jazz,chill,0.398,88.9,0.364,0.42,0.755,0.001,66,False,I Put A Spell On You,0sjxRg1VlYfx4YG7uxurrq
+1177,Quiet Storm,Shierro,jazz,melancholy,0.526,154.1,0.108,0.613,0.669,0.933,65,False,Quiet Storm,1QIsVlaCz3U5GfsEJE9O8L
+1178,Day Dream,Bill Charlap Trio,jazz,melancholy,0.095,100.3,0.093,0.432,0.909,0.89,65,False,Street Of Dreams,5Smmg9SpxnawbuYPKSNcmx
+1179,The Beauty of Everyday Things,Hara Noda,jazz,melancholy,0.28,108.0,0.086,0.643,0.965,0.867,65,False,The Beauty of Everyday Things,3jiTehDiPwfIxr9MHfPUvb
+1180,Blue Moon,Billie Holiday,jazz,chill,0.269,124.9,0.539,0.639,0.982,0.12,65,False,Solitude,1pZn8AX1WulW8IO338hE5D
+1181,In A Sentimental Mood,"Duke Ellington, John Coltrane",jazz,sad,0.305,108.2,0.282,0.464,0.936,0.085,65,False,Duke Ellington & John Coltrane,0E8q2Fx2XuzXCO2NSAppkR
+1182,I'll Be Seeing You,Billie Holiday,jazz,sad,0.03,90.5,0.188,0.355,0.989,0.056,65,False,Billie Holiday,4smkJW6uzoHxGReZqqwHS5
+1183,La vie en rose,Louis Armstrong,jazz,sad,0.079,70.9,0.319,0.584,0.884,0.007,64,False,C'est Si Bon,5IIybI1oiOCY3DRUrpQ7zA
+1184,Summertime,"Louis Armstrong, Ella Fitzgerald",jazz,sad,0.07,168.0,0.103,0.172,0.916,0.002,64,False,Porgy And Bess,2gNjmvuQiEd2z9SqyYi8HH
+1185,My Funny Valentine,Chet Baker,jazz,sad,0.008,133.3,0.277,0.438,0.941,0.006,63,False,Chet Baker Sings,4l9hml2UCnxoNI3yCdL1BW
+1186,Sinnerman,Nina Simone,jazz,uplifting,0.543,148.3,0.663,0.436,0.654,0.0,63,False,Pastel Blues,5xRP5iyVdGglqlY4Vcjhkx
+1187,Maze of Tranquility,Martin Landström,jazz,sad,0.134,112.9,0.051,0.488,0.76,0.219,63,False,Maze of Tranquility,06henIQqvVk2vAKj1yQtTp
+1188,Blue in Green (feat. John Coltrane & Bill Evans),"Miles Davis, John Coltrane, Bill Evans",jazz,sad,0.016,110.5,0.154,0.421,0.808,0.002,63,False,Kind Of Blue (Legacy Edition),0aWMVrwxPNYkKmFthzmpRi
+1189,Feather (feat. Cise Starr & Akin from CYNE),"Nujabes, Cise Star, Akin Yai",jazz,happy,0.749,180.6,0.881,0.565,0.655,0.432,63,False,Modal Soul,2ej1A2Ze6P2EOW7KfIosZR
+1190,Autumn In New York,"Ella Fitzgerald, Louis Armstrong",jazz,sad,0.047,135.3,0.154,0.425,0.955,0.0,62,False,Ella And Louis Again,0f2489MzoisF9pKduawvce
+1191,Evening Silence,Three Four Trio,jazz,melancholy,0.137,89.1,0.111,0.432,0.96,0.906,62,False,A Simple Book,3ObWIAbtVhxTPguDsHT9vf
+1192,"It's Been a Long, Long Time",Harry James,jazz,chill,0.216,75.3,0.362,0.277,0.945,0.001,61,False,Texas Chatter,4rfh0qEv1HdKRXWiRXfzWF
+1193,"So What (feat. John Coltrane, Cannonball Adderley & Bill Evans)","Miles Davis, John Coltrane, Cannonball Adderley, Bill Evans",jazz,sad,0.151,136.8,0.211,0.532,0.706,0.001,61,False,Kind Of Blue (Legacy Edition),4vLYewWIvqHfKtJDk8c8tq
+1194,Time After Time - Vocal Version,Chet Baker,jazz,sad,0.045,99.8,0.255,0.501,0.938,0.0,61,False,Chet Baker Sings,4m6OC8u2rC6LMFtFWsME7d
+1195,Don't Let Me Be Misunderstood,Nina Simone,jazz,uplifting,0.501,158.3,0.532,0.388,0.778,0.0,60,False,Broadway-Blues-Ballads,7M9pPyt8Gr41THLhbz4NSB
+1196,Nuit Douce,"Phlocalyst, Myríad",jazz,melancholy,0.221,128.0,0.158,0.661,0.805,0.886,60,False,Afternoon Jazz,7h8N0QlHxIEYfnHDVps8dS
+1197,My Foolish Heart,Bill Evans Trio,jazz,sad,0.121,114.5,0.139,0.395,0.935,0.397,60,False,Waltz For Debby [Original Jazz Classics Remasters] (OJC Remaster),6yKkA8HzwWTZ5taIMaG4Nm
+1198,The Calm Place,"Zmeyev, Screen Jazzmaster, DreamBetter",jazz,chill,0.201,158.7,0.32,0.687,0.619,0.917,59,False,The Calm Place,5dwANCHdFm9JGImYZd3ZGH
+1199,Blue Train,John Coltrane,jazz,relaxed,0.286,136.1,0.569,0.503,0.643,0.001,59,False,Blue Train,3zIuHdD8dkh1vPxQu334T7
+1200,"Perhaps, Perhaps, Perhaps",Doris Day,jazz,relaxed,0.271,104.5,0.649,0.616,0.759,0.0,59,False,With A Smile And A Song,0UsdtLayy7SqJ4rUsDMRk8

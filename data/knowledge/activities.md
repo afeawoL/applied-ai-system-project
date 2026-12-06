@@ -13,7 +13,7 @@ Studying needs calm, steady music without lyrics, because words compete with rea
 aliases: coding, programming, deep work, working, work session, office
 profile: genre=lofi; mood=focused; energy=0.45; wants_instrumental=true
 
-Long focus sessions favor instrumental music with a steady beat that never asks for attention. Lofi and synthwave are popular with programmers.
+Long focus sessions favor instrumental music with a steady beat that never asks for attention. Lofi, trip hop and ambient are popular with programmers.
 
 ## workout
 aliases: gym, workout, working out, exercise, running, run, lifting, weights, training, cardio, pump up, pump-up
@@ -41,9 +41,9 @@ Meditation and yoga need spacious, beatless, instrumental music. Ambient is the 
 
 ## night drive
 aliases: night drive, driving at night, late night drive, midnight drive, city lights
-profile: genre=synthwave; mood=moody; energy=0.70; likes_acoustic=false
+profile: genre=synth-pop; mood=moody; energy=0.70; likes_acoustic=false
 
-Late-night driving pairs with moody, steady electronic music. Synthwave was practically made for it.
+Late-night driving pairs with moody, steady electronic music. Synth-pop and trip hop fit it well.
 
 ## road trip
 aliases: road trip, roadtrip, long drive, highway, driving, car ride

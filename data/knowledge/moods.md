@@ -91,7 +91,7 @@ Reflective sadness with some beauty in it. Melancholy music is slow and low ener
 aliases: brooding, dark, mysterious, broody, atmospheric night
 group: melancholy
 
-Dark, brooding music with tension. Moody songs can have medium-high energy, as in synthwave.
+Dark, brooding music with tension. Moody songs can have medium-high energy, as in synth-pop and trip hop.
 
 ## nostalgic
 aliases: nostalgia, memories, throwback, old times, reminiscing, homesick

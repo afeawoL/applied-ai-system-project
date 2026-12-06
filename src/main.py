@@ -29,8 +29,10 @@ except ImportError:
 
 load_songs, recommend_songs = rec.load_songs, rec.recommend_songs
 
-# Resolve the CSV relative to this file so the app runs from any folder
-SONGS_CSV = Path(__file__).resolve().parent.parent / "data" / "songs.csv"
+# Resolve the CSVs relative to this file so the app runs from any folder
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+SONGS_CSV = DATA_DIR / "songs.csv"                    # 1,200 real Spotify tracks
+ORIGINAL_SONGS_CSV = DATA_DIR / "songs_original.csv"  # the 20 made-up songs from Module 3
 
 WIDTH = 64
 BAR_WIDTH = 20
@@ -249,6 +251,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--profile", choices=all_names, help="run a single named profile")
     parser.add_argument("--edge-cases", action="store_true", help="run the adversarial profiles")
     parser.add_argument("-k", type=int, default=5, help="number of recommendations, 1-20 (default 5)")
+    parser.add_argument("--catalog", type=Path, default=SONGS_CSV,
+                        help="songs CSV (default data/songs.csv; data/songs_original.csv "
+                             "reproduces the Module 3 results)")
     args = parser.parse_args()
     if not 1 <= args.k <= 20:
         parser.error("-k must be between 1 and 20")
@@ -264,7 +269,7 @@ def main() -> None:
         print(setup_llm.report())
         return
 
-    songs = load_songs(SONGS_CSV)
+    songs = load_songs(args.catalog)
     if args.ask is not None:
         setup_logging()
         agent = build_agent(songs, args)

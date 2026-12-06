@@ -1,6 +1,8 @@
 # 🎵 Music Recommender Simulation (Module 3, original project)
 
-> This is the documentation of the **original project** that the final [AI Music Assistant](../README.md) extends. It is kept as it was at the end of Module 3: the scoring recipe, sample outputs and five experiments. Commands below still work in the final project.
+> This is the documentation of the **original project** that the final [AI Music Assistant](../README.md) extends. It is kept as it was at the end of Module 3: the scoring recipe, sample outputs and five experiments.
+>
+> **Catalog note:** everything on this page used the original catalog of 20 made-up songs, now saved as [data/songs_original.csv](../data/songs_original.csv). The final project's default catalog is 1,200 real Spotify tracks, so to reproduce these outputs exactly, add `--catalog data/songs_original.csv` to each command, for example `python -m src.main --catalog data/songs_original.csv --profile chill-lofi`.
 
 ## Project Summary
 
@@ -1098,4 +1100,4 @@ Scores also bunched together. The gap between #1 and #5 roughly halved for the t
 
 ## Limitations and Reflection
 
-Limitations, bias analysis and the personal reflection for this version are in the [model card](../model_card.md).
+Limitations, bias analysis and the personal reflection for this version are in the [original model card](original_model_card.md).
