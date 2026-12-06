@@ -123,7 +123,6 @@ The stakes are low, since this is a music recommender, but the same patterns mat
 
 ## 6. What surprised me while testing reliability
 
-<!-- Draft written from what happened in this project. Rewrite it in your own words before submitting. -->
 
 **The keyword baseline was hard to beat.** I expected the AI to win easily. The offline planner, which is just aliases from the knowledge base, passed 11 of 14 cases and gave the same answer every time. The model's real advantage was narrow: artists ("something like Bob Marley"), feelings without keywords, and phrasing like "no vocals".
 
@@ -143,8 +142,6 @@ Neither was visible from reading the code. Both now have tests.
 ---
 
 ## 7. Collaboration with AI
-
-<!-- Draft written from what happened in this project. Rewrite it in your own words before submitting. -->
 
 **How I used AI.** I built this project with Claude Code working as a pair programmer in my editor. I used it to:
 

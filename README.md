@@ -613,11 +613,9 @@ My full reflection on working with AI tools, including suggestions I accepted an
 ## Portfolio
 
 - **Code:** [github.com/afeawoL/applied-ai-system-project](https://github.com/afeawoL/applied-ai-system-project)
-- **Presentation:** a 12-slide deck covering the system, a demo, the evaluation and lessons learned. Its link is in the presentation submission.
+- **Presentation:** a 12-slide deck covering the system, a demo, the evaluation and lessons learned. Link:[https://docs.google.com/presentation/d/1c9MjTJgWdb471VqSurTb7lFri8mRnbuxnMaBFV9rA-8/edit?usp=sharing](https://docs.google.com/presentation/d/1c9MjTJgWdb471VqSurTb7lFri8mRnbuxnMaBFV9rA-8/edit?usp=sharing)
 
-<!-- Draft written from what happened in this project. Rewrite it in your own words before submitting. -->
-
-**What this project says about me as an AI engineer.** I treat the language model as the least predictable part of the system, and I design everything around it to check it. In this project the model only does what it is good at, turning a sentence into a taste profile, while a tested formula ranks the songs and code validates every answer before it is used. I measure instead of trusting a good demo: an evaluation harness with objective criteria, a no-AI baseline, ablations, and reruns of the same questions. That is how I found that the local model passed every case but changed its answer half the time. I also care about who can run what I build: the system works fully offline, runs on a local model for privacy, and guides people through setup instead of assuming they have my API key. When something fails, I document it honestly, in the limitations, the known loopholes and the cases the system still gets wrong.
+**What this project says about me as an AI engineer.** I treat the language model as the least predictable part of the system, and I design everything around it to check it. In this project the model only does what it is good at, turning a sentence into a taste profile, while a tested formula ranks the songs and code validates every answer before it is used. I measure instead of trusting a good demo: an evaluation harness with objective criteria, a no-AI baseline, ablations, and reruns of the same questions. That is how I found that the local model passed every case but changed its answer half the time. I also care about who can run what I build: the system works fully offline, runs on a local model for privacy, and guides people through setup instead of assuming they have an API key. When something fails, I document it honestly, in the limitations, the known loopholes and the cases the system still gets wrong.
 
 ---
 

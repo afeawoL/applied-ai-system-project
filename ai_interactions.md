@@ -6,8 +6,6 @@ Two kinds of AI interaction are documented here: how I used an AI coding agent t
 
 ## Agentic Workflow (SF8)
 
-<!-- Draft written from what happened in this project. Rewrite it in your own words before submitting. -->
-
 **What task did you give the agent?**
 
 I used Claude Code (an AI coding agent working in my editor and terminal) to turn my Module 3 music recommender into the final applied AI system. I gave it one goal at a time:
